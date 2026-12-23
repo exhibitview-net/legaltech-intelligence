@@ -1,0 +1,111 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "ExhibitView products and booking",
+    "version": "2026-12-23",
+    "summary": "Read-only prices, free trials and the booking link for ExhibitView trial presentation software.",
+    "description": "Read-only JSON for AI agents. Prices come from https://exhibitview.net/pricing/. Booking a call happens in the Calendly scheduler at https://exhibitview.net/book-a-15-minute-demo/; this API does not book anything.",
+    "contact": {
+      "name": "ExhibitView",
+      "email": "support@exhibitview.net",
+      "url": "https://exhibitview.net/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://mcp.exhibitview.net"
+    }
+  ],
+  "paths": {
+    "/api/v1/products": {
+      "get": {
+        "operationId": "listProducts",
+        "summary": "List ExhibitView products with price, billing period, platform and free trial",
+        "responses": {
+          "200": {
+            "description": "Products and list prices in US dollars",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "currency": {
+                      "type": "string"
+                    },
+                    "source": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "products": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "price": {
+                            "type": "number"
+                          },
+                          "currency": {
+                            "type": "string"
+                          },
+                          "billing_period": {
+                            "type": "string"
+                          },
+                          "platform": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "free_trial_days": {
+                            "type": "integer"
+                          },
+                          "url": {
+                            "type": "string",
+                            "format": "uri"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/booking": {
+      "get": {
+        "operationId": "getBooking",
+        "summary": "How to book a free 15-minute call with ExhibitView",
+        "responses": {
+          "200": {
+            "description": "Booking page, phone and how booking works",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "booking_page": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "how": {
+                      "type": "string"
+                    },
+                    "phone": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

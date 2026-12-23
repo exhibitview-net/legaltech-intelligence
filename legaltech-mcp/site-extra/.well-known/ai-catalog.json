@@ -7,13 +7,24 @@
   "entries": [
     {
       "identifier": "urn:air:exhibitview.net:exhibitview:agent-card",
-      "displayName": "ExhibitView agent card",
+      "displayName": "ExhibitView agent card (A2A)",
       "type": "application/json",
-      "url": "https://mcp.exhibitview.net/.well-known/agent.json",
+      "url": "https://mcp.exhibitview.net/.well-known/agent-card.json",
       "representativeQueries": [
         "what is ExhibitView",
         "how do I contact ExhibitView",
         "book a call with ExhibitView"
+      ]
+    },
+    {
+      "identifier": "urn:air:exhibitview.net:exhibitview:openapi",
+      "displayName": "ExhibitView products and booking API (OpenAPI)",
+      "type": "application/vnd.oai.openapi+json",
+      "url": "https://mcp.exhibitview.net/openapi.json",
+      "representativeQueries": [
+        "ExhibitView price list as JSON",
+        "how to book a call with ExhibitView",
+        "which ExhibitView products have a free trial"
       ]
     },
     {

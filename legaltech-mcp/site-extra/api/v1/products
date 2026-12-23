@@ -1,0 +1,97 @@
+{
+  "currency": "USD",
+  "prices_are": "List prices before tax, from https://exhibitview.net/pricing/ (checked by ExhibitView). Desktop products run on Windows, are licensed per user and renew every year.",
+  "source": "https://exhibitview.net/pricing/",
+  "updated": "2026-12-23",
+  "multi_user_licenses": "Not listed. Book a 15-minute call with Bill Roach: https://exhibitview.net/book-a-15-minute-demo/",
+  "products": [
+    {
+      "id": "trial-presenter",
+      "name": "ExhibitView Trial Presenter",
+      "price": 599,
+      "currency": "USD",
+      "billing_period": "year",
+      "per": "user",
+      "platform": [
+        "Windows"
+      ],
+      "activations": 2,
+      "free_trial_days": 5,
+      "money_back_guarantee": true,
+      "url": "https://exhibitview.net/exhibitview-trial-presenter/"
+    },
+    {
+      "id": "transcriptpro",
+      "name": "TranscriptPro",
+      "price": 349,
+      "currency": "USD",
+      "billing_period": "year",
+      "per": "user",
+      "platform": [
+        "Windows"
+      ],
+      "activations": 1,
+      "free_trial_days": 5,
+      "url": "https://exhibitview.net/transcriptpro/"
+    },
+    {
+      "id": "pdf-plus",
+      "name": "PDF+",
+      "price": 129,
+      "currency": "USD",
+      "billing_period": "year",
+      "per": "user",
+      "platform": [
+        "Windows"
+      ],
+      "activations": 2,
+      "free_trial_days": 5,
+      "url": "https://exhibitview.net/pdf/"
+    },
+    {
+      "id": "windows-set",
+      "name": "Full Windows set (Trial Presenter, TranscriptPro, PDF+)",
+      "price": 1077,
+      "currency": "USD",
+      "billing_period": "year",
+      "per": "user",
+      "platform": [
+        "Windows"
+      ],
+      "note": "List price of the three; no bundle discount is published.",
+      "url": "https://exhibitview.net/pricing/"
+    },
+    {
+      "id": "itrial",
+      "name": "iTrial for iPad",
+      "price": 99.99,
+      "currency": "USD",
+      "billing_period": "one-time",
+      "platform": [
+        "iPad"
+      ],
+      "where_to_buy": "Apple App Store",
+      "url": "https://exhibitview.net/itrial-ipad-app-for-trial-presentations/"
+    },
+    {
+      "id": "syncexpress",
+      "name": "SyncExpress",
+      "price": 99,
+      "currency": "USD",
+      "billing_period": "year",
+      "platform": [
+        "Desktop"
+      ],
+      "usage_fee": "Syncs from about $9 per deposition hour",
+      "url": "https://exhibitview.net/syncexpress/"
+    },
+    {
+      "id": "sync-service",
+      "name": "Deposition sync done by ExhibitView",
+      "price": 48,
+      "currency": "USD",
+      "billing_period": "per hour of testimony",
+      "url": "https://exhibitview.net/pricing/"
+    }
+  ]
+}

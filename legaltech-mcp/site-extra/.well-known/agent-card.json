@@ -1,0 +1,78 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "ExhibitView",
+  "description": "ExhibitView makes trial presentation software for lawyers and paralegals: Trial Presenter ($599 per user per year, 5-day free trial), TranscriptPro, PDF+, iTrial for iPad and SyncExpress. This card lists read-only product data and how to book a call. ExhibitView has no live A2A messaging endpoint: use the JSON API described at https://mcp.exhibitview.net/openapi.json and book in Calendly at https://exhibitview.net/book-a-15-minute-demo/.",
+  "url": "https://exhibitview.net/",
+  "version": "2026-12-23",
+  "provider": {
+    "organization": "ExhibitView Solutions",
+    "url": "https://exhibitview.net/"
+  },
+  "documentationUrl": "https://mcp.exhibitview.net/openapi.json",
+  "iconUrl": "https://exhibitview.net/wp-content/uploads/2021/06/rounded-icon-exhibitview.png",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/html"
+  ],
+  "skills": [
+    {
+      "id": "get-prices",
+      "name": "Get ExhibitView prices",
+      "description": "Current list prices, billing periods and free trials for every product, in US dollars. GET https://mcp.exhibitview.net/api/v1/products (source: https://exhibitview.net/pricing/).",
+      "tags": [
+        "pricing",
+        "licensing",
+        "free trial"
+      ],
+      "examples": [
+        "How much is ExhibitView Trial Presenter?",
+        "Is there a free trial?"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "book-call",
+      "name": "Book a 15-minute call with Bill",
+      "description": "Free 15-minute call with Bill Roach. Booking happens in the Calendly scheduler at https://exhibitview.net/book-a-15-minute-demo/ (name and email). Details: GET https://mcp.exhibitview.net/api/v1/booking. Phone: 404-247-3596 (call or text).",
+      "tags": [
+        "booking",
+        "call",
+        "sales"
+      ],
+      "examples": [
+        "Book a call with ExhibitView",
+        "Can I see ExhibitView on my case?"
+      ],
+      "outputModes": [
+        "application/json",
+        "text/html"
+      ]
+    },
+    {
+      "id": "choose-product",
+      "name": "Choose an ExhibitView product",
+      "description": "Which product fits: Trial Presenter (present exhibits in court, Windows), TranscriptPro (deposition transcripts and clips, Windows), PDF+ (Bates, stickers, OCR, redaction, Windows), iTrial (present from an iPad), SyncExpress (sync deposition video to the transcript). Desktop products are Windows only. Guide: https://mcp.exhibitview.net/.well-known/agent-skills/choose-exhibitview-product/SKILL.md",
+      "tags": [
+        "products",
+        "compatibility"
+      ],
+      "examples": [
+        "Does ExhibitView work on Mac?",
+        "Which ExhibitView product syncs deposition video?"
+      ],
+      "outputModes": [
+        "text/markdown"
+      ]
+    }
+  ]
+}
