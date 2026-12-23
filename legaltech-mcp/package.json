@@ -18,7 +18,8 @@
     "site:cf": "node scripts/build-worker-site.mjs",
     "deploy:cf": "npm run site:cf && npx wrangler deploy",
     "data:build": "python3 scripts/build_dataset.py && python3 scripts/add_research_updates.py",
-    "signups": "node scripts/list-signups.mjs"
+    "signups": "node scripts/list-signups.mjs",
+    "check:live": "node --experimental-strip-types --no-warnings=ExperimentalWarning scripts/check-live.ts"
   },
   "dependencies": {
     "@armature-tech/mcp-analytics": "0.6.45",

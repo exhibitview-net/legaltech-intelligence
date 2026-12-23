@@ -11,3 +11,6 @@ worker/public/
 
 # Account-specific deploy config (names the hosting zone). Template: wrangler.example.jsonc
 wrangler.jsonc
+
+# Local output of npm run check:live
+check-live-report.json

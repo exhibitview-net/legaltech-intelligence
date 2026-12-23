@@ -24,6 +24,24 @@ The MCP and its connection page run as one Cloudflare Worker (free tier). This f
 
 Events research is merged with `scripts/merge_events_update.py <update.json> <dataset_version>`, which keeps every earlier claim and notes what changed.
 
+## Before every data update
+
+Why: each update can quietly break a known answer, a way of asking, a source link or the server itself. `npm run check:live` runs the three manual test rounds as one command: known answers, different phrasings, bad input, data hygiene, source links and server checks. It uses plain HTTP and no AI calls, so it costs nothing. It exits 1 on any failure and saves every result to `check-live-report.json` (not committed).
+
+Names that must never appear in public output (people, suppliers) are passed in `PRIVATE_TERMS`, comma-separated, and kept out of the repo. Without it the private-name checks are skipped with a warning.
+
+Order, between steps 3 and 5 above:
+
+1. Run it locally before deploying, with the source link check (takes about 2 minutes):
+   `npm run site:cf && npx wrangler dev`, then in a second terminal
+   `PRIVATE_TERMS="..." npm run check:live -- http://localhost:8787/public/mcp`
+2. Fix every FAIL, rebuild, run it again. Dead links fail; WARN lines are links that refuse scripts (open the "check" ones in a browser) and are fine to ship.
+3. Deploy (step 4), then run the quick version against production:
+   `PRIVATE_TERMS="..." npm run check:live -- --skip-links`
+4. If production fails where local passed, roll back (see Rollback) and look at the report.
+
+The expected answers (December deals, Harvey's acquisitions, Legalweek dates and so on) sit in the `FACTS` block at the top of `scripts/check-live.ts`. When the data changes them on purpose, update that block in the same commit. `MCP_URL` works instead of the URL argument.
+
 ## On/off switch
 
 `"MCP_PAUSED": "true"` in `wrangler.jsonc` makes `/public/mcp` and `/mcp` return 503 with a short message; the page and sign-ups keep working. Set it to `"false"` and deploy to turn the MCP back on, then check `/health` says `ok`.

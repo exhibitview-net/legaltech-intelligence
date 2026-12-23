@@ -73,6 +73,9 @@ for i, u in enumerate(upd['upcoming_events']):
     e['reported_statuses'] = list(dict.fromkeys(e.get('reported_statuses', []) + [x for x in (u.get('schedule_status'), u.get('registration_status')) if x]))
     e['notes'] += [f'Evidence level in {asof} research: {u.get("evidence_status")}.'] + (u.get('notes') or [])
     e['notes'] += [f'{asof} research: {c["change"]}' + (f' ({c.get("from")} to {c.get("to")})' if c.get('from') or c.get('to') else '') + (f'. {c["evidence"]}' if c.get('evidence') else '') for c in changes.get(base_id or u['id'], [])]
+    # Once a later pass confirms dates, an older "dates withheld" note would contradict them.
+    if e['start_date']:
+        e['notes'] = ['An earlier research pass found no confirmed dates; a later pass confirmed them.' if re.search(r'dates? (?:\w+ )?withheld|no dates? (?:is |are )?given', n, re.I) else n for n in e['notes']]
     e['notes'] = list(dict.fromkeys(e['notes']))
     e['schedule_status'] = 'dated' if e['start_date'] else 'conflicting_dates' if any(k in e['conflicts'] for k in ('start_date', 'end_date')) else 'dates_pending'
     e['research_as_of'] = asof
