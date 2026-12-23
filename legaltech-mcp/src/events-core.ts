@@ -24,6 +24,15 @@ export const eventFilterSchema=z.object({
   start_date:dateSchema.optional(),end_date:dateSchema.optional(),as_of:dateSchema.optional(),include_dates_pending:z.boolean().default(false),limit:z.number().int().min(1).max(100).default(25),offset:z.number().int().min(0).default(0)
 });
 const contains=(value:unknown,q:string)=>String(value??'').toLowerCase().includes(q.toLowerCase());
+// Every word in the query must appear somewhere in the event, so "Legal Innovation Switzerland" or "Swiss legal tech" match.
+const STOP=new Set(['the','of','and','in','at','for','a','an','on','conference','event','events']);
+const PLACE:Record<string,string>={swiss:'switzerland',us:'united states',usa:'united states',american:'united states',uk:'united kingdom',british:'united kingdom',german:'germany',french:'france',dutch:'netherlands',australian:'australia',canadian:'canada'};
+function matchesQuery(e:EventsDataset['events'][number],query:string){
+  const hay=JSON.stringify([e.name,e.aliases,e.organizer,e.city,e.country,e.venue,e.edition_year,e.categories,e.topics,e.audience]).toLowerCase();
+  if(hay.includes(query.toLowerCase()))return true;
+  const words=query.toLowerCase().split(/[^\p{L}\p{N}&]+/u).filter(w=>w&&!STOP.has(w));
+  return words.length>0&&words.every(w=>PLACE[w]?hay.includes(PLACE[w])||new RegExp(`\\b${w}\\b`).test(hay):hay.includes(w));
+}
 export function searchEventsIn(data:EventsDataset,input:unknown={}){
   const f=eventFilterSchema.parse(input);
   if(f.start_date&&f.end_date&&f.start_date>f.end_date)throw new Error('start_date must precede end_date');
@@ -34,11 +43,13 @@ export function searchEventsIn(data:EventsDataset,input:unknown={}){
     if(f.country&&!contains(e.country,f.country)||f.city&&!contains(e.city,f.city)||f.category&&!e.categories.some(c=>contains(c,f.category!)))return false;
     // Preserve alternatives when supplied attendance formats disagree.
     if(f.attendance_format&&e.attendance_format!==f.attendance_format&&!e.conflicts.attendance_format?.includes(f.attendance_format))return false;
-    if(f.query&&!contains(JSON.stringify([e.name,e.aliases,e.organizer,e.city,e.country,e.categories,e.topics,e.audience]),f.query))return false;
+    if(f.query&&!matchesQuery(e,f.query))return false;
     if(!e.start_date)return f.include_dates_pending&&!f.start_date&&!f.end_date&&(!e.edition_year||e.edition_year>=Number(asOf.slice(0,4)));
     return (e.end_date??e.start_date)>=cutoff&&(!f.end_date||e.start_date<=f.end_date);
   });
-  return {dataset_version:data.dataset_version,as_of:asOf,coverage:{start:data.coverage_start,end:data.coverage_end},verification_notice:data.methodology,total_matches:matches.length,next_offset:f.offset+f.limit<matches.length?f.offset+f.limit:null,events:matches.slice(f.offset,f.offset+f.limit).map(({claims,...event})=>event)};
+  // Tell the assistant when undated events were left out, so a named lookup never reads as "no record".
+  const hiddenUndated=f.include_dates_pending||!f.query?0:data.events.filter(e=>!e.start_date&&matchesQuery(e,f.query!)&&(!e.edition_year||e.edition_year>=Number(asOf.slice(0,4)))).length;
+  return {dataset_version:data.dataset_version,as_of:asOf,coverage:{start:data.coverage_start,end:data.coverage_end},verification_notice:data.methodology,total_matches:matches.length,...(hiddenUndated?{undated_matches_hidden:hiddenUndated,hint:'Some matching events have no confirmed dates. Repeat with include_dates_pending=true to see them.'}:{}),next_offset:f.offset+f.limit<matches.length?f.offset+f.limit:null,events:matches.slice(f.offset,f.offset+f.limit).map(({claims,...event})=>event)};
 }
 export function getEventIn(data:EventsDataset,id:string){
   const event=data.events.find(e=>e.id===id);

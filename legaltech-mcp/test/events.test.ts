@@ -12,7 +12,7 @@ test('Previously ended events, a course and AI research tracks never appear in u
  const d=loadEvents();assert.equal(d.excluded.length,27);const r=searchEvents({as_of,include_dates_pending:true,limit:100});assert.equal(r.total_matches,89);assert(!r.events.some(e=>/Masterclass|ACIIDS|East Coast/.test(e.name)));
 });
 test('Unknown dates remain opt-in and do not match explicit date ranges',()=>{
- assert.equal(searchEvents({as_of}).total_matches,85);assert.equal(searchEvents({as_of,include_dates_pending:true,limit:100}).total_matches,89);
+ assert.equal(searchEvents({as_of}).total_matches,79);assert.equal(searchEvents({as_of,include_dates_pending:true,limit:100}).total_matches,89);
  assert(searchEvents({as_of,include_dates_pending:true,start_date:'2027-01-01',limit:100}).events.every(e=>e.start_date));
 });
 // 2 Nov 2026 research: the organizer page gave no 2027 date, so the date was withdrawn and the earlier claim kept as a conflict.
@@ -28,4 +28,14 @@ test('Pagination, countries, overlap dates and advancing clock work',()=>{
  assert.equal(searchEvents({as_of:'2026-10-27',query:'ClioCon 2026'}).total_matches,1);assert.equal(searchEvents({as_of:'2026-10-28',query:'ClioCon 2026'}).total_matches,0);
  assert.equal(searchEvents({as_of:'2028-01-01',include_dates_pending:true}).total_matches,0);
  assert.throws(()=>searchEvents({as_of,start_date:'2027-05-01',end_date:'2027-04-01'}));assert.throws(()=>getEvent('missing'));
+});
+// 22 Dec 2026 test run: "Legal Innovation Switzerland" found nothing, and six records whose research said "dates withheld" still showed dates.
+test('Word-by-word search finds named events and says when undated matches are hidden',()=>{
+ const r=searchEvents({as_of,query:'Legal Innovation Switzerland'});assert.equal(r.total_matches,0);assert.equal(r.undated_matches_hidden,1);assert(r.hint);
+ assert(searchEvents({as_of,query:'Swiss legal innovation',include_dates_pending:true}).events.some(e=>e.id==='legal-innovation-2027'));
+ assert(searchEvents({as_of,query:'US legal tech',limit:100}).events.every(e=>e.country==='United States'||/united states|\bus\b/i.test(JSON.stringify(e))));
+ assert.equal(searchEvents({as_of,query:'Legalweek New York'}).undated_matches_hidden,undefined);
+});
+test('Records whose research withheld dates carry no dates, with the earlier dates kept in notes',()=>{
+ for(const id of ['corporate-counsel-compliance-exchange-usa-2027','lawfest-2027','legal-operations-konferenz-2027']){const e=getEvent(id).event;assert.equal(e.start_date,null);assert.equal(e.schedule_status,'dates_pending');assert(e.notes.some(n=>n.startsWith('Earlier research')));}
 });

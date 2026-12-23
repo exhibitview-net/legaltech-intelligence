@@ -32,9 +32,11 @@ export function details(store:Store,id:string){
 }
 export function history(store:Store,company:string,include_pending=false){
   const name=norm(company);
-  const list=store.all().filter(t=>(include_pending||(t.review_status==='reviewed'&&t.scope==='core'))&&
-    (norm([t.company_name,...t.company_aliases].join(' ')).includes(name)||norm(t.buyer||'').includes(name)));
-  return {dataset_version:store.metadata.dataset_version,company_query:company,total_transactions:list.length,transactions:list};
+  const named=store.all().filter(t=>norm([t.company_name,...t.company_aliases].join(' ')).includes(name)||norm(t.buyer||'').includes(name));
+  const list=named.filter(t=>include_pending||(t.review_status==='reviewed'&&t.scope==='core'));
+  // Say what the default left out, so a history never looks shorter than the data.
+  const hidden=named.length-list.length;
+  return {dataset_version:store.metadata.dataset_version,company_query:company,total_transactions:list.length,...(hidden?{pending_records_hidden:hidden,hint:`${hidden} pending or borderline record(s) also match. Repeat with include_pending=true to see them, and describe them as unconfirmed.`}:{}),transactions:list};
 }
 export function summarize(store:Store,input:Partial<Filter>={}){
   const {f,list}=select(store,input);

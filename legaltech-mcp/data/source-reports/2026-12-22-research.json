@@ -1,7 +1,7 @@
 {
   "report": "2026-12-22-research.json",
   "coverage_end": "2026-12-22",
-  "dataset_version": "2026-12-22.1",
+  "dataset_version": "2026-12-22.2",
   "supersedes": [],
   "inputs": [
     "Supplied research, 2026-12-22 (four deals, primary pages opened)",
@@ -257,6 +257,99 @@
       "notes": [
         "USD 52.5M cash, signed and closed 14 Dec 2026.",
         "Borderline: the buyer is legaltech but Nav itself is small-business credit, not legal work. Kept so LegalZoom questions find it; not core legaltech."
+      ]
+    },
+    {
+      "id": "hexus-2026-01-23-acquisition",
+      "company_id": "hexus",
+      "company_name": "Hexus",
+      "company_aliases": [],
+      "website": null,
+      "product": "AI tools for product demos, videos and how-to guides.",
+      "category": "other_legaltech",
+      "type": "acquisition",
+      "announcement_date": "2026-01-23",
+      "buyer": "Harvey",
+      "investors": null,
+      "round": null,
+      "milestones": [
+        {
+          "date": "2026-01-23",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-01-23",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-22-research.json",
+          "notes": "Harvey's first acquisition of 2026; terms not disclosed. The San Francisco team joined Harvey straight away (closed). Some coverage dates the announcement 21 Jan. Borderline: the target is general product-demo software, not legal work. The January report excluded it on scope; added as pending so Harvey's acquisition count matches its own announcements."
+        }
+      ],
+      "review_status": "pending",
+      "scope": "borderline",
+      "sources": [
+        {
+          "label": "TechCrunch - Legal AI giant Harvey acquires Hexus as competition heats up in legal tech",
+          "url": "https://techcrunch.com/2026/01/23/legal-ai-giant-harvey-acquires-hexus-as-competition-heats-up-in-legal-tech/",
+          "report": "2026-12-22-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Harvey's first acquisition of 2026; terms not disclosed. The San Francisco team joined Harvey straight away (closed). Some coverage dates the announcement 21 Jan.",
+        "Borderline: the target is general product-demo software, not legal work. The January report excluded it on scope; added as pending so Harvey's acquisition count matches its own announcements."
+      ]
+    },
+    {
+      "id": "lume-2026-03-03-acquisition",
+      "company_id": "lume",
+      "company_name": "Lume",
+      "company_aliases": [
+        "Lume AI"
+      ],
+      "website": null,
+      "product": "AI-built customer software integrations (Y Combinator backed, founded 2023).",
+      "category": "other_legaltech",
+      "type": "acquisition",
+      "announcement_date": "2026-03-03",
+      "buyer": "Harvey",
+      "investors": null,
+      "round": null,
+      "milestones": [
+        {
+          "date": "2026-03-03",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-03-03",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-22-research.json",
+          "notes": "Acquihire: co-founders Robert Ross and Nebyou Zewde joined Harvey's product and engineering teams; Lume stopped operating. Terms not disclosed. Borderline: general integration software, bought for talent to build Harvey's document-management and other integrations."
+        }
+      ],
+      "review_status": "pending",
+      "scope": "borderline",
+      "sources": [
+        {
+          "label": "Artificial Lawyer - Harvey does 2nd acquihire, this time with Lume",
+          "url": "https://www.artificiallawyer.com/2026/03/03/harvey-does-2nd-acquihire-this-time-with-lume/",
+          "report": "2026-12-22-research.json"
+        },
+        {
+          "label": "The Lawyer - Harvey buys AI start-up in second acquisition of the year",
+          "url": "https://www.thelawyer.com/harvey-lume-acquisition-2026/",
+          "report": "2026-12-22-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Acquihire: co-founders Robert Ross and Nebyou Zewde joined Harvey's product and engineering teams; Lume stopped operating. Terms not disclosed.",
+        "Borderline: general integration software, bought for talent to build Harvey's document-management and other integrations."
       ]
     },
     {

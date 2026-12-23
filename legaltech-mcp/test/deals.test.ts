@@ -155,3 +155,7 @@ test('Public endpoint stays disabled by default and its request limit cannot be 
     const blocked=await fetch(url,{method:'POST',headers:{authorization:'Bearer changed-again'},body:'{}'});assert.equal(blocked.status,429);assert.equal(blocked.headers.get('retry-after'),'60');
   }finally{await new Promise<void>(r=>limited.close(()=>r()));}
 });
+test('Company history says how many pending records the default left out',()=>{
+  const d=history(store,'Harvey');assert(d.pending_records_hidden&&d.pending_records_hidden>=2);assert(d.hint);
+  const all=history(store,'Harvey',true);assert.equal(all.total_transactions,d.total_transactions+d.pending_records_hidden);assert.equal(all.pending_records_hidden,undefined);
+});

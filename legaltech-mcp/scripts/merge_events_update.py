@@ -33,6 +33,8 @@ changes = collections.defaultdict(list)
 for c in upd.get('changes_to_existing_records', []):
     if c.get('record'): changes[c['record']].append(c)
 withdrawn = {r for r, cs in changes.items() if any(re.search('withdrawn|withheld', c.get('change', '')) for c in cs)}
+# A record whose own notes say its dates are withheld must not keep older dates either.
+withdrawn |= {u.get('baseline_record_id') or u['id'] for u in upd['upcoming_events'] if any(re.search('dates? withheld', n, re.I) for n in (u.get('notes') or []))}
 
 by_id = {e['id']: e for e in live['events']}
 events, touched = [], set()
@@ -47,7 +49,7 @@ for i, u in enumerate(upd['upcoming_events']):
     for f in FIELDS:
         new = val(u, f)
         if new is None and not (f in ('start_date', 'end_date') and base_id in withdrawn): continue
-        if keep_old and new is None: continue
+        if keep_old and new is None and base_id not in withdrawn: continue
         if old and e.get(f) != new and e.get(f) is not None:
             e['notes'].append(f'Earlier research ({old["research_as_of"]}) said {f}: {e[f]}.')
         e[f] = new
