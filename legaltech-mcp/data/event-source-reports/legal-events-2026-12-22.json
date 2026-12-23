@@ -1,5 +1,9 @@
 {
   "research_as_of": "2026-12-22",
+  "dead_urls": [
+    "https://lthconferences.legaltechnologyhub.com/",
+    "https://www.lawfest.co.nz/"
+  ],
   "upcoming_events": [
     {
       "id": "dri-product-liability-conference-2027",
@@ -1310,6 +1314,168 @@
       ],
       "notes": [
         "The organizer page (opened 22 Dec 2026) lists Legal Geek Growth Los Angeles on Wednesday 5 May 2027 at Hudson Loft, Los Angeles, for small and mid-sized US law firms."
+      ]
+    },
+    {
+      "id": "lth-horizons-london-2027",
+      "baseline_record_id": "lth-horizons-london-2027",
+      "name": "LTH Horizons London 2027 — The Legal Innovation Conference",
+      "aliases": [],
+      "edition_year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "city": null,
+      "country": null,
+      "venue": "Convene, 133 Houndsditch",
+      "attendance_format": null,
+      "organizer": null,
+      "registration_url": null,
+      "official_website": "https://hub.legaltechnologyhub.com/horizonslondon",
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://hub.legaltechnologyhub.com/horizonslondon",
+          "publisher": "Legaltech Hub (official site)",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "The organizer page (opened 22 Dec 2026) lists Thursday 22 April 2027 at Convene, 133 Houndsditch, London EC3A 7DB."
+      ]
+    },
+    {
+      "id": "lth-horizons-new-york-2027",
+      "baseline_record_id": "lth-horizons-new-york-2027",
+      "name": "LTH Horizons NY 2027 — The Legal Innovation Conference",
+      "aliases": [],
+      "edition_year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "city": null,
+      "country": null,
+      "venue": "Alfred Lerner Hall, Columbia University",
+      "attendance_format": null,
+      "organizer": null,
+      "registration_url": null,
+      "official_website": "https://hub.legaltechnologyhub.com/horizonsny",
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://hub.legaltechnologyhub.com/horizonsny",
+          "publisher": "Legaltech Hub (official site)",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "The organizer page (opened 22 Dec 2026) lists Thursday 16 September 2027 at Alfred Lerner Hall, Columbia University, 2920 Broadway, New York."
+      ]
+    },
+    {
+      "id": "lth-velocity-uk-2027",
+      "baseline_record_id": "lth-velocity-uk-2027",
+      "name": "LTH Velocity UK 2027 — The Conference for Vendors and Investors",
+      "aliases": [],
+      "edition_year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "city": null,
+      "country": null,
+      "venue": "etc.venues, 8 Eastcheap",
+      "attendance_format": null,
+      "organizer": null,
+      "registration_url": null,
+      "official_website": "https://hub.legaltechnologyhub.com/velocitylondon",
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://hub.legaltechnologyhub.com/velocitylondon",
+          "publisher": "Legaltech Hub (official site)",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "The organizer page (opened 22 Dec 2026) lists Tuesday 20 April 2027 at etc.venues, 8 Eastcheap, London EC3M 1AE."
+      ]
+    },
+    {
+      "id": "lth-demodozen-2026",
+      "baseline_record_id": "lth-demodozen-2026",
+      "name": "LTH DemoDozen 2026",
+      "aliases": [],
+      "edition_year": 2026,
+      "start_date": null,
+      "end_date": null,
+      "city": null,
+      "country": null,
+      "venue": null,
+      "attendance_format": null,
+      "organizer": null,
+      "registration_url": null,
+      "official_website": "https://hub.legaltechnologyhub.com/events",
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/20260819015439/https://lthconferences.legaltechnologyhub.com/",
+          "publisher": "Wayback Machine snapshot of LTH Conferences (19 Aug 2026)",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "The organizer's old conference site is gone; its 19 Aug 2026 archived copy lists DemoDozen as virtual on 12 November 2026."
+      ]
+    },
+    {
+      "id": "lth-ey-future-corporate-legal-the-corporate-legal-innovation-conference-2026",
+      "baseline_record_id": "lth-ey-future-corporate-legal-the-corporate-legal-innovation-conference-2026",
+      "name": "LTH & EY Future Corporate Legal: The Corporate Legal Innovation Conference 2026",
+      "aliases": [],
+      "edition_year": 2026,
+      "start_date": null,
+      "end_date": null,
+      "city": null,
+      "country": null,
+      "venue": null,
+      "attendance_format": null,
+      "organizer": null,
+      "registration_url": null,
+      "official_website": "https://hub.legaltechnologyhub.com/events",
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/20260819015439/https://lthconferences.legaltechnologyhub.com/",
+          "publisher": "Wayback Machine snapshot of LTH Conferences (19 Aug 2026)",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "The organizer's old conference site is gone; its 19 Aug 2026 archived copy lists the event in New York City on 2 December 2026."
+      ]
+    },
+    {
+      "id": "lawfest-2027",
+      "baseline_record_id": "lawfest-2027",
+      "name": "LawFest 2027",
+      "aliases": [],
+      "edition_year": 2027,
+      "start_date": "2027-02-25",
+      "end_date": "2027-02-26",
+      "city": "Auckland",
+      "country": "New Zealand",
+      "venue": "Shed 10",
+      "attendance_format": null,
+      "organizer": null,
+      "registration_url": null,
+      "official_website": "https://www.lawfest.nz/lawfest-27/",
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.lawfest.nz/lawfest-27/",
+          "publisher": "LawFest (official site)",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "The organizer page (opened 22 Dec 2026) lists LawFest 27 on 25 and 26 February 2027 at Shed 10, Auckland, matching the dates in the 10 Oct 2026 research."
       ]
     }
   ],

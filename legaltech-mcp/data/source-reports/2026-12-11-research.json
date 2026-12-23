@@ -1135,7 +1135,7 @@
       "announcement_date": "2026-07-09",
       "buyer": null,
       "investors": "Led by Altos Ventures, with Albatross Investment.",
-      "round": null,
+      "round": "Series B",
       "review_status": "pending",
       "scope": "core",
       "milestones": [
@@ -1155,14 +1155,19 @@
       ],
       "sources": [
         {
-          "label": "知財企業の資金調達額で11番目　韓国ワート、特許AIで日本市場を開拓",
-          "url": "https://prtimes.jp/main/html/rd/p/000000014.000188610.html",
+          "label": "WOWTALE - wert Intelligence raises $10.9M Series B",
+          "url": "https://en.wowtale.net/2026/07/09/234420/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "The SaaS News - wert Intelligence raises $10.88M Series B",
+          "url": "https://www.thesaasnews.com/news/wert-intelligence-raises-10-88m-series-b/",
           "report": "2026-12-11-research.json"
         }
       ],
       "report_evidence": [],
       "notes": [
-        "Issuer later confirmed a July Series B of KRW 16.5 billion. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. Exact first public day is provisional."
+        "Series B of KRW 16.5 billion (about US$10.88M as reported by WOWTALE and The SaaS News), led by Altos Ventures with Albatross Investment following on. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. WOWTALE dates the announcement 9 Jul 2026."
       ]
     },
     {
@@ -2865,8 +2870,8 @@
           "report": "2026-12-11-research.json"
         },
         {
-          "label": "RigaTV - Irish legaltech startup EstateMin raises EUR 1 million",
-          "url": "https://rigatv.com/en/technology/irish-legaltech-startup-estatemin-raises-e1-million-for-us-expansion/",
+          "label": "Irish Times - Legal technology start-up Estatemin raises EUR 1m in pre-seed funding",
+          "url": "https://www.irishtimes.com/business/2026/10/21/legal-technology-start-up-estatemin-raises-1m-in-pre-seed-funding/",
           "report": "2026-12-11-research.json"
         }
       ],
@@ -4423,11 +4428,6 @@
         {
           "label": "piqmarkets",
           "url": "https://piqmarkets.com/story/manifest-buys-immigration-law-firm-diraimondo-schroeder",
-          "report": "2026-12-11-research.json"
-        },
-        {
-          "label": "Wisevoter",
-          "url": "https://wisevoter.com/world/us/2026/12/02/manifest-law-acquires-diraimondo-schroeder-immigration",
           "report": "2026-12-11-research.json"
         }
       ],

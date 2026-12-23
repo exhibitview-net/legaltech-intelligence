@@ -4,6 +4,7 @@ Evidence remains report-derived; running this does not perform fresh web verific
 from pathlib import Path
 import json, re, hashlib, unicodedata
 from public_notes import clean, clean_list
+from dead_links import fix_sources, fix_website
 ROOT=Path(__file__).resolve().parents[1]
 reports=json.loads((ROOT/'data/extracted-reports.json').read_text())
 months='January February March April May June July August September October November December'.split()
@@ -122,14 +123,25 @@ for x in entries:
     extra={'Concorda':[('Concorda - Litigation tech startup Concorda announces $3.8M seed round','https://www.concordahq.com/blog/concorda-seed-round'),
                        ('Legaltech News - Litigation tech startup Concorda announces $3.8M seed round','https://www.law.com/legaltechnews/2026/09/08/litigation-tech-startup-concorda-announces-38m-seed-round-/')],
            'Magnar':[('Gunderson Dettmer - Chile-based Magnar announces $8 million Series A','https://catalyze.gunder.com/en/news-insights/client-news/chile-based-magnar-announces-dollar8-million-series-a'),
-                     ('LatamList - Magnar raises $8M Series A','https://latamlist.com/magnar-raises-8m-series-a/')],
+                     ('LatamList - Magnar raises $8M Series A','https://latamlist.com/magnar-raises-8m-series-a/'),
+                     ('Legaltech News - Latin American legal AI startup Magnar announces $8M Series A','https://www.law.com/legaltechnews/2026/09/08/latin-american-legal-ai-startup-magnar-announces-8m-seed-round-with-law-firm-backing-/')],
            'Etain HighQ modules':[('LegalTechTalk - Thomson Reuters buys Etain\'s HighQ add-on modules','https://www.legaltech-talk.com/thomson-reuters-buys-etains-highq-add-on-modules/')]}
     extra_note={'Concorda':'Company announcement (8 Sep 2026) and Legaltech News coverage added on 22 Dec 2026.',
-                'Magnar':'Adviser announcement and LatamList coverage added on 22 Dec 2026. Gunderson and Legaltech News date the announcement 8 Sep 2026, one day before the date recorded here.',
+                'Magnar':'Adviser announcement, Legaltech News and LatamList coverage added on 22 Dec 2026. Gunderson and Legaltech News both date the announcement 8 Sep 2026, so that date is used; the funding timeline gave 9 Sep.',
                 'Etain HighQ modules':'LegalTechTalk coverage dated 1 Apr 2026 added on 22 Dec 2026; it confirms Thomson Reuters bought the modules.'}
     if x['company_name'] in extra:
         x['sources']+=[{'label':l,'url':u,'report':report_file} for l,u in extra[x['company_name']] for report_file in [x['report_evidence'][0]['report']]]
         x['notes'].append(extra_note[x['company_name']])
+    if x['company_name']=='Magnar':
+        # Gunderson Dettmer and Legaltech News both date the announcement 8 Sep 2026 (checked 22 Dec 2026).
+        x['milestones'][0].update(date='2026-09-08',alternative_dates=['2026-09-09','2026-09-24']);x['announcement_date']='2026-09-08';x['id']='magnar-2026-09-08-funding'
+    if x['company_name']=='Query Juriste':
+        # Lexroom's own announcement is live again at a new address (opened 22 Dec 2026), so the record is reviewed.
+        x['review_status']='reviewed'
+        for m in x['milestones']:m.update(review_status='reviewed',evidence_level='report_primary')
+        x['notes'].append("Lexroom's official announcement, dated 8 Sep 2026, was opened at its new address on 22 Dec 2026, with Tech.eu coverage the same day.")
+    if x['company_name']=='Walter AI':
+        x['notes'].append("Walter's own site is no longer online; BetaKit carries Walter's CEO confirming the deal.")
     if x['company_name']=='Lexbase':
         # Septeo's 3 Sep release describes the acquisition as finalized, so it closed by that date.
         x['milestones'].append({**x['milestones'][0],'kind':'completion','date_precision':'qualified','date_label':'Completed by September 3 (release describes the acquisition as finalized)','alternative_dates':[],'amount':None,'amount_eligible_for_subtotal':False,'notes':'Septeo\'s September 3 release describes the acquisition as finalized; the exact closing day is not stated.'})
@@ -163,6 +175,7 @@ if 'intelligent-legal-solutions' in candidates:
 transactions=sorted(entries+list(candidates.values()),key=lambda x:(x['announcement_date'] or '9999',x['id']))
 # Reader-facing notes: rewrite working chatter from the monthly reports (report_evidence keeps the original text).
 for x in transactions:
+    x['sources']=fix_sources(x['sources']);x['website']=fix_website(x['website'])
     x['notes']=clean_list(x['notes']);x['product']=clean(x['product'])
     for m in x['milestones']:m['notes']=clean(m['notes'])
 assert len({x['id'] for x in transactions})==len(transactions)

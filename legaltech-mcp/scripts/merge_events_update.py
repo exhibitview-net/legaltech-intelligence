@@ -5,6 +5,7 @@ live list (rechecked records keyed by baseline_record_id, new records, past/canc
 log). This keeps every earlier claim, applies the newer values, and writes what changed into notes,
 so nothing from the older research is silently lost. Still supplied research, not ExhibitView verification.
 
+An update can list "dead_urls" (links that no longer load), which are removed from every event's links.
 An update can also drop an existing event: an "exclusions" entry with a baseline_record_id moves that
 event, with all its claims, into "excluded" with the given reason. Notes are rewritten into reader-facing
 wording by public_notes.py, and the merge fails if working chatter would reach readers.
@@ -86,6 +87,12 @@ for e in live['events']:
     p = past.get(e['id'])
     e['notes'].append(f'{asof} research: marked {p.get("status")}. {p.get("evidence", "")}'.strip() if p else f'Not rechecked in the {asof} research.')
     events.append(e)
+# Dead links the update lists ("dead_urls") leave every event's source list and link fields.
+dead = set(upd.get('dead_urls', []))
+for e in events:
+    e['source_urls'] = [x for x in e['source_urls'] if x not in dead]
+    for f in ('official_website', 'registration_url'):
+        if e.get(f) in dead: e[f] = None
 # Existing events the update drops (e.g. aggregator-only listings) move to "excluded" with their claims.
 drop = {x['baseline_record_id']: x for x in upd.get('exclusions', []) if x.get('baseline_record_id')}
 dropped = [e for e in events if e['id'] in drop]

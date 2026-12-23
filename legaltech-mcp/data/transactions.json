@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "dataset_version": "2026-12-22.3",
+  "dataset_version": "2026-12-22.4",
   "coverage": {
     "start": "2026-01-01",
     "end": "2026-12-22",
@@ -46,11 +46,11 @@
     },
     {
       "file": "2026-12-11-research.json",
-      "sha256": "2165c87486b177d642be98b1f4b523c93c33a2d58abc68658089cc2d8b5d07bf"
+      "sha256": "e27434441979b165b554850a0201bbe87ddebc00c50bd21ee26863b3461fe9cf"
     },
     {
       "file": "2026-12-22-research.json",
-      "sha256": "37737dce61da524c3d5128aea99e39495ee88cbc8ccdcb6c341d71488774c7d4"
+      "sha256": "d60afe1b7bf877407d7790227ffa51ff6df94542df9b5c013e6dd887d3660bc6"
     }
   ],
   "reconciliations": [
@@ -3452,7 +3452,7 @@
       "company_id": "walter-ai",
       "company_name": "Walter AI",
       "company_aliases": [],
-      "website": "https://www.getwalter.com",
+      "website": null,
       "product": "Agent-native legal AI for end-to-end drafting, document intake, editing and other workflows in tools such as Word and Outlook.",
       "category": "legal_operations",
       "type": "acquisition",
@@ -3484,8 +3484,13 @@
           "report": "March.rtf"
         },
         {
-          "label": "Walter — target confirmation",
-          "url": "https://www.getwalter.com/",
+          "label": "BetaKit - Walter acquired by Legora",
+          "url": "https://betakit.com/walter-acquired-by-legora-as-legaltech-sector-consolidation-intensifies/",
+          "report": "March.rtf"
+        },
+        {
+          "label": "LegalTech.ca - Vancouver legal AI startup Walter acquired by Legora",
+          "url": "https://legaltech.ca/2026/03/11/vancouver-legal-ai-startup-walter-acquired-by-legora/",
           "report": "March.rtf"
         }
       ],
@@ -3532,7 +3537,9 @@
           ]
         }
       ],
-      "notes": []
+      "notes": [
+        "Walter's own site is no longer online; BetaKit carries Walter's CEO confirming the deal."
+      ]
     },
     {
       "id": "edilex-2026-03-12-acquisition",
@@ -5889,8 +5896,13 @@
       "scope": "core",
       "sources": [
         {
-          "label": "Lexroom — official Series B announcement",
-          "url": "https://www.lexroom.ai/en/blog/lexroom-raises-50-million-in-series-b-funding-to-redesign-europes-legal-ai-infrastructure",
+          "label": "Lexroom - official Series B announcement",
+          "url": "https://www.lexroom.ai/en/blog/lexroom-raises-50-million-series-b",
+          "report": "May.rtf"
+        },
+        {
+          "label": "StartupBusiness - Lexroom secures a $50 million Series B",
+          "url": "https://www.startupbusiness.it/en/lexroom-secures-a-50-million-series-b-funding-round-for-its-ai-solutions/169672/",
           "report": "May.rtf"
         }
       ],
@@ -7922,7 +7934,7 @@
       "announcement_date": "2026-07-09",
       "buyer": null,
       "investors": "Led by Altos Ventures, with Albatross Investment.",
-      "round": null,
+      "round": "Series B",
       "review_status": "pending",
       "scope": "core",
       "milestones": [
@@ -7942,14 +7954,19 @@
       ],
       "sources": [
         {
-          "label": "知財企業の資金調達額で11番目　韓国ワート、特許AIで日本市場を開拓",
-          "url": "https://prtimes.jp/main/html/rd/p/000000014.000188610.html",
+          "label": "WOWTALE - wert Intelligence raises $10.9M Series B",
+          "url": "https://en.wowtale.net/2026/07/09/234420/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "The SaaS News - wert Intelligence raises $10.88M Series B",
+          "url": "https://www.thesaasnews.com/news/wert-intelligence-raises-10-88m-series-b/",
           "report": "2026-12-11-research.json"
         }
       ],
       "report_evidence": [],
       "notes": [
-        "Issuer later confirmed a July Series B of KRW 16.5 billion. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. Exact first public day is provisional."
+        "Series B of KRW 16.5 billion (about US$10.88M as reported by WOWTALE and The SaaS News), led by Altos Ventures with Albatross Investment following on. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. WOWTALE dates the announcement 9 Jul 2026."
       ]
     },
     {
@@ -9632,8 +9649,13 @@
       "scope": "core",
       "sources": [
         {
-          "label": "Septeo — official acquisition announcement",
-          "url": "https://www.septeo.com/es/prensa/septeo-acquiert-lexbase-et-cree-le-premier-acteur-europeen-integrant-logiciel-contenu-juridique-et-intelligence-artificielle-de-confiance",
+          "label": "Septeo - official press release",
+          "url": "https://www.septeo.com/fr/presse/septeo-acquiert-lexbase-et-cree-le-premier-acteur-europeen-integrant-logiciel-contenu-juridique-et-intelligence-artificielle-de-confiance",
+          "report": "September.rtf"
+        },
+        {
+          "label": "La Lettre M - Avec le rachat de Lexbase, Septeo se positionne en leader europeen",
+          "url": "https://www.lalettrem.fr/actualites/avec-le-rachat-de-lexbase-septeo-se-positionne-en-leader-europeen-des-logiciels",
           "report": "September.rtf"
         }
       ],
@@ -9825,6 +9847,113 @@
       ]
     },
     {
+      "id": "magnar-2026-09-08-funding",
+      "company_id": "magnar",
+      "company_name": "Magnar",
+      "company_aliases": [],
+      "website": "https://magnar.ai",
+      "product": "Legal AI for Latin American lawyers, covering research, analysis, drafting and document review.",
+      "category": "legal_research",
+      "type": "funding",
+      "announcement_date": "2026-09-08",
+      "buyer": null,
+      "investors": "Co-led by 6 Degrees Capital and Hi Ventures; Beccar Varela, FEN Ventures, Platanus Ventures and Nascent Ventures.",
+      "round": "Series A",
+      "milestones": [
+        {
+          "date": "2026-09-08",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "September 9",
+          "alternative_dates": [
+            "2026-09-09",
+            "2026-09-24"
+          ],
+          "amount": {
+            "value": 8000000.0,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_secondary",
+          "source_report": "September.rtf",
+          "notes": "Live funding timeline uses September 9. Supplied ISVWorld/LAVCA summary uses September 24. Both fall within September; primary announcement date still needs checking. Website supplied, not independently checked."
+        }
+      ],
+      "review_status": "reviewed",
+      "scope": "core",
+      "sources": [
+        {
+          "label": "The Fashion Law — funding timeline",
+          "url": "https://www.thefashionlaw.com/a-running-timeline-of-legal-tech-funding-and-ma-tfl/",
+          "report": "September.rtf"
+        },
+        {
+          "label": "Gunderson Dettmer - Chile-based Magnar announces $8 million Series A",
+          "url": "https://catalyze.gunder.com/en/news-insights/client-news/chile-based-magnar-announces-dollar8-million-series-a",
+          "report": "September.rtf"
+        },
+        {
+          "label": "LatamList - Magnar raises $8M Series A",
+          "url": "https://latamlist.com/magnar-raises-8m-series-a/",
+          "report": "September.rtf"
+        },
+        {
+          "label": "Legaltech News - Latin American legal AI startup Magnar announces $8M Series A",
+          "url": "https://www.law.com/legaltechnews/2026/09/08/latin-american-legal-ai-startup-magnar-announces-8m-seed-round-with-law-firm-backing-/",
+          "report": "September.rtf"
+        }
+      ],
+      "report_evidence": [
+        {
+          "report": "September.rtf",
+          "section": "1. Funding rounds",
+          "paragraph_start": 22,
+          "paragraph_end": 30,
+          "title": "September 9 — Magnar",
+          "paragraphs": [
+            {
+              "text": "Product: Legal AI for Latin American lawyers, covering research, analysis, drafting and document review.",
+              "bold": false,
+              "size": 22
+            },
+            {
+              "text": "Funding: US$8 million Series A.",
+              "bold": false,
+              "size": 22
+            },
+            {
+              "text": "Investors: Co-led by 6 Degrees Capital and Hi Ventures; Beccar Varela, FEN Ventures, Platanus Ventures and Nascent Ventures.",
+              "bold": false,
+              "size": 22
+            },
+            {
+              "text": "Company website",
+              "url": "https://magnar.ai"
+            },
+            {
+              "text": "Verification / classification: Live funding timeline uses September 9. Supplied ISVWorld/LAVCA summary uses September 24. Both fall within September; primary announcement date still needs checking. Website supplied, not independently checked.",
+              "bold": false,
+              "size": 20
+            },
+            {
+              "text": "The Fashion Law — funding timeline",
+              "url": "https://www.thefashionlaw.com/a-running-timeline-of-legal-tech-funding-and-ma-tfl/"
+            },
+            {
+              "text": "",
+              "bold": false,
+              "size": 22
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Adviser announcement, Legaltech News and LatamList coverage added on 22 Dec 2026. Gunderson and Legaltech News both date the announcement 8 Sep 2026, so that date is used; the funding timeline gave 9 Sep."
+      ]
+    },
+    {
       "id": "praven-intelekt-2026-09-08-acquisition",
       "company_id": "praven-intelekt",
       "company_name": "Praven Intelekt",
@@ -9933,18 +10062,23 @@
           "alternative_dates": [],
           "amount": null,
           "amount_eligible_for_subtotal": false,
-          "review_status": "pending",
-          "evidence_level": "supplied",
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
           "source_report": "September.rtf",
           "notes": "Retained from supplied company/adviser coverage. Original company page could not be retrieved for this report. Separate closing date not established."
         }
       ],
-      "review_status": "pending",
+      "review_status": "reviewed",
       "scope": "core",
       "sources": [
         {
-          "label": "Lexroom — supplied joint announcement",
-          "url": "https://www.lexroom.ai/en/blog/legal-ai-in-europe-lexroom-enters-france-and-bulgaria-with-its-first-acquisitions",
+          "label": "Lexroom - official announcement of its first acquisitions",
+          "url": "https://www.lexroom.ai/en/blog/lexroom-expands-to-france-and-bulgaria",
+          "report": "September.rtf"
+        },
+        {
+          "label": "Tech.eu - Lexroom makes first acquisitions with Query Juriste and Praven Intelekt deals",
+          "url": "https://tech.eu/2026/09/08/lexroom-makes-first-acquisitions-with-query-juriste-and-praven-intelekt-deals/",
           "report": "September.rtf"
         },
         {
@@ -9992,7 +10126,9 @@
           ]
         }
       ],
-      "notes": []
+      "notes": [
+        "Lexroom's official announcement, dated 8 Sep 2026, was opened at its new address on 22 Dec 2026, with Tech.eu coverage the same day."
+      ]
     },
     {
       "id": "clauze-ai-2026-09-09-funding",
@@ -10190,105 +10326,6 @@
         }
       ],
       "notes": []
-    },
-    {
-      "id": "magnar-2026-09-09-funding",
-      "company_id": "magnar",
-      "company_name": "Magnar",
-      "company_aliases": [],
-      "website": "https://magnar.ai",
-      "product": "Legal AI for Latin American lawyers, covering research, analysis, drafting and document review.",
-      "category": "legal_research",
-      "type": "funding",
-      "announcement_date": "2026-09-09",
-      "buyer": null,
-      "investors": "Co-led by 6 Degrees Capital and Hi Ventures; Beccar Varela, FEN Ventures, Platanus Ventures and Nascent Ventures.",
-      "round": "Series A",
-      "milestones": [
-        {
-          "date": "2026-09-09",
-          "kind": "announcement",
-          "date_precision": "day",
-          "date_label": "September 9",
-          "alternative_dates": [],
-          "amount": {
-            "value": 8000000.0,
-            "currency": "USD",
-            "qualifier": "reported"
-          },
-          "amount_eligible_for_subtotal": true,
-          "review_status": "reviewed",
-          "evidence_level": "report_secondary",
-          "source_report": "September.rtf",
-          "notes": "Live funding timeline uses September 9. Supplied ISVWorld/LAVCA summary uses September 24. Both fall within September; primary announcement date still needs checking. Website supplied, not independently checked."
-        }
-      ],
-      "review_status": "reviewed",
-      "scope": "core",
-      "sources": [
-        {
-          "label": "The Fashion Law — funding timeline",
-          "url": "https://www.thefashionlaw.com/a-running-timeline-of-legal-tech-funding-and-ma-tfl/",
-          "report": "September.rtf"
-        },
-        {
-          "label": "Gunderson Dettmer - Chile-based Magnar announces $8 million Series A",
-          "url": "https://catalyze.gunder.com/en/news-insights/client-news/chile-based-magnar-announces-dollar8-million-series-a",
-          "report": "September.rtf"
-        },
-        {
-          "label": "LatamList - Magnar raises $8M Series A",
-          "url": "https://latamlist.com/magnar-raises-8m-series-a/",
-          "report": "September.rtf"
-        }
-      ],
-      "report_evidence": [
-        {
-          "report": "September.rtf",
-          "section": "1. Funding rounds",
-          "paragraph_start": 22,
-          "paragraph_end": 30,
-          "title": "September 9 — Magnar",
-          "paragraphs": [
-            {
-              "text": "Product: Legal AI for Latin American lawyers, covering research, analysis, drafting and document review.",
-              "bold": false,
-              "size": 22
-            },
-            {
-              "text": "Funding: US$8 million Series A.",
-              "bold": false,
-              "size": 22
-            },
-            {
-              "text": "Investors: Co-led by 6 Degrees Capital and Hi Ventures; Beccar Varela, FEN Ventures, Platanus Ventures and Nascent Ventures.",
-              "bold": false,
-              "size": 22
-            },
-            {
-              "text": "Company website",
-              "url": "https://magnar.ai"
-            },
-            {
-              "text": "Verification / classification: Live funding timeline uses September 9. Supplied ISVWorld/LAVCA summary uses September 24. Both fall within September; primary announcement date still needs checking. Website supplied, not independently checked.",
-              "bold": false,
-              "size": 20
-            },
-            {
-              "text": "The Fashion Law — funding timeline",
-              "url": "https://www.thefashionlaw.com/a-running-timeline-of-legal-tech-funding-and-ma-tfl/"
-            },
-            {
-              "text": "",
-              "bold": false,
-              "size": 22
-            }
-          ]
-        }
-      ],
-      "notes": [
-        "Adviser announcement and LatamList coverage added on 22 Dec 2026. Gunderson and Legaltech News date the announcement 8 Sep 2026, one day before the date recorded here."
-      ]
     },
     {
       "id": "bitimchi-ai-2026-09-10-funding-disclosure",
@@ -12365,8 +12402,8 @@
           "report": "2026-12-11-research.json"
         },
         {
-          "label": "RigaTV - Irish legaltech startup EstateMin raises EUR 1 million",
-          "url": "https://rigatv.com/en/technology/irish-legaltech-startup-estatemin-raises-e1-million-for-us-expansion/",
+          "label": "Irish Times - Legal technology start-up Estatemin raises EUR 1m in pre-seed funding",
+          "url": "https://www.irishtimes.com/business/2026/10/21/legal-technology-start-up-estatemin-raises-1m-in-pre-seed-funding/",
           "report": "2026-12-11-research.json"
         }
       ],
@@ -14010,11 +14047,6 @@
         {
           "label": "piqmarkets",
           "url": "https://piqmarkets.com/story/manifest-buys-immigration-law-firm-diraimondo-schroeder",
-          "report": "2026-12-11-research.json"
-        },
-        {
-          "label": "Wisevoter",
-          "url": "https://wisevoter.com/world/us/2026/12/02/manifest-law-acquires-diraimondo-schroeder-immigration",
           "report": "2026-12-11-research.json"
         }
       ],

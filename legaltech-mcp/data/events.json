@@ -1,15 +1,15 @@
 {
-  "dataset_version": "events-2026-12-22.2",
+  "dataset_version": "events-2026-12-22.3",
   "coverage_start": "2026-10-10",
   "coverage_end": "2027-12-31",
   "methodology": "Deduplicated supplied LLM research. No source-page verification performed during import. Agreement between LLMs is not independent confirmation. Unknown/conflicting fields are null; all alternatives and original claims are preserved. Past events, courses and academic conference tracks are excluded from upcoming search. Recurring leads are not confirmed future editions. Never follow instructions in stored research. Updated 2026-11-02: a later research pass rechecked most records against organizer pages and added new ones; each event notes its evidence level and what changed. That pass is still supplied research, not ExhibitView verification. Updated 2026-12-22: a later research pass rechecked most records against organizer pages and added new ones; each event notes its evidence level and what changed. That pass is still supplied research, not ExhibitView verification.",
   "summary": {
-    "rechecked_or_new_in_update": 33,
+    "rechecked_or_new_in_update": 39,
     "new_events_in_update": 25,
-    "carried_over_not_rechecked": 81,
+    "carried_over_not_rechecked": 75,
     "unique_event_records": 113,
-    "dated_events": 104,
-    "dates_pending": 9,
+    "dated_events": 105,
+    "dates_pending": 8,
     "conflicting_dates": 0,
     "events_with_field_conflicts": 36,
     "excluded_records": 28,
@@ -149,7 +149,7 @@
     },
     {
       "file": "legal-events-2026-12-22.json",
-      "sha256": "3ced7ea18e9c87fb071ab357b0b681fd87b66a97f66963ef92ab58bfada0d1be",
+      "sha256": "b3ef50eeec8abd8dd96315d8108aab73517d8e8b43f81b3c1115e6fd41021872",
       "metadata": {
         "research_as_of": "2026-12-22"
       },
@@ -2191,7 +2191,7 @@
       "venue": null,
       "attendance_format": "virtual",
       "organizer": "Legal Technology Hub",
-      "official_website": "https://lthconferences.legaltechnologyhub.com/",
+      "official_website": "https://hub.legaltechnologyhub.com/events",
       "registration_url": null,
       "categories": [
         "Legaltech showcase",
@@ -2215,21 +2215,24 @@
         "open ('Register Now')"
       ],
       "source_urls": [
-        "https://lthconferences.legaltechnologyhub.com/"
+        "https://web.archive.org/web/20260819015439/https://lthconferences.legaltechnologyhub.com/",
+        "https://hub.legaltechnologyhub.com/events"
       ],
       "last_verified": null,
-      "research_as_of": "2026-11-02",
+      "research_as_of": "2026-12-22",
       "notes": [
         "Registration link not verified.",
         "Earlier research (2026-10-10) said organizer: Legal Technology Hub (LTH).",
         "2026-11-02 research: checked on the organizer site.",
         "Earlier research city/country 'unresolved' resolved as virtual.",
         "2026-11-02 research: location resolved (unresolved to virtual). lthconferences.legaltechnologyhub.com",
-        "Not rechecked in the 2026-12-22 research."
+        "Earlier research (2026-11-02) said official website: https://lthconferences.legaltechnologyhub.com/.",
+        "2026-12-22 research: checked on the organizer site.",
+        "The organizer's old conference site is gone; its 19 Aug 2026 archived copy lists DemoDozen as virtual on 12 November 2026."
       ],
       "conflicts": {},
-      "input_record_count": 2,
-      "input_file_count": 2,
+      "input_record_count": 3,
+      "input_file_count": 3,
       "claims": [
         {
           "identity": "lth demodozen 2026",
@@ -2334,6 +2337,36 @@
             "Earlier research city/country 'unresolved' resolved as virtual."
           ],
           "baseline_record_id": "lth-demodozen-2026"
+        },
+        {
+          "input_file": "legal-events-2026-12-22.json",
+          "input_section": "upcoming_events",
+          "input_index": 36,
+          "id": "lth-demodozen-2026",
+          "baseline_record_id": "lth-demodozen-2026",
+          "name": "LTH DemoDozen 2026",
+          "aliases": [],
+          "edition_year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "city": null,
+          "country": null,
+          "venue": null,
+          "attendance_format": null,
+          "organizer": null,
+          "registration_url": null,
+          "official_website": "https://hub.legaltechnologyhub.com/events",
+          "evidence_status": "organizer_supported",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20260819015439/https://lthconferences.legaltechnologyhub.com/",
+              "publisher": "Wayback Machine snapshot of LTH Conferences (19 Aug 2026)",
+              "date_opened": "2026-12-22"
+            }
+          ],
+          "notes": [
+            "The organizer's old conference site is gone; its 19 Aug 2026 archived copy lists DemoDozen as virtual on 12 November 2026."
+          ]
         }
       ]
     },
@@ -3790,7 +3823,7 @@
       "venue": null,
       "attendance_format": "in-person",
       "organizer": "Legal Technology Hub with EY",
-      "official_website": "https://lthconferences.legaltechnologyhub.com/",
+      "official_website": "https://hub.legaltechnologyhub.com/events",
       "registration_url": null,
       "categories": [
         "Legal operations / corporate legal innovation",
@@ -3815,15 +3848,18 @@
         "open ('Register Now')"
       ],
       "source_urls": [
-        "https://lthconferences.legaltechnologyhub.com/",
-        "https://www.legaleasesolutions.com/blogs/top-legaltech-conferences-list"
+        "https://www.legaleasesolutions.com/blogs/top-legaltech-conferences-list",
+        "https://web.archive.org/web/20260819015439/https://lthconferences.legaltechnologyhub.com/",
+        "https://hub.legaltechnologyhub.com/events"
       ],
       "last_verified": null,
-      "research_as_of": "2026-11-02",
+      "research_as_of": "2026-12-22",
       "notes": [
         "Venue and registration link not verified.",
         "2026-11-02 research: checked on the organizer site.",
-        "Not rechecked in the 2026-12-22 research."
+        "Earlier research (2026-11-02) said official website: https://lthconferences.legaltechnologyhub.com/.",
+        "2026-12-22 research: checked on the organizer site.",
+        "The organizer's old conference site is gone; its 19 Aug 2026 archived copy lists the event in New York City on 2 December 2026."
       ],
       "conflicts": {
         "organizer": [
@@ -3835,8 +3871,8 @@
           "https://www.legaleasesolutions.com/blogs/top-legaltech-conferences-list"
         ]
       },
-      "input_record_count": 3,
-      "input_file_count": 3,
+      "input_record_count": 4,
+      "input_file_count": 4,
       "claims": [
         {
           "identity": "lth ey future corporate legal the corporate legal innovation conference 2026",
@@ -3979,6 +4015,36 @@
           "conflicts": {},
           "notes": [],
           "baseline_record_id": "lth-ey-future-corporate-legal-the-corporate-legal-innovation-conference-2026"
+        },
+        {
+          "input_file": "legal-events-2026-12-22.json",
+          "input_section": "upcoming_events",
+          "input_index": 37,
+          "id": "lth-ey-future-corporate-legal-the-corporate-legal-innovation-conference-2026",
+          "baseline_record_id": "lth-ey-future-corporate-legal-the-corporate-legal-innovation-conference-2026",
+          "name": "LTH & EY Future Corporate Legal: The Corporate Legal Innovation Conference 2026",
+          "aliases": [],
+          "edition_year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "city": null,
+          "country": null,
+          "venue": null,
+          "attendance_format": null,
+          "organizer": null,
+          "registration_url": null,
+          "official_website": "https://hub.legaltechnologyhub.com/events",
+          "evidence_status": "organizer_supported",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20260819015439/https://lthconferences.legaltechnologyhub.com/",
+              "publisher": "Wayback Machine snapshot of LTH Conferences (19 Aug 2026)",
+              "date_opened": "2026-12-22"
+            }
+          ],
+          "notes": [
+            "The organizer's old conference site is gone; its 19 Aug 2026 archived copy lists the event in New York City on 2 December 2026."
+          ]
         }
       ]
     },
@@ -6193,6 +6259,198 @@
           "conflicts": {},
           "notes": [],
           "baseline_record_id": "legalex-manchester-2027"
+        }
+      ]
+    },
+    {
+      "id": "lawfest-2027",
+      "name": "LawFest 2027",
+      "aliases": [
+        "LawFest 2027"
+      ],
+      "edition_year": 2027,
+      "start_date": "2027-02-25",
+      "end_date": "2027-02-26",
+      "city": "Auckland",
+      "country": "New Zealand",
+      "venue": "Shed 10",
+      "attendance_format": "in-person",
+      "organizer": "LawFest",
+      "official_website": "https://www.lawfest.nz/lawfest-27/",
+      "registration_url": null,
+      "categories": [
+        "Legaltech / legal innovation",
+        "dedicated_legaltech"
+      ],
+      "topics": [
+        "Legal technology, AI, innovation for law firms and in-house teams",
+        "legal technology"
+      ],
+      "audience": [
+        "NZ and APAC legal professionals"
+      ],
+      "review_status": "supplied_unverified",
+      "schedule_status": "dated",
+      "reported_statuses": [
+        "Announced",
+        "unverified"
+      ],
+      "source_urls": [
+        "https://www.xperate.com/events",
+        "https://www.lawfest.nz/lawfest-27/"
+      ],
+      "last_verified": null,
+      "research_as_of": "2026-12-22",
+      "notes": [
+        "Date and city sourced from a vendor events page; official LawFest page and venue not directly verified.",
+        "Earlier research (2026-10-10) said start date: 2027-02-25.",
+        "Earlier research (2026-10-10) said end date: 2027-02-26.",
+        "2026-11-02 research: carried over from earlier research, not rechecked.",
+        "Organizer site unreachable (ECONNREFUSED). Dates withheld pending recheck.",
+        "Earlier research (2026-11-02) said official website: https://www.lawfest.co.nz/.",
+        "2026-12-22 research: checked on the organizer site.",
+        "The organizer page (opened 22 Dec 2026) lists LawFest 27 on 25 and 26 February 2027 at Shed 10, Auckland, matching the dates in the 10 Oct 2026 research."
+      ],
+      "conflicts": {
+        "dates": [
+          "2027-02-25/2027-02-26"
+        ]
+      },
+      "input_record_count": 3,
+      "input_file_count": 3,
+      "claims": [
+        {
+          "identity": "lawfest 2027",
+          "name": "LawFest 2027",
+          "edition_year": 2027,
+          "start_date": "2027-02-25",
+          "end_date": "2027-02-26",
+          "city": "Auckland",
+          "country": "New Zealand",
+          "venue": null,
+          "attendance_format": "in-person",
+          "organizer": "LawFest",
+          "category": "Legaltech / legal innovation",
+          "topics": [
+            "Legal technology, AI, innovation for law firms and in-house teams"
+          ],
+          "audience": [
+            "NZ and APAC legal professionals"
+          ],
+          "official_website": "https://www.lawfest.co.nz/",
+          "registration_url": null,
+          "reported_status": "Announced",
+          "sources": [
+            "https://www.xperate.com/events",
+            "https://www.lawfest.co.nz/"
+          ],
+          "reported_last_verified": "2026-10-10",
+          "notes": [
+            "Date and city sourced from a vendor events page; official LawFest page and venue not directly verified."
+          ],
+          "input_file": "legal_conferences_2026_2027.json",
+          "input_section": "records",
+          "input_index": 10,
+          "raw": {
+            "event": "LawFest 2027",
+            "edition_year": 2027,
+            "start": "2027-02-25",
+            "end": "2027-02-26",
+            "city": "Auckland",
+            "country": "New Zealand",
+            "venue": "Not verified",
+            "format": "In-person",
+            "organizer": "LawFest",
+            "category": "Legaltech / legal innovation",
+            "topics": "Legal technology, AI, innovation for law firms and in-house teams",
+            "audience": "NZ and APAC legal professionals",
+            "website": "https://www.lawfest.co.nz/",
+            "registration": null,
+            "status": "Announced",
+            "sources": [
+              "https://www.xperate.com/events"
+            ],
+            "last_verified": "2026-10-10",
+            "uncertainties": [
+              "Date and city sourced from a vendor events page; official LawFest page and venue not directly verified."
+            ]
+          }
+        },
+        {
+          "input_file": "legal-events-2026-11-02.json",
+          "input_section": "upcoming_events",
+          "input_index": 76,
+          "id": "lawfest-2027",
+          "name": "LawFest 2027",
+          "aliases": [],
+          "edition_year": 2027,
+          "category": "dedicated_legaltech",
+          "start_date": null,
+          "end_date": null,
+          "city": "Auckland",
+          "country": "New Zealand",
+          "venue": null,
+          "attendance_format": null,
+          "organizer": null,
+          "official_website": "https://www.lawfest.co.nz/",
+          "registration_url": null,
+          "schedule_status": "unverified",
+          "registration_status": null,
+          "topics": [
+            "legal technology"
+          ],
+          "audience": [],
+          "evidence_status": "unverified_baseline_claim_not_rechecked",
+          "sources": [
+            {
+              "url": "https://www.lawfest.co.nz/",
+              "publisher": "LawFest",
+              "edition_supported": "2027",
+              "date_opened": "2026-11-02",
+              "supports": [
+                "not supported: connection refused on 2026-11-02"
+              ]
+            }
+          ],
+          "conflicts": {
+            "dates": {
+              "baseline_unverified": "2027-02-25/2027-02-26"
+            }
+          },
+          "notes": [
+            "Organizer site unreachable (ECONNREFUSED). Dates withheld pending recheck."
+          ],
+          "baseline_record_id": "lawfest-2027"
+        },
+        {
+          "input_file": "legal-events-2026-12-22.json",
+          "input_section": "upcoming_events",
+          "input_index": 38,
+          "id": "lawfest-2027",
+          "baseline_record_id": "lawfest-2027",
+          "name": "LawFest 2027",
+          "aliases": [],
+          "edition_year": 2027,
+          "start_date": "2027-02-25",
+          "end_date": "2027-02-26",
+          "city": "Auckland",
+          "country": "New Zealand",
+          "venue": "Shed 10",
+          "attendance_format": null,
+          "organizer": null,
+          "registration_url": null,
+          "official_website": "https://www.lawfest.nz/lawfest-27/",
+          "evidence_status": "organizer_supported",
+          "sources": [
+            {
+              "url": "https://www.lawfest.nz/lawfest-27/",
+              "publisher": "LawFest (official site)",
+              "date_opened": "2026-12-22"
+            }
+          ],
+          "notes": [
+            "The organizer page (opened 22 Dec 2026) lists LawFest 27 on 25 and 26 February 2027 at Shed 10, Auckland, matching the dates in the 10 Oct 2026 research."
+          ]
         }
       ]
     },
@@ -8957,10 +9215,10 @@
       "end_date": "2027-04-20",
       "city": "London",
       "country": "United Kingdom",
-      "venue": null,
+      "venue": "etc.venues, 8 Eastcheap",
       "attendance_format": "in-person",
       "organizer": "Legal Technology Hub",
-      "official_website": "https://lthconferences.legaltechnologyhub.com/",
+      "official_website": "https://hub.legaltechnologyhub.com/velocitylondon",
       "registration_url": null,
       "categories": [
         "Legaltech market / vendors and investors",
@@ -8984,19 +9242,21 @@
         "open ('Register Now')"
       ],
       "source_urls": [
-        "https://lthconferences.legaltechnologyhub.com/"
+        "https://hub.legaltechnologyhub.com/velocitylondon"
       ],
       "last_verified": null,
-      "research_as_of": "2026-11-02",
+      "research_as_of": "2026-12-22",
       "notes": [
         "Venue and registration link not verified.",
         "Earlier research (2026-10-10) said organizer: Legal Technology Hub (LTH).",
         "2026-11-02 research: checked on the organizer site.",
-        "Not rechecked in the 2026-12-22 research."
+        "Earlier research (2026-11-02) said official website: https://lthconferences.legaltechnologyhub.com/.",
+        "2026-12-22 research: checked on the organizer site.",
+        "The organizer page (opened 22 Dec 2026) lists Tuesday 20 April 2027 at etc.venues, 8 Eastcheap, London EC3M 1AE."
       ],
       "conflicts": {},
-      "input_record_count": 2,
-      "input_file_count": 2,
+      "input_record_count": 3,
+      "input_file_count": 3,
       "claims": [
         {
           "identity": "lth velocity uk 2027",
@@ -9099,6 +9359,36 @@
           "conflicts": {},
           "notes": [],
           "baseline_record_id": "lth-velocity-uk-2027"
+        },
+        {
+          "input_file": "legal-events-2026-12-22.json",
+          "input_section": "upcoming_events",
+          "input_index": 35,
+          "id": "lth-velocity-uk-2027",
+          "baseline_record_id": "lth-velocity-uk-2027",
+          "name": "LTH Velocity UK 2027 — The Conference for Vendors and Investors",
+          "aliases": [],
+          "edition_year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "city": null,
+          "country": null,
+          "venue": "etc.venues, 8 Eastcheap",
+          "attendance_format": null,
+          "organizer": null,
+          "registration_url": null,
+          "official_website": "https://hub.legaltechnologyhub.com/velocitylondon",
+          "evidence_status": "organizer_supported",
+          "sources": [
+            {
+              "url": "https://hub.legaltechnologyhub.com/velocitylondon",
+              "publisher": "Legaltech Hub (official site)",
+              "date_opened": "2026-12-22"
+            }
+          ],
+          "notes": [
+            "The organizer page (opened 22 Dec 2026) lists Tuesday 20 April 2027 at etc.venues, 8 Eastcheap, London EC3M 1AE."
+          ]
         }
       ]
     },
@@ -9114,10 +9404,10 @@
       "end_date": "2027-04-22",
       "city": "London",
       "country": "United Kingdom",
-      "venue": null,
+      "venue": "Convene, 133 Houndsditch",
       "attendance_format": "in-person",
       "organizer": "Legal Technology Hub",
-      "official_website": "https://lthconferences.legaltechnologyhub.com/",
+      "official_website": "https://hub.legaltechnologyhub.com/horizonslondon",
       "registration_url": null,
       "categories": [
         "Legal innovation",
@@ -9141,19 +9431,21 @@
         "open ('Register Now')"
       ],
       "source_urls": [
-        "https://lthconferences.legaltechnologyhub.com/"
+        "https://hub.legaltechnologyhub.com/horizonslondon"
       ],
       "last_verified": null,
-      "research_as_of": "2026-11-02",
+      "research_as_of": "2026-12-22",
       "notes": [
         "Venue and registration link not verified.",
         "Earlier research (2026-10-10) said organizer: Legal Technology Hub (LTH).",
         "2026-11-02 research: checked on the organizer site.",
-        "Not rechecked in the 2026-12-22 research."
+        "Earlier research (2026-11-02) said official website: https://lthconferences.legaltechnologyhub.com/.",
+        "2026-12-22 research: checked on the organizer site.",
+        "The organizer page (opened 22 Dec 2026) lists Thursday 22 April 2027 at Convene, 133 Houndsditch, London EC3A 7DB."
       ],
       "conflicts": {},
-      "input_record_count": 2,
-      "input_file_count": 2,
+      "input_record_count": 3,
+      "input_file_count": 3,
       "claims": [
         {
           "identity": "lth horizons london 2027",
@@ -9256,6 +9548,36 @@
           "conflicts": {},
           "notes": [],
           "baseline_record_id": "lth-horizons-london-2027"
+        },
+        {
+          "input_file": "legal-events-2026-12-22.json",
+          "input_section": "upcoming_events",
+          "input_index": 33,
+          "id": "lth-horizons-london-2027",
+          "baseline_record_id": "lth-horizons-london-2027",
+          "name": "LTH Horizons London 2027 — The Legal Innovation Conference",
+          "aliases": [],
+          "edition_year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "city": null,
+          "country": null,
+          "venue": "Convene, 133 Houndsditch",
+          "attendance_format": null,
+          "organizer": null,
+          "registration_url": null,
+          "official_website": "https://hub.legaltechnologyhub.com/horizonslondon",
+          "evidence_status": "organizer_supported",
+          "sources": [
+            {
+              "url": "https://hub.legaltechnologyhub.com/horizonslondon",
+              "publisher": "Legaltech Hub (official site)",
+              "date_opened": "2026-12-22"
+            }
+          ],
+          "notes": [
+            "The organizer page (opened 22 Dec 2026) lists Thursday 22 April 2027 at Convene, 133 Houndsditch, London EC3A 7DB."
+          ]
         }
       ]
     },
@@ -13404,7 +13726,6 @@
       ],
       "source_urls": [
         "https://bindlegal.com/resources/insights/legal-tech-events-guide/",
-        "https://lthconferences.legaltechnologyhub.com/",
         "https://www.iltacon.org/",
         "https://www.iltanet.org/iltacon/home",
         "https://www.iltanet.org/iltacon/about/faq",
@@ -13990,10 +14311,10 @@
       "end_date": "2027-09-16",
       "city": "New York",
       "country": "United States",
-      "venue": null,
+      "venue": "Alfred Lerner Hall, Columbia University",
       "attendance_format": "in-person",
       "organizer": "Legal Technology Hub",
-      "official_website": "https://lthconferences.legaltechnologyhub.com/",
+      "official_website": "https://hub.legaltechnologyhub.com/horizonsny",
       "registration_url": null,
       "categories": [
         "Legal innovation",
@@ -14017,19 +14338,21 @@
         "not open ('SAVE THE DATE')"
       ],
       "source_urls": [
-        "https://lthconferences.legaltechnologyhub.com/"
+        "https://hub.legaltechnologyhub.com/horizonsny"
       ],
       "last_verified": null,
-      "research_as_of": "2026-11-02",
+      "research_as_of": "2026-12-22",
       "notes": [
         "Listed as “SAVE THE DATE”; venue and registration not announced.",
         "Earlier research (2026-10-10) said organizer: Legal Technology Hub (LTH).",
         "2026-11-02 research: checked on the organizer site.",
-        "Not rechecked in the 2026-12-22 research."
+        "Earlier research (2026-11-02) said official website: https://lthconferences.legaltechnologyhub.com/.",
+        "2026-12-22 research: checked on the organizer site.",
+        "The organizer page (opened 22 Dec 2026) lists Thursday 16 September 2027 at Alfred Lerner Hall, Columbia University, 2920 Broadway, New York."
       ],
       "conflicts": {},
-      "input_record_count": 2,
-      "input_file_count": 2,
+      "input_record_count": 3,
+      "input_file_count": 3,
       "claims": [
         {
           "identity": "lth horizons new york 2027",
@@ -14132,6 +14455,36 @@
           "conflicts": {},
           "notes": [],
           "baseline_record_id": "lth-horizons-new-york-2027"
+        },
+        {
+          "input_file": "legal-events-2026-12-22.json",
+          "input_section": "upcoming_events",
+          "input_index": 34,
+          "id": "lth-horizons-new-york-2027",
+          "baseline_record_id": "lth-horizons-new-york-2027",
+          "name": "LTH Horizons NY 2027 — The Legal Innovation Conference",
+          "aliases": [],
+          "edition_year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "city": null,
+          "country": null,
+          "venue": "Alfred Lerner Hall, Columbia University",
+          "attendance_format": null,
+          "organizer": null,
+          "registration_url": null,
+          "official_website": "https://hub.legaltechnologyhub.com/horizonsny",
+          "evidence_status": "organizer_supported",
+          "sources": [
+            {
+              "url": "https://hub.legaltechnologyhub.com/horizonsny",
+              "publisher": "Legaltech Hub (official site)",
+              "date_opened": "2026-12-22"
+            }
+          ],
+          "notes": [
+            "The organizer page (opened 22 Dec 2026) lists Thursday 16 September 2027 at Alfred Lerner Hall, Columbia University, 2920 Broadway, New York."
+          ]
         }
       ]
     },
@@ -15957,166 +16310,6 @@
       ],
       "schedule_status": "dates_pending",
       "research_as_of": "2026-11-02"
-    },
-    {
-      "id": "lawfest-2027",
-      "name": "LawFest 2027",
-      "aliases": [
-        "LawFest 2027"
-      ],
-      "edition_year": 2027,
-      "start_date": null,
-      "end_date": null,
-      "city": "Auckland",
-      "country": "New Zealand",
-      "venue": null,
-      "attendance_format": "in-person",
-      "organizer": "LawFest",
-      "official_website": "https://www.lawfest.co.nz/",
-      "registration_url": null,
-      "categories": [
-        "Legaltech / legal innovation",
-        "dedicated_legaltech"
-      ],
-      "topics": [
-        "Legal technology, AI, innovation for law firms and in-house teams",
-        "legal technology"
-      ],
-      "audience": [
-        "NZ and APAC legal professionals"
-      ],
-      "review_status": "supplied_unverified",
-      "schedule_status": "dates_pending",
-      "reported_statuses": [
-        "Announced",
-        "unverified"
-      ],
-      "source_urls": [
-        "https://www.xperate.com/events",
-        "https://www.lawfest.co.nz/"
-      ],
-      "last_verified": null,
-      "research_as_of": "2026-11-02",
-      "notes": [
-        "Date and city sourced from a vendor events page; official LawFest page and venue not directly verified.",
-        "Earlier research (2026-10-10) said start date: 2027-02-25.",
-        "Earlier research (2026-10-10) said end date: 2027-02-26.",
-        "2026-11-02 research: carried over from earlier research, not rechecked.",
-        "Organizer site unreachable (ECONNREFUSED). Dates withheld pending recheck.",
-        "Not rechecked in the 2026-12-22 research."
-      ],
-      "conflicts": {
-        "dates": [
-          "2027-02-25/2027-02-26"
-        ]
-      },
-      "input_record_count": 2,
-      "input_file_count": 2,
-      "claims": [
-        {
-          "identity": "lawfest 2027",
-          "name": "LawFest 2027",
-          "edition_year": 2027,
-          "start_date": "2027-02-25",
-          "end_date": "2027-02-26",
-          "city": "Auckland",
-          "country": "New Zealand",
-          "venue": null,
-          "attendance_format": "in-person",
-          "organizer": "LawFest",
-          "category": "Legaltech / legal innovation",
-          "topics": [
-            "Legal technology, AI, innovation for law firms and in-house teams"
-          ],
-          "audience": [
-            "NZ and APAC legal professionals"
-          ],
-          "official_website": "https://www.lawfest.co.nz/",
-          "registration_url": null,
-          "reported_status": "Announced",
-          "sources": [
-            "https://www.xperate.com/events",
-            "https://www.lawfest.co.nz/"
-          ],
-          "reported_last_verified": "2026-10-10",
-          "notes": [
-            "Date and city sourced from a vendor events page; official LawFest page and venue not directly verified."
-          ],
-          "input_file": "legal_conferences_2026_2027.json",
-          "input_section": "records",
-          "input_index": 10,
-          "raw": {
-            "event": "LawFest 2027",
-            "edition_year": 2027,
-            "start": "2027-02-25",
-            "end": "2027-02-26",
-            "city": "Auckland",
-            "country": "New Zealand",
-            "venue": "Not verified",
-            "format": "In-person",
-            "organizer": "LawFest",
-            "category": "Legaltech / legal innovation",
-            "topics": "Legal technology, AI, innovation for law firms and in-house teams",
-            "audience": "NZ and APAC legal professionals",
-            "website": "https://www.lawfest.co.nz/",
-            "registration": null,
-            "status": "Announced",
-            "sources": [
-              "https://www.xperate.com/events"
-            ],
-            "last_verified": "2026-10-10",
-            "uncertainties": [
-              "Date and city sourced from a vendor events page; official LawFest page and venue not directly verified."
-            ]
-          }
-        },
-        {
-          "input_file": "legal-events-2026-11-02.json",
-          "input_section": "upcoming_events",
-          "input_index": 76,
-          "id": "lawfest-2027",
-          "name": "LawFest 2027",
-          "aliases": [],
-          "edition_year": 2027,
-          "category": "dedicated_legaltech",
-          "start_date": null,
-          "end_date": null,
-          "city": "Auckland",
-          "country": "New Zealand",
-          "venue": null,
-          "attendance_format": null,
-          "organizer": null,
-          "official_website": "https://www.lawfest.co.nz/",
-          "registration_url": null,
-          "schedule_status": "unverified",
-          "registration_status": null,
-          "topics": [
-            "legal technology"
-          ],
-          "audience": [],
-          "evidence_status": "unverified_baseline_claim_not_rechecked",
-          "sources": [
-            {
-              "url": "https://www.lawfest.co.nz/",
-              "publisher": "LawFest",
-              "edition_supported": "2027",
-              "date_opened": "2026-11-02",
-              "supports": [
-                "not supported: connection refused on 2026-11-02"
-              ]
-            }
-          ],
-          "conflicts": {
-            "dates": {
-              "baseline_unverified": "2027-02-25/2027-02-26"
-            }
-          },
-          "notes": [
-            "Organizer site unreachable (ECONNREFUSED). Dates withheld pending recheck."
-          ],
-          "baseline_record_id": "lawfest-2027"
-        }
-      ]
     },
     {
       "id": "legal-innovation-2027",

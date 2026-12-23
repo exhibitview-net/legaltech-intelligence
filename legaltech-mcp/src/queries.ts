@@ -68,7 +68,7 @@ function queryNotes(store:Store,input:Partial<Filter>,{f,list,fuzzy,terms,unknow
   return {...(terms&&(terms.types.length||terms.categories.length)?{query_interpreted_as:{types:terms.types,categories:terms.categories,words:terms.words.map(w=>w.alts[0])}}:{}),
     ...(unknownCategory?{valid_categories:known}:{}),...(fuzzy?{close_spelling_used:true}:{}),...(hidden?{pending_records_hidden:hidden}:{}),...(hint?{hint}:{})};
 }
-const RENAMED:Record<string,string>={'rasa-legal-2026-05-19-funding':'rasa-legal-2026-05-18-funding'};
+const RENAMED:Record<string,string>={'rasa-legal-2026-05-19-funding':'rasa-legal-2026-05-18-funding','magnar-2026-09-09-funding':'magnar-2026-09-08-funding'};
 export function details(store:Store,id:string){
   // Old IDs that were corrected after publication keep working.
   const t=store.get(id)??store.get(RENAMED[id]??'');if(!t)throw new Error('Transaction not found. Use search_transactions to retrieve its ID.');

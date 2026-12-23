@@ -1,7 +1,7 @@
 {
   "report": "2026-12-22-research.json",
   "coverage_end": "2026-12-22",
-  "dataset_version": "2026-12-22.3",
+  "dataset_version": "2026-12-22.4",
   "supersedes": [],
   "inputs": [
     "Supplied research, 2026-12-22 (four deals, primary pages opened)",
