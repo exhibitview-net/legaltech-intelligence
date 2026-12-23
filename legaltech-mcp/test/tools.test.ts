@@ -7,7 +7,8 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {Client,InMemoryTransport} from '@modelcontextprotocol/client';
 import {importDataset,openStore} from '../src/store.ts';
-import {resolve,search} from '../src/queries.ts';
+import {resolve,search,history} from '../src/queries.ts';
+import {reportLabel} from '../src/mcp-core.ts';
 import {createMcpServer} from '../src/mcp.ts';
 import {createAnalyticsConfig} from '../src/analytics.ts';
 
@@ -81,4 +82,15 @@ test('Prompts and server instructions carry examples and the citation rule',asyn
     const events=await client.getPrompt({name:'event_shortlist',arguments:{role:'litigation partner',date_range:'Q1 2027',country:'United States'}});
     assert.match((events.messages[0].content as {text:string}).text,/unverified date/);
   }finally{await close();}
+});
+// 23 Dec 2026 test: "Zeno" merged the Dutch startup with the investor Zeno Ventures, and "Legly AB" found nothing.
+test('Investors are matched by their full name and legal endings are ignored',()=>{
+  const z=resolve(store,'Zeno');assert.equal(z.status,'match');assert.deepEqual(z.matches[0].roles,['target']);
+  const v=resolve(store,'Zeno Ventures');assert.equal(v.matches[0].company,'Zeno Ventures');assert.deepEqual(v.matches[0].roles,['investor']);
+  assert.equal(resolve(store,'Legly AB').matches[0].company,'Legly');assert.equal(search(store,{company:'Legly AB'}).total_matches,1);
+  assert.equal(history(store,'Harvey Inc.').total_transactions,history(store,'Harvey').total_transactions);
+});
+test('Source fields show readable report labels, not file names',()=>{
+  assert.equal(reportLabel('September.rtf'),'September 2026 research report');assert.equal(reportLabel('2026-12-11-research.json'),'Research update, 11 Dec 2026');
+  assert.equal(reportLabel('legal-events-2026-11-02.json'),'Events research, 2 Nov 2026');
 });

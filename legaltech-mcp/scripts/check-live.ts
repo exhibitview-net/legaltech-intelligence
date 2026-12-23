@@ -185,6 +185,11 @@ await check('resolve_company',async()=>{
   const key=(toolDefs.get('resolve_company')?.inputSchema?.required||[])[0]||Object.keys(props).find(k=>k!=='telemetry')||'company';
   const r=await tool('resolve_company',{[key]:'harvey.ai'});
   ok(!r.isError&&/harvey/i.test(r.text),'resolve_company("harvey.ai") names Harvey',r.isError?r.text.slice(0,120):undefined);
+  // Zeno (the startup) must not pick up Zeno Ventures' investments; legal endings like AB are ignored.
+  const z=JSON.parse((await tool('resolve_company',{[key]:'Zeno'})).text);
+  ok(z.matches?.[0]?.company==='Zeno'&&!z.matches[0].roles.includes('investor'),'resolve_company("Zeno") is the startup only, not Zeno Ventures',JSON.stringify(z.matches?.[0]?.roles));
+  const l=JSON.parse((await tool('resolve_company',{[key]:'Legly AB'})).text);
+  ok(l.matches?.[0]?.company==='Legly','resolve_company("Legly AB") finds Legly',l.status);
 });
 await check('Reference resource',async()=>{
   const r=await rpc('resources/list');

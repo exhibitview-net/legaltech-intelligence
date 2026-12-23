@@ -134,7 +134,7 @@ for x in entries:
         x['notes'].append(extra_note[x['company_name']])
     if x['company_name']=='Magnar':
         # Gunderson Dettmer and Legaltech News both date the announcement 8 Sep 2026 (checked 22 Dec 2026).
-        x['milestones'][0].update(date='2026-09-08',alternative_dates=['2026-09-09','2026-09-24']);x['announcement_date']='2026-09-08';x['id']='magnar-2026-09-08-funding'
+        x['milestones'][0].update(date='2026-09-08',date_label='September 8',alternative_dates=['2026-09-09','2026-09-24'],notes='Gunderson Dettmer and Legaltech News date the announcement 8 Sep 2026. A live funding timeline used 9 Sep and an ISVWorld/LAVCA summary used 24 Sep.');x['announcement_date']='2026-09-08';x['id']='magnar-2026-09-08-funding'
     if x['company_name']=='Query Juriste':
         # Lexroom's own announcement is live again at a new address (opened 22 Dec 2026), so the record is reviewed.
         x['review_status']='reviewed'

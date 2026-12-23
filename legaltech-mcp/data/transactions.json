@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "dataset_version": "2026-12-22.4",
+  "dataset_version": "2026-12-22.5",
   "coverage": {
     "start": "2026-01-01",
     "end": "2026-12-22",
@@ -50,7 +50,7 @@
     },
     {
       "file": "2026-12-22-research.json",
-      "sha256": "d60afe1b7bf877407d7790227ffa51ff6df94542df9b5c013e6dd887d3660bc6"
+      "sha256": "ba2cc03deb1d3a96641e85b0b3cbc161f6e70a12f9b6675195a0f2f1757360b9"
     }
   ],
   "reconciliations": [
@@ -9864,7 +9864,7 @@
           "date": "2026-09-08",
           "kind": "announcement",
           "date_precision": "day",
-          "date_label": "September 9",
+          "date_label": "September 8",
           "alternative_dates": [
             "2026-09-09",
             "2026-09-24"
@@ -9878,7 +9878,7 @@
           "review_status": "reviewed",
           "evidence_level": "report_secondary",
           "source_report": "September.rtf",
-          "notes": "Live funding timeline uses September 9. Supplied ISVWorld/LAVCA summary uses September 24. Both fall within September; primary announcement date still needs checking. Website supplied, not independently checked."
+          "notes": "Gunderson Dettmer and Legaltech News date the announcement 8 Sep 2026. A live funding timeline used 9 Sep and an ISVWorld/LAVCA summary used 24 Sep."
         }
       ],
       "review_status": "reviewed",

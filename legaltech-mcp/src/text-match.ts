@@ -84,6 +84,13 @@ export function matchWords(hay:string,terms:Terms,fuzzy=false){
   return terms.words.every(g=>g.alts.some(a=>hasWord(hay,a))||fuzzy&&g.plain&&closeWord(toks,g.alts[0]));
 }
 // "harvey.ai" or "https://www.legora.com/" -> host "legora.com" and name "legora". Null when not a domain.
+// Legal-form endings ("Legly AB", "Harvey Inc.", "Zeno B.V.") don't name a different company.
+const LEGAL=new Set(['ab','inc','incorporated','ltd','limited','llc','llp','plc','gmbh','ag','sa','sas','sarl','srl','spa','bv','nv','oy','as','asa','aps','pty','corp','corporation','co','kk','sl','kft','sp','zoo','pte']);
+export function stripLegal(n:string){
+  const toks=n.replace(/[.,]/g,' ').split(/\s+/).filter(Boolean);
+  while(toks.length>1&&LEGAL.has(toks[toks.length-1]))toks.pop();
+  return toks.join(' ');
+}
 export function domainParts(input:string){
   const m=input.trim().toLowerCase().match(/^(?:https?:\/\/)?(?:www\.)?([a-z0-9-]+(?:\.[a-z0-9-]+)+)(?:[/?#].*)?$/);
   if(!m)return null;
