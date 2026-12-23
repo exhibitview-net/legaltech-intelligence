@@ -1,0 +1,53 @@
+{
+  "specVersion": "0.9",
+  "host": {
+    "displayName": "ExhibitView",
+    "identifier": "did:web:exhibitview.net"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:exhibitview.net:exhibitview:agent-card",
+      "displayName": "ExhibitView agent card",
+      "type": "application/json",
+      "url": "https://mcp.exhibitview.net/.well-known/agent.json",
+      "representativeQueries": [
+        "what is ExhibitView",
+        "how do I contact ExhibitView",
+        "book a call with ExhibitView"
+      ]
+    },
+    {
+      "identifier": "urn:air:exhibitview.net:exhibitview:skills",
+      "displayName": "ExhibitView agent skills",
+      "type": "application/json",
+      "url": "https://mcp.exhibitview.net/.well-known/agent-skills/index.json",
+      "representativeQueries": [
+        "how much does ExhibitView Trial Presenter cost",
+        "which ExhibitView product do I need",
+        "book a 15-minute call with ExhibitView"
+      ]
+    },
+    {
+      "identifier": "urn:air:exhibitview.net:exhibitview:llms",
+      "displayName": "ExhibitView product guide for AI (llms.txt)",
+      "type": "text/plain",
+      "url": "https://exhibitview.net/llms.txt",
+      "representativeQueries": [
+        "trial presentation software for lawyers",
+        "does ExhibitView work on Mac",
+        "deposition video sync software"
+      ]
+    },
+    {
+      "identifier": "urn:air:exhibitview.net:exhibitview:pricing",
+      "displayName": "ExhibitView pricing",
+      "type": "text/html",
+      "url": "https://exhibitview.net/pricing/",
+      "representativeQueries": [
+        "ExhibitView price",
+        "trial presentation software under $600",
+        "ExhibitView free trial"
+      ]
+    }
+  ]
+}

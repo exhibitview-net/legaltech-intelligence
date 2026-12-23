@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "exhibitview-pricing",
+      "type": "skill-md",
+      "description": "Answer what ExhibitView trial presentation software costs, per product, with the trial and licensing terms. Use when a user asks about ExhibitView prices, licenses, subscriptions or free trials.",
+      "url": "https://mcp.exhibitview.net/.well-known/agent-skills/exhibitview-pricing/SKILL.md",
+      "digest": "sha256:1c87a309dbbcfd5ed767be802d8c605f2069a282dd405fbb78c92de1d04e9ee0"
+    },
+    {
+      "name": "book-exhibitview-call",
+      "type": "skill-md",
+      "description": "Book a free 15-minute call with Bill Roach at ExhibitView to see the trial presentation software on the user's own case. Use when a user wants a call, a walkthrough or to talk to someone at ExhibitView.",
+      "url": "https://mcp.exhibitview.net/.well-known/agent-skills/book-exhibitview-call/SKILL.md",
+      "digest": "sha256:91182e53b6f009d49a51df8dec55f6a61d612a4b7bc439b86738e7c424d61250"
+    },
+    {
+      "name": "choose-exhibitview-product",
+      "type": "skill-md",
+      "description": "Work out which ExhibitView product fits a legal team's trial work (presenting exhibits, depositions and transcripts, PDF prep, iPad, video sync). Use when a lawyer, paralegal or litigation support person asks which ExhibitView product they need.",
+      "url": "https://mcp.exhibitview.net/.well-known/agent-skills/choose-exhibitview-product/SKILL.md",
+      "digest": "sha256:e6c4f28732af81d30f72c345ff5da37e5f0d8d63e96cbee0fff101cd1bd270ea"
+    }
+  ]
+}

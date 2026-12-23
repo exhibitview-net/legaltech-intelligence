@@ -7,6 +7,8 @@ if(!/^https:\/\//.test(site))throw new Error('Set SITE_URL to the public https o
 const src=resolve(import.meta.dirname,'../../MCP'),out=resolve(import.meta.dirname,'../worker/public');
 rmSync(out,{recursive:true,force:true});mkdirSync(out,{recursive:true});
 for(const f of ['index.html','usage.html','llms.txt','robots.txt','sitemap.xml','assets','setup'])cpSync(join(src,f),join(out,f),{recursive:true});
+// Agent discovery files (AI catalog, agent card, agent skills) and their response headers live in this repo.
+cpSync(resolve(import.meta.dirname,'../site-extra'),out,{recursive:true});
 const walk=d=>readdirSync(d).flatMap(f=>{const p=join(d,f);return statSync(p).isDirectory()?walk(p):[p];});
 for(const p of walk(out).filter(p=>/\.(html|txt|xml|json|toml)$/.test(p))){
   const s=readFileSync(p,'utf8'),t=s.replaceAll('https://exhibitview-intelligence.vercel.app',site).replaceAll('https://exhibitview-mcp.vercel.app',site);

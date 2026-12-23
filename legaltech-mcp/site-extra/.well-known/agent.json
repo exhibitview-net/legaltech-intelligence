@@ -1,0 +1,64 @@
+{
+  "name": "ExhibitView",
+  "description": "ExhibitView makes trial presentation software for lawyers and paralegals who run their own exhibits in court: ExhibitView Trial Presenter, TranscriptPro, PDF+, iTrial for iPad and SyncExpress. This card tells AI agents where to find prices, book a call and get help. ExhibitView does not run a live agent endpoint yet, so every action below is a web page.",
+  "url": "https://exhibitview.net/",
+  "version": "2026-12-23",
+  "provider": {
+    "organization": "ExhibitView Solutions",
+    "url": "https://exhibitview.net/"
+  },
+  "documentationUrl": "https://exhibitview.net/llms.txt",
+  "contact": {
+    "email": "support@exhibitview.net",
+    "phone": "+1-404-247-3596",
+    "phoneNote": "Call or text",
+    "person": {
+      "name": "Bill Roach",
+      "jobTitle": "Partner & VP of Customer Relations",
+      "url": "https://exhibitview.net/about/#bill-roach"
+    }
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": ["text/html"],
+  "defaultOutputModes": ["text/html"],
+  "skills": [
+    {
+      "id": "book-call",
+      "name": "Book a 15-minute call with Bill",
+      "description": "Pick a time for a free 15-minute call with Bill Roach to see ExhibitView on your own case. The scheduler needs a name and an email address.",
+      "url": "https://exhibitview.net/book-a-15-minute-demo/",
+      "tags": ["booking", "sales", "call"]
+    },
+    {
+      "id": "pricing",
+      "name": "Check prices",
+      "description": "Current list prices in US dollars: Trial Presenter $599 per user per year, TranscriptPro $349 per user per year, PDF+ $129 per user per year, iTrial for iPad $99.99 in the App Store, SyncExpress $99 per year plus syncs from about $9 per deposition hour.",
+      "url": "https://exhibitview.net/pricing/",
+      "tags": ["pricing", "licensing"]
+    },
+    {
+      "id": "free-trial",
+      "name": "Start a 5-day free trial",
+      "description": "Trial Presenter, TranscriptPro and PDF+ each have a 5-day free trial on Windows.",
+      "url": "https://exhibitview.net/pricing/",
+      "tags": ["trial"]
+    },
+    {
+      "id": "faq",
+      "name": "Answer common questions",
+      "description": "Who ExhibitView is for, what runs on Windows and iPad, licensing, trials and support.",
+      "url": "https://exhibitview.net/faqs/",
+      "tags": ["faq", "compatibility", "support"]
+    },
+    {
+      "id": "support",
+      "name": "Get support",
+      "description": "Installation help, user guides and the support line.",
+      "url": "https://exhibitview.net/support/",
+      "tags": ["support"]
+    }
+  ]
+}
