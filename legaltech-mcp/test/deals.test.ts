@@ -87,9 +87,9 @@ test('Official MCP client discovers and queries tools and report resources',asyn
   const server=createMcpServer(store),client=new Client({name:'acceptance-tests',version:'1.0.0'});
   const [a,b]=InMemoryTransport.createLinkedPair();await server.connect(a);await client.connect(b);
   try{
-    assert.equal((await client.listTools()).tools.length,6);
+    assert.equal((await client.listTools()).tools.length,7);
     const r=await client.callTool({name:'search_transactions',arguments:{...september,type:'funding'}});assert.equal((r.structuredContent as Record<string,unknown>)?.total_matches,9);
-    const rs=await client.listResources();assert.equal(rs.resources.length,11);
+    const rs=await client.listResources();assert.equal(rs.resources.length,12);
     const rr=await client.readResource({uri:'legaltech://reports/september'});assert(String('text' in rr.contents[0] ? rr.contents[0].text : '').includes('https://www.harvey.ai/'));
     const unknown=await client.callTool({name:'get_transaction',arguments:{transaction_id:'fake'}});assert.equal(unknown.isError,true);
   }finally{await client.close();await server.close();}
@@ -119,7 +119,7 @@ test('Real HTTP MCP connection requires a token and rejects hostile origins and 
   }finally{await new Promise<void>((resolve,reject)=>http.close(e=>e?reject(e):resolve()));}
 });
 
-test('Public opt-in adds anonymous six-tool research while retaining private authentication and safeguards',async()=>{
+test('Public opt-in adds anonymous seven-tool research while retaining private authentication and safeguards',async()=>{
   const token='local-public-compatibility-token';const hash=createHash('sha256').update(token).digest('hex');
   const http=startHttp({store,port:0,tokenHashes:[hash],publicReadOnly:true,allowedOrigins:['https://claude.ai']});await new Promise<void>(r=>http.once('listening',r));
   const addr=http.address();assert(addr&&typeof addr==='object');const url='http://127.0.0.1:'+addr.port;
@@ -135,12 +135,12 @@ test('Public opt-in adds anonymous six-tool research while retaining private aut
     assert.equal((await fetch(url+'/public/mcp',{method:'POST',body:'[]'})).status,400);
     assert.equal((await fetch(url+'/data/transactions.json')).status,404);
     await client.connect(new StreamableHTTPClientTransport(new URL(url+'/public/mcp')));
-    const tools=(await client.listTools()).tools;assert.equal(tools.length,6);assert(tools.every(t=>t.annotations?.readOnlyHint));
+    const tools=(await client.listTools()).tools;assert.equal(tools.length,7);assert(tools.every(t=>t.annotations?.readOnlyHint));
     const r=await client.callTool({name:'summarize_activity',arguments:{...september,company:'Harvey'}});
     assert.equal((r.structuredContent as {disclosed_amount_subtotals:Record<string,{amount:number}>}).disclosed_amount_subtotals['funding/USD'].amount,600000000);
     await assert.rejects(()=>client.callTool({name:'delete_transactions',arguments:{}}),/not found/);
     const privateClient=new Client({name:'existing-token-user',version:'1.0.0'});
-    try{await privateClient.connect(new StreamableHTTPClientTransport(new URL(url+'/mcp'),{requestInit:{headers:{authorization:'Bearer '+token}}}));assert.equal((await privateClient.listTools()).tools.length,6);}finally{await privateClient.close();}
+    try{await privateClient.connect(new StreamableHTTPClientTransport(new URL(url+'/mcp'),{requestInit:{headers:{authorization:'Bearer '+token}}}));assert.equal((await privateClient.listTools()).tools.length,7);}finally{await privateClient.close();}
   }finally{await client.close();await new Promise<void>((resolve,reject)=>http.close(e=>e?reject(e):resolve()));}
 });
 

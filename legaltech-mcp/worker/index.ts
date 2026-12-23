@@ -34,7 +34,8 @@ export default {
     // /mcp was the old token endpoint; it now serves the same public read-only tools.
     if(path!=='/public/mcp'&&path!=='/mcp')return env.ASSETS.fetch(request);
     // Off switch: MCP_PAUSED in wrangler.jsonc (see DEPLOY.md). The page and sign-ups keep working; AI tools get a clear message.
-    if(env.MCP_PAUSED==='true')return json(503,{error:'The ExhibitView MCP is paused for now. Questions: growth@exhibitview.net'},{'retry-after':'86400'});
+    // Error bodies carry a reason and retry time an assistant can act on, matching the Retry-After header.
+    if(env.MCP_PAUSED==='true')return json(503,{error:'The ExhibitView MCP is paused for now. Questions: growth@exhibitview.net',reason:'paused',retry_after:86400},{'retry-after':'86400'});
     if(origin&&!allowed.includes(origin))return json(403,{error:'Origin not allowed'});
     const cors:Record<string,string>=origin?{'access-control-allow-origin':origin,vary:'Origin','access-control-expose-headers':'Mcp-Session-Id, Retry-After'}:{};
     if(request.method==='OPTIONS')return new Response(null,{status:204,headers:{...cors,'access-control-allow-methods':'POST, GET, DELETE, OPTIONS','access-control-allow-headers':'Content-Type, Accept, Authorization, MCP-Protocol-Version, Mcp-Session-Id, Last-Event-ID','access-control-max-age':'600'}});
@@ -45,15 +46,16 @@ export default {
     const ip=request.headers.get('cf-connecting-ip')||'unknown',now=Date.now();
     for(const [k,v] of rates)if(now-v.time>60000)rates.delete(k);
     const rate=rates.get(ip)||{time:now,count:0};rate.count++;rates.set(ip,rate);
-    const limited=(retry:number)=>json(429,{error:`Rate limit exceeded. Retry in ${retry} seconds.`},{'retry-after':String(retry),...cors});
+    const limited=(retry:number)=>json(429,{error:`Rate limit exceeded. Retry in ${retry} seconds.`,reason:'rate_limited',retry_after:retry},{'retry-after':String(retry),...cors});
     if(rate.count>Number(env.PUBLIC_RATE_LIMIT||600))return limited(Math.max(1,Math.ceil((rate.time+60000-now)/1000)));
     // Rate Limiting binding (free): shared across isolates in a Cloudflare location, so a caller can't dodge it by hitting new isolates.
     if(env.MCP_LIMITER&&!(await env.MCP_LIMITER.limit({key:ip})).success)return limited(60);
-    if(Number(request.headers.get('content-length')||0)>65536)return json(413,{error:'Request too large'},cors);
+    const tooLarge=()=>json(413,{error:'Request too large. The limit is 64 KB per request.',reason:'too_large'},cors);
+    if(Number(request.headers.get('content-length')||0)>65536)return tooLarge();
     let body:unknown;
     if(request.method==='POST'){
       const text=await request.text();
-      if(text.length>65536)return json(413,{error:'Request too large'},cors);
+      if(text.length>65536)return tooLarge();
       try{body=JSON.parse(text);}catch{return json(400,{error:'Invalid JSON'},cors);}
       if(Array.isArray(body))return json(400,{error:'JSON-RPC batches are not supported'},cors);
     }

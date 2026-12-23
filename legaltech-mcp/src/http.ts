@@ -48,8 +48,8 @@ export function createHttpHandler(options:HttpOptions){
     const key=createHash('sha256').update(isPublic?'public:'+address:req.headers.authorization||address).digest('hex');
     const now=Date.now();for(const [k,v] of rates)if(now-v.time>60000)rates.delete(k);
     const rate=rates.get(key)||{time:now,count:0};rate.count++;rates.set(key,rate);
-    if(rate.count>(isPublic?(options.publicRateLimit??120):120)){res.setHeader('retry-after','60');send(res,429,{error:'Rate limit exceeded'});return;}
-    if(Number(req.headers['content-length']||0)>65536){send(res,413,{error:'Request too large'});return;}
+    if(rate.count>(isPublic?(options.publicRateLimit??120):120)){res.setHeader('retry-after','60');send(res,429,{error:'Rate limit exceeded. Retry in 60 seconds.',reason:'rate_limited',retry_after:60});return;}
+    if(Number(req.headers['content-length']||0)>65536){send(res,413,{error:'Request too large. The limit is 64 KB per request.',reason:'too_large'});return;}
     const server=createMcpServer(options.store);
     const transport=new NodeStreamableHTTPServerTransport({sessionIdGenerator:undefined,enableJsonResponse:true});
     res.on('close',()=>{void server.close();});
@@ -58,10 +58,10 @@ export function createHttpHandler(options:HttpOptions){
       if(req.method==='POST'){
         if(req.body!==undefined){
           try{body=typeof req.body==='string'||Buffer.isBuffer(req.body)?JSON.parse(String(req.body)):req.body;}catch{send(res,400,{error:'Invalid JSON'});return;}
-          if(Buffer.byteLength(JSON.stringify(body))>65536){send(res,413,{error:'Request too large'});return;}
+          if(Buffer.byteLength(JSON.stringify(body))>65536){send(res,413,{error:'Request too large. The limit is 64 KB per request.',reason:'too_large'});return;}
         }else{
           const chunks:Buffer[]=[];let bytes=0;
-          for await(const chunk of req){bytes+=chunk.length;if(bytes>65536){send(res,413,{error:'Request too large'});return;}chunks.push(chunk);}
+          for await(const chunk of req){bytes+=chunk.length;if(bytes>65536){send(res,413,{error:'Request too large. The limit is 64 KB per request.',reason:'too_large'});return;}chunks.push(chunk);}
           try{body=JSON.parse(Buffer.concat(chunks).toString('utf8'));}catch{send(res,400,{error:'Invalid JSON'});return;}
         }
         if(Array.isArray(body)){send(res,400,{error:'JSON-RPC batches are not supported'});return;}

@@ -44,7 +44,7 @@ const client=new Client({name:'exhibitview-hosted-verifier',version:'1.0.0'});
 await client.connect(new StreamableHTTPClientTransport(new URL('/mcp',url),{requestInit:{headers},fetch:remoteFetch}));
 let checks;
 try{
-  assert.equal((await client.listTools()).tools.length,6);
+  assert.equal((await client.listTools()).tools.length,7);
   const search=await client.callTool({name:'search_transactions',arguments:{start_date:'2026-09-01',end_date:'2026-09-30',type:'funding'}});
   assert.equal((search.structuredContent as Record<string,unknown>).total_matches,6);
   const fearn=await client.callTool({name:'get_company_history',arguments:{company:'Fearn'}});assert.equal((fearn.structuredContent as Record<string,unknown>).total_transactions,1);
@@ -52,7 +52,7 @@ try{
   const subtotal=(sum.structuredContent as Record<string,unknown>).disclosed_amount_subtotals as Record<string,{amount:number}>;assert.equal(subtotal['funding/USD'].amount,600000000);
   const detail=await client.callTool({name:'get_transaction',arguments:{transaction_id:'harvey-2026-09-09-funding'}});
   const transaction=(detail.structuredContent as Record<string,unknown>).transaction as {sources:unknown[]};assert.equal(transaction.sources.length,2);
-  const resources=await client.listResources();assert.equal(resources.resources.length,11);
+  const resources=await client.listResources();assert.equal(resources.resources.length,12);
   const events=await client.callTool({name:'search_events',arguments:{as_of:'2026-10-10',year:2027,query:'Legalweek New York'}});
   const eventResult=events.structuredContent as {total_matches:number,events:{id:string}[]};assert.equal(eventResult.total_matches,1);
   const event=await client.callTool({name:'get_event',arguments:{event_id:eventResult.events[0].id}});assert.equal((event.structuredContent as {event:{claims:unknown[]}}).event.claims.length,3);
@@ -62,7 +62,7 @@ try{
 const publicClient=new Client({name:'anonymous-onboarding-verifier',version:'1.0.0'});
 try{
   await publicClient.connect(new StreamableHTTPClientTransport(new URL('/public/mcp',url),{fetch:remoteFetch}));
-  const tools=(await publicClient.listTools()).tools;assert.equal(tools.length,6);assert(tools.every(t=>t.annotations?.readOnlyHint));
+  const tools=(await publicClient.listTools()).tools;assert.equal(tools.length,7);assert(tools.every(t=>t.annotations?.readOnlyHint));
   const r=await publicClient.callTool({name:'search_transactions',arguments:{start_date:'2026-09-01',end_date:'2026-09-30',type:'funding'}});assert.equal((r.structuredContent as {total_matches:number}).total_matches,6);
   const report=await publicClient.callTool({name:'get_transaction',arguments:{transaction_id:'harvey-2026-09-09-funding'}});assert.equal((report.structuredContent as {transaction:{sources:unknown[]}}).transaction.sources.length,2);
   const sum=await publicClient.callTool({name:'summarize_activity',arguments:{company:'Harvey',start_date:'2026-09-01',end_date:'2026-09-30'}});assert.equal((sum.structuredContent as {disclosed_amount_subtotals:Record<string,{amount:number}>}).disclosed_amount_subtotals['funding/USD'].amount,600000000);

@@ -1,5 +1,5 @@
 import {z} from 'zod';
-import {dateSchema} from './schema.ts';
+import {dateSchema,CITE_RULE} from './schema.ts';
 import {norm,hasPhrase,parseQuery,matchWords,canonicalCountry,canonicalCity,eventCategoryMatcher} from './text-match.ts';
 
 // Runtime-neutral event logic (no filesystem), shared by Node and Cloudflare Workers.
@@ -59,10 +59,10 @@ export function searchEventsIn(data:EventsDataset,input:unknown={}){
   });
   // Tell the assistant when undated events were left out, so a named lookup never reads as "no record".
   const hiddenUndated=f.include_dates_pending||!f.query?0:data.events.filter(e=>!e.start_date&&matchesQuery(e,f.query!,fuzzy)&&(!e.edition_year||e.edition_year>=Number(asOf.slice(0,4)))).length;
-  return {dataset_version:data.dataset_version,as_of:asOf,coverage:{start:data.coverage_start,end:data.coverage_end},verification_notice:data.methodology,total_matches:matches.length,...(unknownCategory?{valid_categories:EVENT_CATEGORIES(data)}:{}),...(fuzzy?{close_spelling_used:true}:{}),...(hiddenUndated||fuzzy||unknownCategory?{hint:[unknownCategory?`Unknown category "${f.category}". Standard values: ${EVENT_CATEGORIES(data).join(', ')}. Matching is by word, so "legaltech" or "legal operations" also work.`:'',hiddenUndated?'Some matching events have no confirmed dates. Repeat with include_dates_pending=true to see them.':'',fuzzy?'No event matched the query exactly, so close spellings were used. Check the names before relying on them.':''].filter(Boolean).join(' ')}:{}),...(hiddenUndated?{undated_matches_hidden:hiddenUndated}:{}),next_offset:f.offset+f.limit<matches.length?f.offset+f.limit:null,events:matches.slice(f.offset,f.offset+f.limit).map(({claims,...event})=>event)};
+  return {dataset_version:data.dataset_version,as_of:asOf,coverage:{start:data.coverage_start,end:data.coverage_end},verification_notice:data.methodology+' '+CITE_RULE,total_matches:matches.length,...(unknownCategory?{valid_categories:EVENT_CATEGORIES(data)}:{}),...(fuzzy?{close_spelling_used:true}:{}),...(hiddenUndated||fuzzy||unknownCategory?{hint:[unknownCategory?`Unknown category "${f.category}". Standard values: ${EVENT_CATEGORIES(data).join(', ')}. Matching is by word, so "legaltech" or "legal operations" also work.`:'',hiddenUndated?'Some matching events have no confirmed dates. Repeat with include_dates_pending=true to see them.':'',fuzzy?'No event matched the query exactly, so close spellings were used. Check the names before relying on them.':''].filter(Boolean).join(' ')}:{}),...(hiddenUndated?{undated_matches_hidden:hiddenUndated}:{}),next_offset:f.offset+f.limit<matches.length?f.offset+f.limit:null,events:matches.slice(f.offset,f.offset+f.limit).map(({claims,...event})=>event)};
 }
 export function getEventIn(data:EventsDataset,id:string){
   const event=data.events.find(e=>e.id===id);
   if(!event)throw new Error('Event not found');
-  return {dataset_version:data.dataset_version,verification_notice:data.methodology,event};
+  return {dataset_version:data.dataset_version,verification_notice:data.methodology+' '+CITE_RULE,event};
 }

@@ -4,12 +4,29 @@ A read-only MCP for the January–September 2026 legaltech funding and M&A colle
 
 ## Query tools
 
-- `search_transactions`: company, buyer/investor/product keywords, category, type, dates, paging, optional pending records.
+Seven read-only tools (server version 0.3.0):
+
+- `resolve_company`: turns a name, alias, domain or URL into the exact company names and transaction IDs in the data. Returns `match`, `candidates` (up to 10, ranked) or `none`, with each company's roles (target, buyer, investor) and every ID labelled with its review status. Use it before the next two tools when a name is uncertain, so an assistant never invents an ID.
+- `search_transactions`: company, buyer/investor/product keywords, category, type, round, dates, paging, optional pending records.
 - `get_transaction`: full deal, milestones, source URLs, original report excerpts, and caveats.
 - `get_company_history`: recorded funding and acquisitions where the company is buyer or target.
 - `summarize_activity`: unique records, monthly milestones, conservative funding/debt subtotals split by currency, and amounts omitted from the calculation.
+- `search_events` and `get_event`: upcoming legal and legaltech conferences (see below).
 
-Eleven MCP resources expose deal and event methodology and all nine full source reports, including exclusions and composite leads that cannot safely become individual transaction records.
+Every result carries `how_to_cite` (dataset name, version and https://mcp.exhibitview.net) and one `next_steps` object naming the tool that takes each ID, for example `get_transaction({transaction_id})` or `get_event({event_id})`. Result notices and the server instructions include the citation rule: "Link each finding to its source; label anything undisclosed rather than estimating it."
+
+Valid values: `type` is a strict enum. `category` and `round` stay free text so aliases keep working ("Contracts", "ediscovery", "series b" would be rejected by a strict enum); their canonical lists are in the input schema as descriptions and JSON Schema `examples`, and an unknown value returns `valid_categories` or `valid_rounds` instead of an empty result.
+
+Two prompts:
+
+- `legaltech_deal_brief` (company or month): a sourced brief that separates reviewed from pending records and labels undisclosed figures.
+- `event_shortlist` (role, date range, optional country): a shortlist with organizer links and date reliability that flags unverified dates.
+
+Twelve MCP resources: `exhibitview://reference` (every category, type, round, currency and event country with live counts, coverage dates, dataset versions, what the server can and cannot answer, and example questions), deal and event methodology, and all nine full source reports, including exclusions and composite leads that cannot safely become individual transaction records.
+
+The server instructions include example questions such as "Which legaltech deals were announced between 11 and 22 December 2026?", "What funding rounds and acquisitions did Harvey make in 2026?" and "How reliable are the Legalweek 2027 dates?".
+
+Over HTTP, error replies an assistant can act on: 429 returns `{"error":"Rate limit exceeded. Retry in N seconds.","reason":"rate_limited","retry_after":N}` with a matching Retry-After header; a paused server returns 503 with `reason: "paused"`; an oversized request returns 413 with `reason: "too_large"`.
 
 ## Date and evidence rules
 
@@ -54,7 +71,7 @@ This object is the server launch definition; the enclosing configuration format 
 > **Hosting since 11 Dec 2026:** one Cloudflare Worker, `exhibitview-mcp`, serves the page and the endpoint at https://mcp.exhibitview.net/ (endpoint `/public/mcp`). Deploy, pause switch and data updates: `DEPLOY.md`. The Vercel notes below are history; those projects are retired.
 
 
-Use https://mcp.exhibitview.net/public/mcp with no authentication. All six research tools are read-only. The page at https://mcp.exhibitview.net/ provides URL copy, client prompts, configuration downloads and the VS Code install link. Public access is explicitly enabled by MCP_PUBLIC_READ_ONLY=true. The /mcp endpoint keeps existing bearer authentication for compatibility. No data-update/admin endpoint was added.
+Use https://mcp.exhibitview.net/public/mcp with no authentication. All seven research tools are read-only. The page at https://mcp.exhibitview.net/ provides URL copy, client prompts, configuration downloads and the VS Code install link. Public access is explicitly enabled by MCP_PUBLIC_READ_ONLY=true. The /mcp endpoint keeps existing bearer authentication for compatibility. No data-update/admin endpoint was added.
 
 Public access passed all 28 local tests and 22 hosted checks. Codex CLI made nine real anonymous calls across six tools; Claude Code completed a two-tool anonymous smoke test. Other app-level connections and the 30-case suite remain separate. See docs/public-onboarding-release.json for exact scope and limit caveats. The serverless handler permits CORS only for configured origins. Edge fixed-window rate limiting is 120 requests/minute/IP on the public/function paths, backed by per-instance application limits, a 64 KiB request cap and existing hosting quotas. Do not describe the application map as a global limiter or the service as unlimited.
 
@@ -130,7 +147,7 @@ To refresh the supplied collection, add research to `../Events (2026-27)/`, run 
 
 ## Armature usage analytics
 
-Armature's official `@armature-tech/mcp-analytics/v2` adapter wraps the existing six tools. The shared recorder awaits delivery for Vercel, advertises optional generalized task-purpose telemetry, and records tool timing and success/failure. Query arguments and returned research are removed from event previews; detailed error strings and request metadata are omitted. Built-in secret redaction remains enabled. The additional feedback tool is disabled, preserving the six-tool interface. Analytics delivery failures do not block MCP queries.
+Armature's official `@armature-tech/mcp-analytics/v2` adapter wraps all seven tools. The shared recorder awaits delivery for Vercel, advertises optional generalized task-purpose telemetry, and records tool timing and success/failure. Query arguments and returned research are removed from event previews; detailed error strings and request metadata are omitted. Built-in secret redaction remains enabled. The additional feedback tool is disabled, preserving the seven-tool interface. Analytics delivery failures do not block MCP queries.
 
 Configure the server-only `ANALYTICS_INGEST_API_KEY` and `ANALYTICS_INGEST_URL` from the Armature dashboard. The private handoff file is `private/armature.env` (ignored by Git and excluded from deployment uploads). The US ingestion URL is `https://app.armature.tech/api/mcp-analytics/ingest`; EU uses `https://eu.armature.tech/api/mcp-analytics/ingest`. Preserve the dashboard's region. The SDK remains inactive without its ingestion key.
 

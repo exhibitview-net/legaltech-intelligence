@@ -11,12 +11,18 @@ export type Transaction=z.infer<typeof transactionSchema>;
 export type Dataset=z.infer<typeof datasetSchema>;
 export type Milestone=z.infer<typeof milestoneSchema>;
 
+// Canonical filter values. Category and round stay free strings so aliases ("Contracts", "ediscovery", "series b")
+// keep working; strict enums would reject them. The lists go into the schema as examples and descriptions instead.
+export const DEAL_CATEGORIES=['contracts','litigation_and_discovery','intellectual_property','legal_research','legal_operations','billing','courts','immigration','other_legaltech','unclassified'];
+export const ROUNDS=['Pre-seed','Seed','Pre-Series A','Series A','Series B','Series C','Series D','Series E','Growth','Strategic'];
+// One sentence shared by deal and event results, so every answer carries the same citation rule.
+export const CITE_RULE='Link each finding to its source; label anything undisclosed rather than estimating it.';
 export const filterSchema=z.object({
   query:z.string().max(200).optional().describe('Keywords or a short question, for example "AI contract review startups acquired". Every meaningful word must match; deal words (acquired, raised, contracts, IP, e-discovery) filter by type or category. Close spellings are used only when nothing matches exactly.'),
   company:z.string().max(200).optional().describe('Company name, domain or URL (harvey.ai, https://www.legora.com/).'),
-  type:transactionSchema.shape.type.optional(),
-  category:z.string().max(100).optional().describe('Case-insensitive; aliases accepted (ediscovery, IP, legal ops). Unknown values return valid_categories.'),
-  round:z.string().max(60).optional().describe('Funding round label, case-insensitive: pre-seed, seed, Series A to Series E, growth, strategic. "Series A" includes "Series A-1".'),
+  type:transactionSchema.shape.type.optional().describe('Deal type. M&A: acquisition, merger, asset_purchase, majority_investment. Financing: funding, debt_financing. funding_disclosure = historical totals, shown only when asked for. unresolved = pending leads.'),
+  category:z.string().max(100).optional().describe('One of: '+DEAL_CATEGORIES.join(', ')+'. Case-insensitive; aliases accepted (ediscovery, IP, legal ops). Unknown values return valid_categories.').meta({examples:DEAL_CATEGORIES}),
+  round:z.string().max(60).optional().describe('One of: '+ROUNDS.join(', ')+'. Case-insensitive; "Series A" includes "Series A-1". Unknown values return valid_rounds.').meta({examples:ROUNDS}),
   start_date:dateSchema.optional(),end_date:dateSchema.optional(),
   date_basis:z.enum(['announcement','activity','completion']).default('announcement').describe('Announcement = original transaction date. Activity = announcements/extensions; completion = closing milestones. Later coverage is never new activity.'),
   include_pending:z.boolean().default(false).describe('Include unresolved, borderline, and supplied-only records. They remain explicitly labelled.'),
