@@ -1,0 +1,11 @@
+**/node_modules/
+**/dist/
+**/private/
+**/.vercel/
+**/.env*
+**/*.sqlite*
+.DS_Store
+
+# Separate repo and an old local snapshot, not part of this repo
+GitHub public documentation/
+GitHub handoff/

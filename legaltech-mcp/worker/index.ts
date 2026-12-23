@@ -1,0 +1,68 @@
+// Cloudflare Workers entry: bundled JSON data, stateless public read-only MCP,
+// plus the static connection page (served from ../../MCP via Workers assets).
+import {WebStandardStreamableHTTPServerTransport} from '@modelcontextprotocol/server';
+import {createMcpServerFrom,type Report} from '../src/mcp-core.ts';
+import {parseEvents} from '../src/events-core.ts';
+import {datasetSchema,type Transaction} from '../src/schema.ts';
+import type {Store} from '../src/store.ts';
+import transactionsJson from '../data/transactions.json';
+import eventsJson from '../data/events.json';
+import reportsJson from '../data/extracted-reports.json';
+import {handleSubscribe,type SubscribeEnv} from './subscribe.ts';
+
+const data=datasetSchema.parse(transactionsJson);
+const {transactions,...metadata}=data;
+const sorted=[...transactions].sort((a,b)=>(a.announcement_date??'9999').localeCompare(b.announcement_date??'9999')||(a.id<b.id?-1:a.id>b.id?1:0));
+const byId=new Map(sorted.map(t=>[t.id,t]));
+const store:Store={metadata,all:()=>sorted.map(t=>structuredClone(t)),get:(id:string)=>{const t=byId.get(id);return t?structuredClone(t) as Transaction:null;},close:()=>{}};
+const events=parseEvents(eventsJson);
+const reports=reportsJson as Report[];
+
+type Env=SubscribeEnv&{ASSETS:{fetch:(r:Request)=>Promise<Response>};MCP_ALLOWED_ORIGINS?:string;PUBLIC_RATE_LIMIT?:string;MCP_PAUSED?:string;MCP_LIMITER?:{limit:(o:{key:string})=>Promise<{success:boolean}>}};
+const defaultOrigins=['https://chatgpt.com','https://claude.ai','https://vscode.dev','https://github.dev'];
+const rates=new Map<string,{time:number,count:number}>();
+const json=(status:number,body:unknown,headers:Record<string,string>={})=>new Response(JSON.stringify(body),{status,headers:{'content-type':'application/json','cache-control':'no-store',...headers}});
+
+export default {
+  async fetch(request:Request,env:Env,ctx:{waitUntil:(p:Promise<unknown>)=>void}):Promise<Response>{
+    const url=new URL(request.url),path=url.pathname.replace(/\/+$/,'')||'/';
+    const origin=request.headers.get('origin');
+    const allowed=[...defaultOrigins,url.origin,...(env.MCP_ALLOWED_ORIGINS||'').split(',').filter(Boolean)];
+    if(path==='/health'&&request.method==='GET')return json(200,{status:env.MCP_PAUSED==='true'?'paused':'ok',dataset_version:metadata.dataset_version,events_version:events.dataset_version});
+    if(path==='/service'&&request.method==='GET')return json(200,{service:'ExhibitView Legaltech Deals MCP',endpoint:'/public/mcp',access:'public-read-only',coverage:metadata.coverage});
+    if(path==='/subscribe')return handleSubscribe(request,env,ctx);
+    // /mcp was the old token endpoint; it now serves the same public read-only tools.
+    if(path!=='/public/mcp'&&path!=='/mcp')return env.ASSETS.fetch(request);
+    // Off switch: MCP_PAUSED in wrangler.jsonc (see DEPLOY.md). The page and sign-ups keep working; AI tools get a clear message.
+    if(env.MCP_PAUSED==='true')return json(503,{error:'The ExhibitView MCP is paused for now. Questions: growth@exhibitview.net'},{'retry-after':'86400'});
+    if(origin&&!allowed.includes(origin))return json(403,{error:'Origin not allowed'});
+    const cors:Record<string,string>=origin?{'access-control-allow-origin':origin,vary:'Origin','access-control-expose-headers':'Mcp-Session-Id, Retry-After'}:{};
+    if(request.method==='OPTIONS')return new Response(null,{status:204,headers:{...cors,'access-control-allow-methods':'POST, GET, DELETE, OPTIONS','access-control-allow-headers':'Content-Type, Accept, Authorization, MCP-Protocol-Version, Mcp-Session-Id, Last-Event-ID','access-control-max-age':'600'}});
+    if(!['POST','GET','DELETE'].includes(request.method))return json(405,{error:'Method not allowed'},{allow:'POST, GET, DELETE',...cors});
+    // Per-isolate limit, like the old per-instance one: not global, but stops a single noisy caller.
+    const ip=request.headers.get('cf-connecting-ip')||'unknown',now=Date.now();
+    for(const [k,v] of rates)if(now-v.time>60000)rates.delete(k);
+    const rate=rates.get(ip)||{time:now,count:0};rate.count++;rates.set(ip,rate);
+    if(rate.count>Number(env.PUBLIC_RATE_LIMIT||120))return json(429,{error:'Rate limit exceeded'},{'retry-after':'60',...cors});
+    // Rate Limiting binding (free): shared across isolates in a Cloudflare location, so a caller can't dodge it by hitting new isolates.
+    if(env.MCP_LIMITER&&!(await env.MCP_LIMITER.limit({key:ip})).success)return json(429,{error:'Rate limit exceeded'},{'retry-after':'60',...cors});
+    if(Number(request.headers.get('content-length')||0)>65536)return json(413,{error:'Request too large'},cors);
+    let body:unknown;
+    if(request.method==='POST'){
+      const text=await request.text();
+      if(text.length>65536)return json(413,{error:'Request too large'},cors);
+      try{body=JSON.parse(text);}catch{return json(400,{error:'Invalid JSON'},cors);}
+      if(Array.isArray(body))return json(400,{error:'JSON-RPC batches are not supported'},cors);
+    }
+    const server=createMcpServerFrom(store,events,reports);
+    const transport=new WebStandardStreamableHTTPServerTransport({sessionIdGenerator:undefined,enableJsonResponse:true});
+    try{
+      await server.connect(transport);
+      const res=await transport.handleRequest(request,{parsedBody:body});
+      const headers=new Headers(res.headers);for(const [k,v] of Object.entries(cors))headers.set(k,v);headers.set('cache-control','no-store');
+      return new Response(res.body,{status:res.status,headers});
+    }catch{
+      console.error('MCP request failed');return json(500,{error:'MCP request failed'},cors);
+    }
+  }
+};

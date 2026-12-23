@@ -1,0 +1,28 @@
+{
+  "verified_at": "2026-10-25T08:10:06.882021+00:00",
+  "public_endpoint": "https://exhibitview-intelligence.vercel.app/public/mcp",
+  "compatibility_endpoint": "https://exhibitview-intelligence.vercel.app/mcp",
+  "server_deployment": "dpl_6kyGeKNhDg5DAr2WyRyoB5NFJwFz",
+  "page_deployment": "dpl_4GuyFSd4r93SALYna2T6SSFuqZzY",
+  "local_tests": 28,
+  "hosted_checks": 22,
+  "page_routes": 14,
+  "codex_anonymous_tool_calls": 9,
+  "claude_anonymous_tool_calls": 2,
+  "edge_rate_limit": {
+    "rule_id": "rule_public_mcp_request_limit_AwxXXl",
+    "requests": 120,
+    "window_seconds": 60,
+    "key": "ip",
+    "paths": [
+      "/public/mcp",
+      "/api/service"
+    ],
+    "verified": "published and read back as enabled; not load-tested"
+  },
+  "limits": "Edge counters are regional and IP-based; application counters are warm-instance only. No paid plan, subscription or billing-limit setting was changed. Existing Hobby hard quotas still apply. Shared assistant egress IPs may share a limit.",
+  "copilot_test": "pending; user will test later; VS Code not installed",
+  "chatgpt_and_claude_web_tests": "pending",
+  "dataset_unchanged": true,
+  "token_rotation": "not performed; old endpoint preserved for ongoing tests. Previously logged pilot token remains a separate follow-up."
+}

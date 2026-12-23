@@ -1,0 +1,12 @@
+import {readFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import assert from 'node:assert/strict';
+const root=fileURLToPath(new URL('../',import.meta.url));
+const read=name=>JSON.parse(readFileSync(resolve(root,name),'utf8'));
+const guard=read('deployment-safety.json'),project=read('.vercel/project.json'),routes=read('routes.json');
+assert.equal(project.projectId,guard.projectId);assert.equal(project.orgId,guard.teamId);assert.equal(project.projectName,guard.projectName);
+assert.equal(resolve(root),guard.canonicalSource);assert.equal(guard.microfrontends,false);assert.equal(guard.customDomains.length,0);
+assert.deepEqual(routes.routes.map(r=>r.path),guard.protectedRoutes);
+assert.equal(read('vercel.json').framework,null);
+console.log('Verified separate MCP project, team, canonical source and route ownership.');

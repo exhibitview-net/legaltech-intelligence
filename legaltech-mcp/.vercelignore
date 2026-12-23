@@ -1,0 +1,10 @@
+node_modules
+.vercel
+private
+.env*
+data/*.sqlite*
+test
+scripts
+docs
+README.md
+Dockerfile

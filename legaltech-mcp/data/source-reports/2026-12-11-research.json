@@ -1,0 +1,4641 @@
+{
+  "report": "2026-12-11-research.json",
+  "coverage_end": "2026-12-11",
+  "dataset_version": "2026-12-11.2",
+  "supersedes": [
+    "alt-legal-unresolved",
+    "avvoka-unresolved",
+    "bayshore-unresolved",
+    "chariot-claims-unresolved",
+    "copysight-unresolved",
+    "epiq-litlingo-unresolved",
+    "inspira-unresolved",
+    "kalipso-unresolved",
+    "lawconnect-finchly-unresolved",
+    "legora-acquires-cadastral-unresolved",
+    "litem-unresolved",
+    "pointone-unresolved",
+    "resolutiion-unresolved",
+    "summize-innolaw-group-unresolved"
+  ],
+  "inputs": [
+    "MCP/Research updates/2026-10/legaltech-deals-2026-10.json",
+    "MCP/Research updates/2026-12-deals/deepseek-results/*.json",
+    "MCP/Research updates/2026-12-deals/claude-gapfill-2026-10-to-12.json",
+    "MCP/Research updates/2026-12-deals/deals-2026-ytd.json"
+  ],
+  "excluded": [
+    {
+      "name": "Harvey / Aida (Nov 3)",
+      "reason": "Same deal as Aida 2026-10-29 already in the October research; Funds Flow date is a roundup date."
+    },
+    {
+      "name": "Juritas (EUR 1.4M pre-seed, Nov 2026)",
+      "reason": "Rejected on 2026-12-11 after a hand check of the source. Codex had also cited swedishtechnews.com and the LegalTech Fund December Funds Flow."
+    }
+  ],
+  "transactions": [
+    {
+      "id": "aida-2026-10-29-acquisition",
+      "company_id": "aida",
+      "company_name": "Aida",
+      "company_aliases": [],
+      "website": null,
+      "product": "AI-native sales engagement platform with automated data capture and a 'digital twin' per sales rep; founded by Glean co-founder Piyush Prahladka and Atish Das Sarma.",
+      "category": "other_legaltech",
+      "type": "acquisition",
+      "announcement_date": "2026-10-29",
+      "buyer": "Harvey",
+      "investors": null,
+      "round": null,
+      "milestones": [
+        {
+          "date": "2026-10-29",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 29",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Terms not disclosed. Co-founders and search/ML engineers join Harvey product and engineering. Harvey's fifth acquisition of 2026."
+        }
+      ],
+      "review_status": "reviewed",
+      "scope": "core",
+      "sources": [
+        {
+          "label": "Legal IT Insider — Harvey makes fifth acquisition of 2026 with Aida",
+          "url": "https://legaltechnology.com/harvey-makes-fifth-acquisition-of-2026-with-aida/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Artificial Lawyer — Harvey Buys Aida",
+          "url": "https://www.artificiallawyer.com/2026/10/29/harvey-buys-aida-5th-purchase-in-2026/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "notes": [
+        "Adjacent scope: legaltech buyer, non-legal target (acqui-hire for Harvey's context layer).",
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ],
+      "report_evidence": []
+    },
+    {
+      "id": "knool-2026-12-01-funding",
+      "company_id": "knool",
+      "company_name": "Knool",
+      "company_aliases": [],
+      "website": null,
+      "product": "AI litigation workspace.",
+      "category": "litigation_and_discovery",
+      "type": "funding",
+      "announcement_date": "2026-12-01",
+      "buyer": null,
+      "investors": "Convoi Ventures (per PitchBook snippet).",
+      "round": null,
+      "milestones": [
+        {
+          "date": "2026-12-01",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-12-01",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Tracker snippet only; no opened source."
+        }
+      ],
+      "review_status": "pending",
+      "scope": "borderline",
+      "sources": [],
+      "report_evidence": [],
+      "notes": [
+        "Tracker snippet only; no opened source."
+      ]
+    },
+    {
+      "id": "factum-ia-2026-10-22-funding",
+      "company_id": "factum-ia",
+      "company_name": "Factum IA",
+      "company_aliases": [],
+      "website": null,
+      "product": "Legaltech for recovering stalled court debts.",
+      "category": "courts",
+      "type": "funding",
+      "announcement_date": "2026-10-22",
+      "buyer": null,
+      "investors": "Ventoa (30% minority stake).",
+      "round": null,
+      "milestones": [
+        {
+          "date": "2026-10-22",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-10-22",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Strategic 30% minority stake recorded as funding (the schema has no minority-stake type). Terms undisclosed."
+        }
+      ],
+      "review_status": "reviewed",
+      "scope": "core",
+      "sources": [
+        {
+          "label": "Dealroom - Ventoa buys 30% of legaltech Factum IA",
+          "url": "https://dealroom.co/news/165165-vento-buys-30-of-legaltech-factum-ia-to-chase-stalled-court-debts/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Strategic 30% minority stake recorded as funding (the schema has no minority-stake type). Terms undisclosed.",
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "suplari-2026-11-03-acquisition",
+      "company_id": "suplari",
+      "company_name": "Suplari",
+      "company_aliases": [],
+      "website": null,
+      "product": "AI procurement intelligence, adding procurement contract capabilities to Docusign.",
+      "category": "contracts",
+      "type": "acquisition",
+      "announcement_date": "2026-11-03",
+      "buyer": "Docusign",
+      "investors": null,
+      "round": null,
+      "milestones": [
+        {
+          "date": "2026-11-03",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-11-03",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Borderline: procurement software. Docusign release seen in search results only; not opened."
+        }
+      ],
+      "review_status": "reviewed",
+      "scope": "core",
+      "sources": [
+        {
+          "label": "PR Newswire - Docusign acquires Suplari",
+          "url": "https://www.prnewswire.com/news-releases/docusign-acquires-suplari-to-accelerate-ai-powered-contract-management-for-procurement-302927235.html",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Borderline: procurement software. Docusign release seen in search results only; not opened.",
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "depolink-court-reporting-2026-01-07-acquisition",
+      "company_id": "depolink-court-reporting",
+      "company_name": "DepoLink Court Reporting",
+      "company_aliases": [],
+      "website": null,
+      "product": "Court reporting and litigation support services.",
+      "category": "litigation_and_discovery",
+      "type": "acquisition",
+      "announcement_date": "2026-01-07",
+      "buyer": "Lexitas",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-01-07",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "January 7",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Lexitas Acquires DepoLink Court Reporting",
+          "url": "https://www.lexitaslegal.com/news/lexitas-acquires-depolink",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": []
+    },
+    {
+      "id": "alphalit-2026-01-13-funding",
+      "company_id": "alphalit",
+      "company_name": "AlphaLit",
+      "company_aliases": [],
+      "website": null,
+      "product": "Case screening, scoring and routing for smaller civil claims.",
+      "category": "litigation_and_discovery",
+      "type": "funding",
+      "announcement_date": "2026-01-13",
+      "buyer": null,
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-01-13",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "January 13",
+          "alternative_dates": [],
+          "amount": {
+            "value": 3200000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI Startup AlphaLit Raises $3.2M Seed Round To Screen and Score Smaller Cases and Route them to Lawyers",
+          "url": "https://www.lawnext.com/2026/01/ai-startup-alphalit-raises-3-2m-seed-round-to-screen-and-score-smaller-cases-and-route-them-to-lawyers.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "News",
+          "url": "https://www.alphalit.ai/news",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "LawSites calls it seed. AlphaLit’s newsroom links the contemporaneous announcement coverage."
+      ]
+    },
+    {
+      "id": "finchly-2026-02-26-acquisition",
+      "company_id": "finchly",
+      "company_name": "Finchly",
+      "company_aliases": [],
+      "website": null,
+      "product": "Australian online lawyer marketplace.",
+      "category": "other_legaltech",
+      "type": "acquisition",
+      "announcement_date": "2026-02-26",
+      "buyer": "LawConnect",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-02-26",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "February 26",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "LawConnect acquires Finchly to build global legal services marketplace",
+          "url": "https://lawconnect.com/en-us/insights/lawconnect-acquires-finchly-to-build-global-end-to-end-legal-services-marketplace",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Resolves baseline candidate lawconnect-finchly-unresolved.",
+        "Resolves the earlier undated lead lawconnect-finchly-unresolved from the monthly reports."
+      ]
+    },
+    {
+      "id": "skribe-2026-03-03-funding-disclosure",
+      "company_id": "skribe",
+      "company_name": "Skribe",
+      "company_aliases": [],
+      "website": null,
+      "product": "Digital deposition and testimony software.",
+      "category": "litigation_and_discovery",
+      "type": "funding_disclosure",
+      "announcement_date": "2026-03-03",
+      "buyer": null,
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-03-03",
+          "kind": "later_coverage",
+          "date_precision": "day",
+          "date_label": "March 3",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Skribe Closes $5.5M Seed Round to Build the Deposition Intelligence Platform - EIN Presswire",
+          "url": "https://www.einnews.com/pr_news/896241444/skribe-closes-5-5m-seed-round-to-build-the-deposition-intelligence-platform",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Issuer reported a US$5.5 million completed seed investment phase. The release does not isolate the incremental amount from earlier seed financing."
+      ]
+    },
+    {
+      "id": "advocacy-2026-03-06-funding",
+      "company_id": "advocacy",
+      "company_name": "Advocacy",
+      "company_aliases": [],
+      "website": null,
+      "product": "Litigation workspace for organizing and working with case context.",
+      "category": "litigation_and_discovery",
+      "type": "funding",
+      "announcement_date": "2026-03-06",
+      "buyer": null,
+      "investors": "Led by Relentless, with Rel Labs and Fenwick & West.",
+      "round": "Seed",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-03-06",
+          "kind": "announcement",
+          "date_precision": "qualified",
+          "date_label": "March 6",
+          "alternative_dates": [],
+          "amount": {
+            "value": 3500000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Advocacy Emerges from Stealth, Raises $3.5M in Seed Funding - Press Release",
+          "url": "https://resources.advocacy.ai/press-release-stealth",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "AI Powered Litigation Platform Advocacy Emerges From Stealth, Raises $3.5M in Seed Funding - Times of Startups",
+          "url": "https://timesofstartups.com/funding/ai-powered-litigation-platform-advocacy-emerges-from-stealth-raises-3-5m-in-seed-funding/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Company page gives March. Syndicated release was dated March 6."
+      ]
+    },
+    {
+      "id": "avvoka-2026-03-09-funding",
+      "company_id": "avvoka",
+      "company_name": "Avvoka",
+      "company_aliases": [],
+      "website": "https://avvoka.com/",
+      "product": "Document automation and legal contract drafting.",
+      "category": "contracts",
+      "type": "funding",
+      "announcement_date": "2026-03-09",
+      "buyer": null,
+      "investors": "Led by Valhalla Ventures.",
+      "round": "Growth",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-03-09",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "March 9",
+          "alternative_dates": [],
+          "amount": {
+            "value": 14000000,
+            "currency": "GBP",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Avvoka announces £14m investment led by Valhalla",
+          "url": "https://avvoka.com/newsroom/mark-o-hare-s-valhalla-ventures-leads-%C2%A314m-investment-in-avvoka",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Newsroom: Announcements and Press",
+          "url": "https://avvoka.com/newsroom",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Resolves baseline candidate avvoka-unresolved. The issuer dates its release March 9. Later reporting dates were not used.",
+        "Resolves the earlier undated lead avvoka-unresolved from the monthly reports."
+      ]
+    },
+    {
+      "id": "pointone-2026-03-23-funding",
+      "company_id": "pointone",
+      "company_name": "PointOne",
+      "company_aliases": [],
+      "website": "https://pointone.com/",
+      "product": "Time capture, billing workflows and revenue data for law firms.",
+      "category": "legal_operations",
+      "type": "funding",
+      "announcement_date": "2026-03-23",
+      "buyer": null,
+      "investors": null,
+      "round": "Series A",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-03-23",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "March 23",
+          "alternative_dates": [],
+          "amount": {
+            "value": 16000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "PointOne Raises $16 Million Series A",
+          "url": "https://pointone.com/news/pointone-raises-16-million-series-a",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Resolves baseline candidate pointone-unresolved.",
+        "Resolves the earlier undated lead pointone-unresolved from the monthly reports."
+      ]
+    },
+    {
+      "id": "litlingo-2026-03-24-acquisition",
+      "company_id": "litlingo",
+      "company_name": "LitLingo",
+      "company_aliases": [],
+      "website": null,
+      "product": "Communications monitoring for antitrust, anti-bribery and legal compliance risks.",
+      "category": "legal_operations",
+      "type": "acquisition",
+      "announcement_date": "2026-03-24",
+      "buyer": "Epiq",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-03-24",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "March 24",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Epiq Acquires LitLingo, Expanding Compliance and Risk Management Solutions",
+          "url": "https://www.epiqglobal.com/en-gb/resource-center/news/epiq-acquires-litlingo-expanding-compliance-and-risk-management-solutions",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Resolves baseline candidate epiq-litlingo-unresolved.",
+        "Resolves the earlier undated lead epiq-litlingo-unresolved from the monthly reports."
+      ]
+    },
+    {
+      "id": "wealth-com-2026-04-16-funding",
+      "company_id": "wealth-com",
+      "company_name": "Wealth.com",
+      "company_aliases": [],
+      "website": "https://www.wealth.com/",
+      "product": "Estate planning platform with legal document workflows for wealth firms.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-04-16",
+      "buyer": null,
+      "investors": "Titanium Ventures, Pruven Capital, The K Fund and Dynasty Financial Partners, with Charles Schwab, GV, Citi Ventures, 53 Stations, Anthos Capital and Alumni Ventures.",
+      "round": "Series B",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-04-16",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "April 16",
+          "alternative_dates": [],
+          "amount": {
+            "value": 65000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wealth.com Raises $65M Series B",
+          "url": "https://www.wealth.com/resources/press/wealth-com-raises-65-million-series-b-to-power-ai-future-of-wealth-management",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Included for the estate planning and document workflow. Also serves wealth management and tax advisers."
+      ]
+    },
+    {
+      "id": "webtms-2026-04-16-acquisition",
+      "company_id": "webtms",
+      "company_name": "WebTMS",
+      "company_aliases": [],
+      "website": null,
+      "product": "Trademark and intellectual property portfolio management software.",
+      "category": "intellectual_property",
+      "type": "acquisition",
+      "announcement_date": "2026-04-16",
+      "buyer": "Alt Legal",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-04-16",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "April 16",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alt Legal Acquires UK-Based WebTMS, Adding Global IP Portfolio Management to Its Trademark Platform",
+          "url": "https://www.lawnext.com/2026/04/alt-legal-acquires-uk-based-webtms-adding-global-ip-portfolio-management-to-its-trademark-platform.html",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Resolves baseline buyer candidate alt-legal-unresolved.",
+        "Resolves the earlier undated lead alt-legal-unresolved from the monthly reports."
+      ]
+    },
+    {
+      "id": "signit-2026-04-20-funding",
+      "company_id": "signit",
+      "company_name": "Signit",
+      "company_aliases": [],
+      "website": "https://signit.sa/",
+      "product": "Electronic signatures and contract lifecycle management in Saudi Arabia.",
+      "category": "contracts",
+      "type": "funding",
+      "announcement_date": "2026-04-20",
+      "buyer": null,
+      "investors": "Led by Raed Ventures, with STV, Seedra Ventures, Takamol Ventures and Suhail Ventures.",
+      "round": "Series A",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-04-20",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "April 20",
+          "alternative_dates": [],
+          "amount": {
+            "value": 15000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Signit Raises $15M Series A to Power AI-Driven Contract Management in Saudi Arabia",
+          "url": "https://signit.sa/en/blogs/Signit-raises-15m-series-a-ai-contract-management-saudi",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": []
+    },
+    {
+      "id": "efilemadeeasy-2026-04-22-acquisition",
+      "company_id": "efilemadeeasy",
+      "company_name": "eFileMadeEasy",
+      "company_aliases": [],
+      "website": null,
+      "product": "Electronic court filing platform.",
+      "category": "litigation_and_discovery",
+      "type": "acquisition",
+      "announcement_date": "2026-04-22",
+      "buyer": "First Legal",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-04-22",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "April 22",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "First Legal Acquires eFileMadeEasy to Expand eFiling Platform Capabilities",
+          "url": "https://www.prnewswire.com/news-releases/first-legal-acquires-efilemadeeasy-to-expand-efiling-platform-capabilities-302750580.html",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": []
+    },
+    {
+      "id": "handshake-solutions-2026-06-01-funding",
+      "company_id": "handshake-solutions",
+      "company_name": "Handshake Solutions",
+      "company_aliases": [],
+      "website": null,
+      "product": "Software to create, track and execute agreements between retailers and suppliers.",
+      "category": "contracts",
+      "type": "funding",
+      "announcement_date": "2026-06-01",
+      "buyer": null,
+      "investors": "Led by Triple Point Ventures, with Future Back Ventures by Bain & Company, Octopus Ventures and other investors.",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-06-01",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "June 1",
+          "alternative_dates": [],
+          "amount": {
+            "value": 3200000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Handshake company release",
+          "url": "https://www.prnewswire.com/news-releases/a-new-era-for-retail-buying-london-based-retail-technology-company-handshake-raises-3-2m-to-scale-ai-native-platform-302786504.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Osborne Clarke on Handshake’s pre-seed round",
+          "url": "https://www.osborneclarke.com/news/osborne-clarke-advises-handshake-solutions-32-million-pre-seed-funding-round",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Issuer release confirms the $3.2 million round. Counsel labels it pre-seed in November coverage. Both sources identify the same investors and amount.",
+        "Some coverage dates this 2026-11-12; 2026-06-01 is the earliest public announcement found.",
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "bayshore-2026-06-02-funding",
+      "company_id": "bayshore",
+      "company_name": "Bayshore",
+      "company_aliases": [],
+      "website": "https://www.bayshore.ai/",
+      "product": "Software translating legal and regulatory rules into controls for AI workflows.",
+      "category": "legal_operations",
+      "type": "funding",
+      "announcement_date": "2026-06-02",
+      "buyer": null,
+      "investors": "Led by Earlybird, with Lucid Capital, Booom, Heliad and angels.",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-06-02",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "June 2",
+          "alternative_dates": [],
+          "amount": {
+            "value": 8000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bayshore raises $8M to turn compliance rules into code - Tech.eu",
+          "url": "https://tech.eu/2026/06/02/bayshore-raises-8m-to-turn-compliance-rules-into-code",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Trade coverage calls it seed. Resolves baseline candidate bayshore-unresolved.",
+        "Resolves the earlier undated lead bayshore-unresolved from the monthly reports."
+      ]
+    },
+    {
+      "id": "cadastral-2026-06-02-acquisition",
+      "company_id": "cadastral",
+      "company_name": "Cadastral",
+      "company_aliases": [],
+      "website": null,
+      "product": "Software for commercial real estate transactions, including document and contract work.",
+      "category": "contracts",
+      "type": "acquisition",
+      "announcement_date": "2026-06-02",
+      "buyer": "Legora",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-06-02",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "June 2",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Legora acquires Cadastral to bring AI-native legal intelligence to commercial real estate. anchors new engineering hub in NYC - Legora",
+          "url": "https://legora.com/newsroom/legora-acquires-cadastral-to-bring-ai-native-legal-intelligence-to-commercial-real-estate",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Resolves baseline candidate legora-acquires-cadastral-unresolved. Included for its commercial real estate legal workflows.",
+        "Resolves the earlier undated lead legora-acquires-cadastral-unresolved from the monthly reports."
+      ]
+    },
+    {
+      "id": "executive-attorney-service-2026-06-09-acquisition",
+      "company_id": "executive-attorney-service",
+      "company_name": "Executive Attorney Service",
+      "company_aliases": [],
+      "website": null,
+      "product": "Litigation support and process service for law firms.",
+      "category": "litigation_and_discovery",
+      "type": "acquisition",
+      "announcement_date": "2026-06-09",
+      "buyer": "Lexitas",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-06-09",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "June 9",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Lexitas Acquires Executive Attorney Service",
+          "url": "https://www.lexitaslegal.com/news/executive-attorney-service-joins-lexitas",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": []
+    },
+    {
+      "id": "patentmaker-2026-06-09-acquisition",
+      "company_id": "patentmaker",
+      "company_name": "PatentMaker",
+      "company_aliases": [],
+      "website": null,
+      "product": "Patent drafting and prosecution workflow software.",
+      "category": "intellectual_property",
+      "type": "acquisition",
+      "announcement_date": "2026-06-09",
+      "buyer": "DeepIP",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-06-09",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "June 9",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "LawSites on DeepIP and PatentMaker",
+          "url": "https://www.lawnext.com/2026/06/targeting-european-leadership-in-patent-ai-deepip-acquires-patentmaker.html",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": []
+    },
+    {
+      "id": "inspira-2026-06-10-funding",
+      "company_id": "inspira",
+      "company_name": "Inspira",
+      "company_aliases": [],
+      "website": null,
+      "product": "Brazilian legal research and document workflow platform.",
+      "category": "legal_research",
+      "type": "funding",
+      "announcement_date": "2026-06-10",
+      "buyer": null,
+      "investors": "Led by Cloud9 Capital, with Vivo Ventures.",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-06-10",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "June 10",
+          "alternative_dates": [],
+          "amount": {
+            "value": 15000000,
+            "currency": "BRL",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Legaltech Inspira capta R$ 15M para expandir base de clientes - Startups",
+          "url": "https://startups.com.br/negocios/rodada-de-investimento/legaltech-inspira-capta-r-15m-para-expandir-base-de-clientes/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "June 10 local coverage predates roundup dates in June and July. Resolves baseline candidate inspira-unresolved.",
+        "Resolves the earlier undated lead inspira-unresolved from the monthly reports."
+      ]
+    },
+    {
+      "id": "innolaw-group-2026-06-15-asset-purchase",
+      "company_id": "innolaw-group",
+      "company_name": "InnoLaw Group assets",
+      "company_aliases": [],
+      "website": null,
+      "product": "Proprietary CLM implementation assets and specialist team.",
+      "category": "contracts",
+      "type": "asset_purchase",
+      "announcement_date": "2026-06-15",
+      "buyer": "Summize",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-06-15",
+          "kind": "announcement",
+          "date_precision": "qualified",
+          "date_label": "June 15",
+          "alternative_dates": [
+            "2026-06-16"
+          ],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Summize Acquires InnoLaw Group Talent",
+          "url": "https://www.summize.com/resources/summize-acquires-innolaw-group-talent",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Reset, shift or maturation: what 2026's 16 eDiscovery deals suggest so far",
+          "url": "https://complexdiscovery.com/reset-shift-or-maturation-what-2026s-16-ediscovery-deals-suggest-so-far/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "The buyer confirms an asset and talent acquisition. The first available dated report is June 15, with June 16 also reported. Resolves baseline candidate summize-innolaw-group-unresolved.",
+        "Resolves the earlier undated lead summize-innolaw-group-unresolved from the monthly reports."
+      ]
+    },
+    {
+      "id": "kalipso-2026-06-25-funding",
+      "company_id": "kalipso",
+      "company_name": "Kalipso",
+      "company_aliases": [],
+      "website": "https://kalipso.ai/",
+      "product": "Software for tracking regulatory change and translating it into obligations and workflows.",
+      "category": "legal_operations",
+      "type": "funding",
+      "announcement_date": "2026-06-25",
+      "buyer": null,
+      "investors": "Led by Varsity, with Lanai, Kima Ventures, Vento, Plug and Play and the EA Ventures Plug and Play EMEA Fund.",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-06-25",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "June 25",
+          "alternative_dates": [],
+          "amount": {
+            "value": 3200000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "We've raised $3.2M to revolutionise regulatory compliance.",
+          "url": "https://kalipso.ai/blog/weve-raised-3-2m/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Resolves baseline candidate kalipso-unresolved.",
+        "Resolves the earlier undated lead kalipso-unresolved from the monthly reports."
+      ]
+    },
+    {
+      "id": "claims-concierge-2026-07-07-funding",
+      "company_id": "claims-concierge",
+      "company_name": "Claims Concierge",
+      "company_aliases": [],
+      "website": null,
+      "product": "Claims workflow software for personal injury law firms.",
+      "category": "litigation_and_discovery",
+      "type": "funding",
+      "announcement_date": "2026-07-07",
+      "buyer": null,
+      "investors": "Led by Overline VC, with The LegalTech Fund.",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-07-07",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "July 7",
+          "alternative_dates": [],
+          "amount": {
+            "value": 600000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Funds Flow",
+          "url": "https://www.legaltech.com/post/funds-flow-july-2026",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Earliest dated source retrieved is the participating investor’s July newsletter. The original closing date is unconfirmed."
+      ]
+    },
+    {
+      "id": "wert-intelligence-2026-07-09-funding",
+      "company_id": "wert-intelligence",
+      "company_name": "WERT Intelligence",
+      "company_aliases": [],
+      "website": null,
+      "product": "Korean patent search, analysis and drafting software.",
+      "category": "intellectual_property",
+      "type": "funding",
+      "announcement_date": "2026-07-09",
+      "buyer": null,
+      "investors": "Led by Altos Ventures, with Albatross Investment.",
+      "round": null,
+      "review_status": "pending",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-07-09",
+          "kind": "announcement",
+          "date_precision": "qualified",
+          "date_label": "July 9",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "知財企業の資金調達額で11番目　韓国ワート、特許AIで日本市場を開拓",
+          "url": "https://prtimes.jp/main/html/rd/p/000000014.000188610.html",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Issuer later confirmed a July Series B of KRW 16.5 billion. KRW is outside the MCP currency enum. Exact first public day is provisional."
+      ]
+    },
+    {
+      "id": "benchmark-2026-07-16-acquisition",
+      "company_id": "benchmark",
+      "company_name": "Benchmark",
+      "company_aliases": [],
+      "website": null,
+      "product": "Knowledge and decision software built for investment teams. Its technology and team joined Harvey to work on law firm knowledge.",
+      "category": "other_legaltech",
+      "type": "acquisition",
+      "announcement_date": "2026-07-16",
+      "buyer": "Harvey",
+      "investors": null,
+      "round": null,
+      "review_status": "pending",
+      "scope": "borderline",
+      "milestones": [
+        {
+          "date": "2026-07-16",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "July 16",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Y Combinator-Backed Benchmark Joins Harvey",
+          "url": "https://www.harvey.ai/blog/y-combinator-backed-benchmark-joins-harvey",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Explicit scope exception requested for this confirmed acquisition. Benchmark’s original product was built for investment teams."
+      ]
+    },
+    {
+      "id": "eversettled-2026-07-16-funding",
+      "company_id": "eversettled",
+      "company_name": "EverSettled",
+      "company_aliases": [],
+      "website": "https://www.eversettled.com/",
+      "product": "Probate and estate settlement software with technology-enabled assistance.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-07-16",
+      "buyer": null,
+      "investors": "Led by Emergence Capital, with Seedcamp, Bridge Ventures, Alumni Ventures, Entrepreneurs First and Transpose Platform.",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-07-16",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "July 16",
+          "alternative_dates": [],
+          "amount": {
+            "value": 5000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "EverSettled raises $5 million seed round for AI probate platform",
+          "url": "https://venturepost.co/funding/eversettled-raises-5-million-ai-probate-platform",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "EverSettled raises $5M to automate the painful process of probate - Seedcamp",
+          "url": "https://seedcamp.com/views/eversettled-raises-5m-to-automate-the-painful-process-of-probate/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Investor and dated trade coverage both describe a seed round."
+      ]
+    },
+    {
+      "id": "copysight-2026-07-29-funding",
+      "company_id": "copysight",
+      "company_name": "CopySight",
+      "company_aliases": [],
+      "website": null,
+      "product": "Intellectual property clearance for generative AI content.",
+      "category": "intellectual_property",
+      "type": "funding",
+      "announcement_date": "2026-07-29",
+      "buyer": null,
+      "investors": "Led by Mucker Capital, with Taisu VC, Flint Capital and Yellow Rocks.",
+      "round": "Seed",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-07-29",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "July 29",
+          "alternative_dates": [],
+          "amount": {
+            "value": 3000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "CopySight Raises $3 Million to Build the Intellectual Property Clearance Layer for Generative AI",
+          "url": "https://www.prnewswire.com/news-releases/copysight-raises-3-million-to-build-the-intellectual-property-clearance-layer-for-generative-ai-302837194.html",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Resolves baseline candidate copysight-unresolved.",
+        "Resolves the earlier undated lead copysight-unresolved from the monthly reports."
+      ]
+    },
+    {
+      "id": "unified-patents-2026-08-04-acquisition",
+      "company_id": "unified-patents",
+      "company_name": "Unified Patents",
+      "company_aliases": [],
+      "website": null,
+      "product": "Patent litigation intelligence and risk mitigation services.",
+      "category": "intellectual_property",
+      "type": "acquisition",
+      "announcement_date": "2026-08-04",
+      "buyer": "Anaqua",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-08-04",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "August 4",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Anaqua acquisition announcement",
+          "url": "https://www.anaqua.com/resources/anaqua-acquires-unified-patents-to-help-organizations-protect-against-rising-intellectual-property-litigation-risk",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": []
+    },
+    {
+      "id": "clerky-2026-08-26-acquisition",
+      "company_id": "clerky",
+      "company_name": "Clerky",
+      "company_aliases": [],
+      "website": null,
+      "product": "Online startup formation, corporate paperwork and equity documents.",
+      "category": "contracts",
+      "type": "acquisition",
+      "announcement_date": "2026-08-26",
+      "buyer": "Stripe",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-08-26",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "August 26",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Clerky is joining Stripe",
+          "url": "https://www.clerky.com/blog/clerky-is-joining-stripe",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": []
+    },
+    {
+      "id": "eldial-2026-09-01-acquisition",
+      "company_id": "eldial",
+      "company_name": "elDial",
+      "company_aliases": [],
+      "website": null,
+      "product": "Argentine legal information and publishing platform.",
+      "category": "legal_research",
+      "type": "acquisition",
+      "announcement_date": "2026-09-01",
+      "buyer": "Grupo Tirant",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-09-01",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "September 1",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Grupo Tirant llega a Argentina con la integración de elDial - Líder Legal",
+          "url": "https://liderlegal.com/grupo-tirant-llega-a-argentina-con-la-integracion-de-eldial/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Grupo Tirant refuerza su apuesta tecnológica con la compra de la start-up chilena de IA jurídica elDigesto",
+          "url": "https://www.europapress.es/comunicados/empresas-00908/noticia-comunicado-grupo-tirant-refuerza-apuesta-tecnologica-adquisicion-start-up-chilena-ia-juridica-eld-20261113140248.html",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "September coverage describes integration. The buyer later identifies elDial as its previous 2026 acquisition."
+      ]
+    },
+    {
+      "id": "sandline-germany-2026-09-07-acquisition",
+      "company_id": "sandline-germany",
+      "company_name": "Sandline Germany",
+      "company_aliases": [],
+      "website": null,
+      "product": "Implementation and support for legal document management systems.",
+      "category": "legal_operations",
+      "type": "acquisition",
+      "announcement_date": "2026-09-07",
+      "buyer": "PSA",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-09-07",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "September 7",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Press release: PSA acquires Sandline Germany",
+          "url": "https://psasolutions.com/press-release-psa-acquires-sandline-germany",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Buyer reported completion on September 7 without a separate closing date. Sandline Global was outside the deal."
+      ]
+    },
+    {
+      "id": "clauze-ai-2026-09-09-funding",
+      "company_id": "clauze-ai",
+      "company_name": "Clauze.AI",
+      "company_aliases": [],
+      "website": null,
+      "product": "AI software for transaction and contract workflows.",
+      "category": "contracts",
+      "type": "funding",
+      "announcement_date": "2026-09-09",
+      "buyer": null,
+      "investors": "White & Case.",
+      "round": null,
+      "review_status": "pending",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-09-09",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "September 9",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "White & Case invests in legal AI platform Clauze.AI",
+          "url": "https://www.whitecase.com/news/press-release/white-case-invests-legal-ai-platform-clauzeai",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "The firm confirms a strategic investment but did not disclose the amount or establish whether new shares were issued."
+      ]
+    },
+    {
+      "id": "guardrails-ai-2026-09-09-acquisition",
+      "company_id": "guardrails-ai",
+      "company_name": "Guardrails AI",
+      "company_aliases": [],
+      "website": null,
+      "product": "Tools for validating and securing AI agent outputs.",
+      "category": "other_legaltech",
+      "type": "acquisition",
+      "announcement_date": "2026-09-09",
+      "buyer": "Harvey",
+      "investors": null,
+      "round": null,
+      "review_status": "pending",
+      "scope": "borderline",
+      "milestones": [
+        {
+          "date": "2026-09-09",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "September 9",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Guardrails AI Joins Harvey",
+          "url": "https://www.harvey.ai/blog/guardrails-ai-joins-harvey",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Explicit scope exception requested for this confirmed acquisition. The original security product is general-purpose."
+      ]
+    },
+    {
+      "id": "bitimchi-ai-2026-09-10-funding-disclosure",
+      "company_id": "bitimchi-ai",
+      "company_name": "Bitimchi AI",
+      "company_aliases": [],
+      "website": null,
+      "product": "Contract preparation, counterparty checks and document risk review alongside accounting workflows.",
+      "category": "contracts",
+      "type": "funding_disclosure",
+      "announcement_date": "2026-09-10",
+      "buyer": null,
+      "investors": "Unnamed angels.",
+      "round": null,
+      "review_status": "pending",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-09-10",
+          "kind": "later_coverage",
+          "date_precision": "qualified",
+          "date_label": "September 10",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Which Uzbekistani startups raised investment in August? - Spot",
+          "url": "https://www.spot.uz/en/2026/09/10/startups-investments/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "The first dated report retrieved disclosed US$45,000 raised during August without the exact public announcement date. A subsequent demo-day indication was not a closed raise."
+      ]
+    },
+    {
+      "id": "charikaty-2026-09-10-funding",
+      "company_id": "charikaty",
+      "company_name": "Charikaty",
+      "company_aliases": [],
+      "website": "https://www.charikaty.com/",
+      "product": "Digital company formation and related legal services in Morocco.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-09-10",
+      "buyer": null,
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-09-10",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "September 10",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Charikaty in the press: articles, media kit and press contact",
+          "url": "https://www.charikaty.com/en/press",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Moroccan Legaltech Charikaty Raises Pre-Seed Round at €3 Million Valuation",
+          "url": "https://www.moroccoworldnews.com/2026/09/337847/moroccan-legaltech-charikaty-raises-pre-seed-round-at-e3-million-valuation/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Poblysh - Charikaty raises pre-seed funding at EUR 3 million valuation",
+          "url": "https://poblysh.com/news/desks/african-startups/raise/cmuqyali700o82znt0pqow4q2",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "The €3 million figure is valuation. The incremental pre-seed amount was undisclosed.",
+        "Some coverage dates this 2026-10-02; 2026-09-10 is the earliest public announcement found.",
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "resolutiion-2026-09-14-funding",
+      "company_id": "resolutiion",
+      "company_name": "Resolutiion",
+      "company_aliases": [],
+      "website": null,
+      "product": "Software for early detection and management of commercial disputes.",
+      "category": "litigation_and_discovery",
+      "type": "funding",
+      "announcement_date": "2026-09-14",
+      "buyer": null,
+      "investors": null,
+      "round": null,
+      "review_status": "pending",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-09-14",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "September 14",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Female-led Resolutiion lands $10.4M to build an AI operating system for live enterprise conflict management - TFN",
+          "url": "https://techfundingnews.com/resolutiion-raises-10m-fayola-maria-jack-contract-dispute-ai/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Trade coverage gives US$10.4 million. Original denomination and incremental amount remain unconfirmed. Resolves baseline candidate resolutiion-unresolved.",
+        "Resolves the earlier undated lead resolutiion-unresolved from the monthly reports."
+      ]
+    },
+    {
+      "id": "enforceshield-2026-09-15-funding",
+      "company_id": "enforceshield",
+      "company_name": "EnforceShield",
+      "company_aliases": [],
+      "website": "https://enforceshield.com/",
+      "product": "Software for automated intellectual property enforcement.",
+      "category": "intellectual_property",
+      "type": "funding",
+      "announcement_date": "2026-09-15",
+      "buyer": null,
+      "investors": "Led by Vendep Capital, with FIRSTPICK VC.",
+      "round": "Seed",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-09-15",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "September 15",
+          "alternative_dates": [],
+          "amount": {
+            "value": 1700000,
+            "currency": "EUR",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Press & Media",
+          "url": "https://enforceshield.com/press",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Lithuanian legaltech EnforceShield secures €1.7M for automated IP enforcement - Tech.eu",
+          "url": "https://tech.eu/2026/09/15/lithuanian-legaltech-enforceshield-secures-eur17m-for-automated-ip-enforcement/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": []
+    },
+    {
+      "id": "litem-2026-09-15-funding-disclosure",
+      "company_id": "litem",
+      "company_name": "Litem",
+      "company_aliases": [
+        "Deposely, Inc."
+      ],
+      "website": "https://litem.com/",
+      "product": "Litigation software for depositions, case facts and evidence.",
+      "category": "litigation_and_discovery",
+      "type": "funding_disclosure",
+      "announcement_date": "2026-09-15",
+      "buyer": null,
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-09-15",
+          "kind": "later_coverage",
+          "date_precision": "day",
+          "date_label": "September 15",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Public Form D disclosed an earlier first sale."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Deposely SEC Form D",
+          "url": "https://www.sec.gov/Archives/edgar/data/2050445/000205044526000001/xslFormDX01/primary_doc.xml",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Resolves baseline candidate litem-unresolved. The Form D discloses September 9 first sale and US$6,173,982 sold, combining new cash with conversion of outstanding debt and convertible securities. It does not separate the incremental proceeds or identify investors.",
+        "Resolves the earlier undated lead litem-unresolved from the monthly reports."
+      ]
+    },
+    {
+      "id": "lextenso-2026-09-23-acquisition",
+      "company_id": "lextenso",
+      "company_name": "Lextenso",
+      "company_aliases": [],
+      "website": "https://www.lextenso.com/",
+      "product": "French legal publisher and online legal information platform.",
+      "category": "legal_research",
+      "type": "acquisition",
+      "announcement_date": "2026-09-23",
+      "buyer": "C.H.Beck",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-09-23",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "September 23",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        },
+        {
+          "date": "2026-10-13",
+          "kind": "completion",
+          "date_precision": "day",
+          "date_label": "October 13",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Lextenso acquisition announcement",
+          "url": "https://www.lextenso.com/2026/09/23/lextenso-et-c-h-beck-se-rapprochent-pour-creer-un-leader-europeen-de-linformation-juridique/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "C.H.Beck closing release",
+          "url": "https://presse.beck.de/pressemitteilungen/chbeck-uebernimmt-franzoesischen-fachverlag-lextenso/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "August Debouzy - advised Verlag C.H.Beck on its acquisition of Lextenso",
+          "url": "https://www.august-debouzy.com/en/deal/august-debouzy-advises-verlag-c-h-beck-on-its-acquisition-of-lextenso/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Some coverage dates this 2026-10-13; 2026-09-23 is the earliest public announcement found."
+      ]
+    },
+    {
+      "id": "canopy-2026-09-25-acquisition",
+      "company_id": "canopy",
+      "company_name": "Canopy",
+      "company_aliases": [],
+      "website": null,
+      "product": "Data review and notification workflows for incident response, including work with breach counsel.",
+      "category": "litigation_and_discovery",
+      "type": "acquisition",
+      "announcement_date": "2026-09-25",
+      "buyer": "Epiq",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-09-25",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "September 25",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Epiq Acquires Canopy To Unite Cyber Incident Response Technology and Service Expertise",
+          "url": "https://www.epiqglobal.com/en-us/resource-center/news/epiq-acquires-canopy-to-unite-cyber-incident-response-technology-and-service-expertise",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": []
+    },
+    {
+      "id": "arkivia-2026-09-30-funding",
+      "company_id": "arkivia",
+      "company_name": "Arkivia",
+      "company_aliases": [],
+      "website": "https://www.arkivia.se/",
+      "product": "Case management and AI workflow software for Swedish law firms.",
+      "category": "legal_operations",
+      "type": "funding",
+      "announcement_date": "2026-09-30",
+      "buyer": null,
+      "investors": "Led by node.vc, with new and existing investors.",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-09-30",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "September 30",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Bar Association's first framework agreement for case management systems",
+          "url": "https://www.arkivia.se/en/blog/advokatsamfundet-ramavtal",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Vinge har företrätt Arkivia i samband med en kapitalanskaffning om 40 miljoner",
+          "url": "https://www.vinge.se/uppdrag/vinge-har-foretratt-arkivia-i-samband-med-en-kapitalanskaffning-om-40-miljoner/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "SEK 40 million in an equity issuance, outside the MCP currency enum.",
+        "Some coverage dates this 2026-10-05; 2026-09-30 is the earliest public announcement found."
+      ]
+    },
+    {
+      "id": "arceus-2026-10-01-funding",
+      "company_id": "arceus",
+      "company_name": "Arceus",
+      "company_aliases": [],
+      "website": "https://arceus.legal/",
+      "product": "AI-native law firm and MSO for commercial contracts (review, drafting, negotiation at flat prices) for startups and scale-ups. San Francisco.",
+      "category": "contracts",
+      "type": "funding",
+      "announcement_date": "2026-10-01",
+      "buyer": null,
+      "investors": "Led by Greycroft. Craft Ventures and South Park Commons participated (per Legal IT Insider).",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-01",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 1",
+          "alternative_dates": [],
+          "amount": {
+            "value": 17000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Arceus raises $17M to build a better law firm - Arceus Legal",
+          "url": "https://arceus.legal/blog/introducing-arceus-a-better-law-firm",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Legal tech news roundup: Major funding, acquisitions and new launches - Legal IT Insider",
+          "url": "https://legaltechnology.com/legal-tech-news-roundup-major-funding-acquisitions-and-new-launches/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Artificial Lawyer — New Model Law Firm Arceus Raises $17m",
+          "url": "https://www.artificiallawyer.com/2026/10/01/new-model-law-firm-arceus-raises-17m/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "The company disclosed the amount and investors without a stage. Legal IT Insider describes the financing as Series A."
+      ]
+    },
+    {
+      "id": "bundledocs-2026-10-01-acquisition",
+      "company_id": "bundledocs",
+      "company_name": "Bundledocs",
+      "company_aliases": [],
+      "website": "https://www.bundledocs.com/",
+      "product": "Cloud document bundling software for law firms (preparation, review and real-time collaboration). 1,900 clients in 35 countries. based in Cork, Ireland.",
+      "category": "litigation_and_discovery",
+      "type": "acquisition",
+      "announcement_date": "2026-10-01",
+      "buyer": "Opus 2",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-01",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 1",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Terms not disclosed. Opus 2's third M&A move in recent years after Uncover (2025)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Opus 2 Acquires Bundledocs to Advance Leadership Position",
+          "url": "https://www.opus2.com/en-us/resources/news/opus-2-acquires-bundledocs/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Artificial Lawyer — Opus 2 Buys Bundledocs",
+          "url": "https://www.artificiallawyer.com/2026/10/01/opus-2-buys-bundledocs-al-interview/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "LawSites — Opus 2 acquires Bundledocs",
+          "url": "https://www.lawnext.com/2026/10/opus-2-acquires-bundledocs-to-advance-its-position-as-the-leader-in-commercial-disputes-software.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Legal IT Insider — October 9 roundup",
+          "url": "https://legaltechnology.com/legal-tech-news-roundup-major-funding-acquisitions-and-new-launches/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Opus 2’s release confirms the announcement. The exact legal close date and consideration were not separately disclosed."
+      ]
+    },
+    {
+      "id": "c-clerc-2026-10-01-funding",
+      "company_id": "c-clerc",
+      "company_name": "C-Clerc",
+      "company_aliases": [],
+      "website": "https://c-clerc.fr/",
+      "product": "Client management and workflows for notarial offices.",
+      "category": "legal_operations",
+      "type": "funding",
+      "announcement_date": "2026-10-01",
+      "buyer": null,
+      "investors": "ADNEXUS",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-01",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 1",
+          "alternative_dates": [],
+          "amount": {
+            "value": 1200000,
+            "currency": "EUR",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "C-Clerc lève 1,2 M€ auprès d’ADNEXUS - Finyear",
+          "url": "https://finyear.com/c-clerc-leve-12-me-aupres-dadnexus",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "ADNEXUS accélère et investit dans Marble et C-Clerc - adnexus",
+          "url": "https://www.adnexus.fr/adnexus-investit-dans-marble-et-c-clerc/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Public reporting was dated October 1. ADNEXUS says the investment closed in September without an exact date."
+      ]
+    },
+    {
+      "id": "falcon-2026-10-01-funding",
+      "company_id": "falcon",
+      "company_name": "Falcon",
+      "company_aliases": [],
+      "website": "https://www.falcon.law/",
+      "product": "New-model law firm reviewing SMB commercial contracts with AI, flat fees and same-day turnaround via Slack/Teams. founded by the Mbrella team and an ex-Freshfields lawyer.",
+      "category": "contracts",
+      "type": "funding",
+      "announcement_date": "2026-10-01",
+      "buyer": null,
+      "investors": "Led by Syndicate One, with Stelena Capital, Greenpark Investment Partners, RDY Ventures and Source Ventures.",
+      "round": "Pre-seed",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-01",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 1",
+          "alternative_dates": [],
+          "amount": {
+            "value": 1500000,
+            "currency": "EUR",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Official announcement states EUR 1.5 million."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Falcon AI raises €1.5M pre-seed to power Europe's first AI-native law firm",
+          "url": "https://www.falcon.law/news/falcon-raises-1-5m-pre-seed",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Wim Dejonghe, Ex-A&O Boss, Backs Falcon + AL Interview - Artificial Lawyer",
+          "url": "https://www.artificiallawyer.com/2026/10/02/wim-dejonghe-ex-ao-boss-backs-falcon-al-interview/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Replaces falcon-2026-10-02-funding. The issuer announced the €1.5 million pre-seed on October 1. The October 2 article was subsequent coverage.",
+        "Some coverage dates this 2026-10-02; 2026-10-01 is the earliest public announcement found."
+      ]
+    },
+    {
+      "id": "pandektes-2026-10-05-funding",
+      "company_id": "pandektes",
+      "company_name": "Pandektes",
+      "company_aliases": [],
+      "website": "https://pandektes.com/",
+      "product": "Copenhagen legal research and AI-ready legal data platform. plans developer APIs and expansion into Europe and North America.",
+      "category": "legal_research",
+      "type": "funding",
+      "announcement_date": "2026-10-05",
+      "buyer": null,
+      "investors": "Led by Alstin Capital. PROfounders, Scale Capital and existing investors participated.",
+      "round": "Series A",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-05",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 5",
+          "alternative_dates": [],
+          "amount": {
+            "value": 13500000,
+            "currency": "EUR",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Company release confirms EUR 13.5 million Series A."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pandektes raises €13.5M in Series A funding - Pandektes",
+          "url": "https://pandektes.com/de/blog/pandektes-13-5m-series-a",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Legal IT Insider — October 9 roundup",
+          "url": "https://legaltechnology.com/legal-tech-news-roundup-major-funding-acquisitions-and-new-launches/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "The Next Web — exclusive",
+          "url": "https://thenextweb.com/news/pandektes-13-5m-series-a-legal-research",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Traded",
+          "url": "https://traded.co/vc/articles/pandektes-raises-13-5m-from-alstin-capital/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "The issuer confirms €13.5 million Series A. A tracker’s different dollar amount and Series A+ label are not used."
+      ]
+    },
+    {
+      "id": "kl-software-technologies-2026-10-06-acquisition",
+      "company_id": "kl-software-technologies",
+      "company_name": "KL Software Technologies",
+      "company_aliases": [
+        "KL Software",
+        "KLoBot"
+      ],
+      "website": null,
+      "product": "Document management, automation and IT services for law firms.",
+      "category": "legal_operations",
+      "type": "acquisition",
+      "announcement_date": "2026-10-06",
+      "buyer": "Frontline Managed Services",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-06",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 6",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Frontline Managed Services Acquires KL Software Technologies, Launches Intelligent Applications Business for Law Firms",
+          "url": "https://frontlinems.com/uncategorized/frontline-managed-services-acquires-kl-software-technologies/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "The acquisition includes affiliate KLoBot."
+      ]
+    },
+    {
+      "id": "teddyholdings-ai-2026-10-06-funding",
+      "company_id": "teddyholdings-ai",
+      "company_name": "TeddyHoldings.AI",
+      "company_aliases": [
+        "Teddy AI"
+      ],
+      "website": null,
+      "product": "Technology-enabled compliance and legal services for businesses.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-10-06",
+      "buyer": null,
+      "investors": null,
+      "round": "Seed",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-06",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 6",
+          "alternative_dates": [],
+          "amount": {
+            "value": 60000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        },
+        {
+          "date": "2026-10-07",
+          "kind": "later_coverage",
+          "date_precision": "day",
+          "date_label": "October 7",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Issuer announcement followed first public coverage."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Teddy AI raises $60M for legal services rollup",
+          "url": "https://www.axios.com/pro/enterprise-software-deals/2026/10/06/legal-rollup-teddy-ai-deals",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Stealthy legal services startup Teddy AI closes $60M seed round - The Legal Wire",
+          "url": "https://thelegalwire.ai/stealthy-legal-services-startup-teddy-ai-closes-60m-seed-round/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Funds Flow",
+          "url": "https://www.legaltech.com/post/funds-flow-november-2026",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Startuply - TeddyHoldings.AI $60 Million Seed Funds a Legal Services Rollup",
+          "url": "https://startuply.vc/article/teddyholdings-ai-s-60-million-seed-funds-a-legal-services-rollup-t08taj",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Resolves unnamed-legal-services-venture-unresolved in the October file. The founder disclosed the round publicly to Axios on October 6. The October 7 release and October 8 specialist coverage describe the same financing. The proposed $100 million Series A was a target.",
+        "Some coverage dates this 2026-10-08; 2026-10-06 is the earliest public announcement found.",
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "technologies-leya-2026-10-07-acquisition",
+      "company_id": "technologies-leya",
+      "company_name": "Technologies Leya",
+      "company_aliases": [
+        "Leya"
+      ],
+      "website": null,
+      "product": "Digital legal assistance delivered through employers and insurers in Quebec.",
+      "category": "other_legaltech",
+      "type": "acquisition",
+      "announcement_date": "2026-10-07",
+      "buyer": "Neolegal",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-07",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 7",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Neolegal acquires Leya: two Quebec legal tech pioneers join forces in employee benefits",
+          "url": "https://www.newswire.ca/news-releases/neolegal-acquires-leya-two-quebec-legal-tech-pioneers-join-forces-in-employee-benefits-829444167.html",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Separate company from Legora, which formerly used the name Leya."
+      ]
+    },
+    {
+      "id": "leela-2026-10-12-funding",
+      "company_id": "leela",
+      "company_name": "Leela",
+      "company_aliases": [],
+      "website": "https://withleela.com/",
+      "product": "AI agents that build and run compliance programs for regulated financial businesses. founded by a former Davis Polk attorney (Preeti Krishnan).",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-10-12",
+      "buyer": null,
+      "investors": "Co-led by Array Ventures and Female Founders Fund. Northwestern Mutual Future Ventures, The Council and angels.",
+      "round": "seed",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-12",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 12 (some outlets October 13)",
+          "alternative_dates": [
+            "2026-10-13"
+          ],
+          "amount": {
+            "value": 4600000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Financing verified. Principal legal-work scope remains uncertain."
+        }
+      ],
+      "sources": [
+        {
+          "label": "News",
+          "url": "https://withleela.com/news",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Leela Raises $4.6M Seed",
+          "url": "https://www.thesaasnews.com/news/leela-raises-4-6m-seed/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "MLex Pulse — Compliance Software Startup Leela Raises $4.6M",
+          "url": "https://www.mlex.com/pulse/legal-tech/articles/2537162/compliance-software-startup-leela-raises-4-6m",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Company and trade evidence supports the $4.6 million seed. Scope remains pending because the main offering is financial-services regulatory compliance.",
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "smallclaims-2026-10-13-funding",
+      "company_id": "smallclaims",
+      "company_name": "SmallClaims",
+      "company_aliases": [],
+      "website": "https://www.smallclaims.ai/",
+      "product": "Software for filing and managing small-claims cases.",
+      "category": "litigation_and_discovery",
+      "type": "funding",
+      "announcement_date": "2026-10-13",
+      "buyer": null,
+      "investors": "Led by Vendep Capital.",
+      "round": "Seed",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-13",
+          "kind": "announcement",
+          "date_precision": "qualified",
+          "date_label": "October 13",
+          "alternative_dates": [
+            "2026-10-12"
+          ],
+          "amount": {
+            "value": 2000000,
+            "currency": "EUR",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Why we invested in SmallClaims",
+          "url": "https://www.vendep.com/post/why-we-invested-in-smallclaims",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "FundedStartupsDaily - SmallClaims raises EUR 2M Seed",
+          "url": "https://www.fundedstartupsdaily.com/company/smallclaims/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Investor confirms the €2 million seed. The exact first-public date needs a readable dated announcement.",
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "forentec-2026-10-14-acquisition",
+      "company_id": "forentec",
+      "company_name": "Forentec",
+      "company_aliases": [],
+      "website": null,
+      "product": "Swiss eDiscovery, digital forensics, cybersecurity and OSINT services firm (founded 2015. ~28 staff).",
+      "category": "litigation_and_discovery",
+      "type": "acquisition",
+      "announcement_date": "2026-10-14",
+      "buyer": "Lineal",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-14",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 14",
+          "alternative_dates": [
+            "2026-10-15"
+          ],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Price undisclosed. Octagon records announcement and completion on 14 Oct. Founder Lionel Bloch joins Lineal."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Lineal Acquires Forentec, Expanding Global Investigations",
+          "url": "https://www.globenewswire.com/de/news-release/2026/10/14/3380978/0/en/lineal-acquires-forentec-expanding-global-investigations-and-cyber-capabilities.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "ComplexDiscovery — eDiscovery M&A tracker index",
+          "url": "https://complexdiscovery.com/ediscovery-ma-tracker-update-nine-deals-and-two-themes/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Netzwoche",
+          "url": "https://www.netzwoche.ch/news/2026-10-15/us-legal-tech-anbieter-lineal-uebernimmt-schweizer-forentec",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Octagon — Lineal acquires Forentec",
+          "url": "https://octagonpeople.com/deals-into-europe/deals/lineal-acquires-forentec",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Lineal confirms the acquisition. No separate closing date was located."
+      ]
+    },
+    {
+      "id": "chariot-claims-2026-10-15-funding",
+      "company_id": "chariot-claims",
+      "company_name": "Chariot Claims",
+      "company_aliases": [],
+      "website": "https://www.chariotclaims.com/",
+      "product": "Matches consumers to mass-arbitration and class-action cases and pairs them with law firms. says it processes 200,000+ pre-qualified claims a month.",
+      "category": "litigation_and_discovery",
+      "type": "funding",
+      "announcement_date": "2026-10-15",
+      "buyer": null,
+      "investors": "Led by Silverton Partners (Mike Dodd). Indicator Ventures, Lightbank, Neon Fund, ZVC, Rosecliff Venture Partners, Alumni Ventures, FJ Labs, Graph Ventures, Vermilion Ventures and angels.",
+      "round": "Series A",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-15",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 15 (Thursday. LawSites article dated October 16)",
+          "alternative_dates": [
+            "2026-10-16"
+          ],
+          "amount": {
+            "value": 10000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Chariot Claims Raises $10M Series A To Fuel Mass Consumer Arbitrations",
+          "url": "https://www.lawnext.com/2026/10/chariot-claims-raises-10m-series-a-to-fuel-mass-consumer-arbitrations.html",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Resolves the earlier undated lead chariot-claims-unresolved from the monthly reports."
+      ]
+    },
+    {
+      "id": "control-risks-cie-2026-10-15-majority-investment",
+      "company_id": "control-risks-cie",
+      "company_name": "Control Risks - Compliance, Investigations & eDiscovery (carve-out)",
+      "company_aliases": [],
+      "website": null,
+      "product": "New stand-alone company combining Control Risks' Discovery + Data Insights and Forensics businesses (Americas, EMEA, APAC). CEO Georges Sabongui.",
+      "category": "litigation_and_discovery",
+      "type": "majority_investment",
+      "announcement_date": "2026-10-15",
+      "buyer": "Beringer Capital (will own the new company. Control Risks keeps a 'meaningful' stake)",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-15",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 15",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Beringer investment and Control Risks retained stake announced."
+        },
+        {
+          "date": "2026-12-10",
+          "kind": "completion",
+          "date_precision": "day",
+          "date_label": "December 10",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Beringer announced it completed the carve-out."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Control Risks to Spin Off Compliance, Investigations &",
+          "url": "https://www.globenewswire.com/news-release/2026/10/15/3381706/0/en/control-risks-to-spin-off-compliance-investigations-ediscovery-business-to-accelerate-global-growth-innovation-and-client-impact.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Beringer Capital Completes Carve-Out Investment in Control Risks - Compliance, Investigations, and eDiscovery",
+          "url": "https://www.prweb.com/releases/beringer-capital-completes-carve-out-investment-in-control-risks--compliance-investigations-and-ediscovery-302963157.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "LawSites — Control Risks to spin off its discovery, data and forensics businesses",
+          "url": "https://www.lawnext.com/2026/10/control-risks-to-spin-off-its-discovery-data-and-forensics-businesses-into-a-new-company.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "ComplexDiscovery — eDiscovery M&A tracker index",
+          "url": "https://complexdiscovery.com/ediscovery-ma-tracker-update-nine-deals-and-two-themes/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Beringer confirmed the carve-out closed December 10. The October ID had an underscore in its suffix. The retained stake and October-file classification are preserved."
+      ]
+    },
+    {
+      "id": "revir-technologies-2026-10-15-acquisition",
+      "company_id": "revir-technologies",
+      "company_name": "Revir Technologies",
+      "company_aliases": [],
+      "website": null,
+      "product": "Austin-based maker of Scout, an AI digital-evidence management system for justice, public-safety and national-security agencies, run in the customer's own AWS environment.",
+      "category": "courts",
+      "type": "acquisition",
+      "announcement_date": "2026-10-15",
+      "buyer": "Daily Journal Corporation",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-13",
+          "kind": "completion",
+          "date_precision": "day",
+          "date_label": "October 13 (closing)",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Funded with cash on hand. terms undisclosed. not material to Daily Journal."
+        },
+        {
+          "date": "2026-10-15",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 15",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "djco20261015_8k.htm",
+          "url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926032716/djco20261015_8k.htm",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "www.sec.gov",
+          "url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926032716/ex_1026225.htm",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "SEC — Daily Journal Form 8-K, Exhibit 99.1 press release",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000783412/000143774926032716/ex_1026225.htm",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "The 8-K records a closing on October 13 and a public announcement on October 15. It confirms the deal was funded with cash. The price was undisclosed."
+      ]
+    },
+    {
+      "id": "uzai-2026-10-15-funding",
+      "company_id": "uzai",
+      "company_name": "UZAI",
+      "company_aliases": [],
+      "website": null,
+      "product": "Software for collecting and managing evidence of trademark use.",
+      "category": "intellectual_property",
+      "type": "funding",
+      "announcement_date": "2026-10-15",
+      "buyer": null,
+      "investors": "Paris Business Angels, HUB612 and private angels.",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-15",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 15",
+          "alternative_dates": [],
+          "amount": {
+            "value": 1000000,
+            "currency": "EUR",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Paris Business Angels investit dans UZAI pour accélérer le développement de sa plateforme d’IA dédiée à la propriété intellectuelle - Paris Business Angels",
+          "url": "https://www.parisbusinessangels.com/actualites/paris-business-angels-investit-dans-uzai/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "The investor describes this as the first financing."
+      ]
+    },
+    {
+      "id": "estatemin-2026-10-21-funding",
+      "company_id": "estatemin",
+      "company_name": "EstateMin",
+      "company_aliases": [],
+      "website": null,
+      "product": "Estate administration software for probate and estate settlement.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-10-21",
+      "buyer": null,
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-21",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 21",
+          "alternative_dates": [],
+          "amount": {
+            "value": 1000000,
+            "currency": "EUR",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Irish-founded legal-tech EstateMin raises €1m to scale in the US",
+          "url": "https://www.siliconrepublic.com/start-ups/irish-founded-legal-tech-estatemin-raises-e1m-to-scale-in-the-us",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Legaltech startup raises pre-seed funding",
+          "url": "https://www.lawsociety.ie/gazette/top-stories/2026/october/legaltech-startup-raises-pre-seed-funding",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "FundedStartupsDaily - EstateMin raises EUR 1M Pre-Seed",
+          "url": "https://www.fundedstartupsdaily.com/company/estatemin/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "RigaTV - Irish legaltech startup EstateMin raises EUR 1 million",
+          "url": "https://rigatv.com/en/technology/irish-legaltech-startup-estatemin-raises-e1-million-for-us-expansion/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Trade coverage calls it pre-seed. An issuer stage statement was not found.",
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "legora-2026-10-21-funding",
+      "company_id": "legora",
+      "company_name": "Legora",
+      "company_aliases": [],
+      "website": "https://legora.com",
+      "product": "Collaborative legal AI platform for law firms and in-house teams. US is its largest market by revenue.",
+      "category": "legal_research",
+      "type": "funding",
+      "announcement_date": "2026-10-21",
+      "buyer": null,
+      "investors": "Led by Atreides Management. new: Baron Capital, Capital Group, Fidelity Management & Research Company, Glade Brook Capital Partners, J.P. Morgan. existing: Accel, Benchmark, Bessemer Venture Partners, General Catalyst, ICONIQ, Insight Venture Partners, Redpoint Ventures, Salesforce Ventures, Sands Capital.",
+      "round": "Series E",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-21",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 21",
+          "alternative_dates": [
+            "2026-10-22"
+          ],
+          "amount": {
+            "value": 550000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "$8.8B post-money valuation. Some outlets date coverage October 22."
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "later_coverage",
+          "date_precision": "day",
+          "date_label": "December 7",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Pershing Square disclosed US$20 million of participation within the October Series E."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Legora raises $550 million Series E at $8.8 billion valuation to accelerate growth - Legora",
+          "url": "https://legora.com/newsroom/legora-raises-550-million-series-e-at-8.8-billion-valuation-to-accelerate-growth",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Bill Ackman backs Legora with $20m as Harvey hits back at 'investor tweets' - Legal IT Insider",
+          "url": "https://legaltechnology.com/bill-ackman-backs-legora-with-20m-as-harvey-hits-back-at-investor-tweets/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Artificial Lawyer — Legora Raises $550m at $8.8Bn Valuation",
+          "url": "https://www.artificiallawyer.com/2026/10/21/legora-raises-550m-at-8-8bn-valuation/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Legal IT Insider — The October Orange Rag",
+          "url": "https://legaltechnology.com/the-october-orange-rag-is-here-2/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Pershing Square’s December 7 disclosure describes participation in the existing October Series E. The US$20 million is part of the October round."
+      ]
+    },
+    {
+      "id": "longeye-2026-10-21-funding",
+      "company_id": "longeye",
+      "company_name": "Longeye",
+      "company_aliases": [],
+      "website": null,
+      "product": "Digital evidence review and investigative software for justice agencies.",
+      "category": "litigation_and_discovery",
+      "type": "funding",
+      "announcement_date": "2026-10-21",
+      "buyer": null,
+      "investors": "Led by N47, with Andreessen Horowitz’s American Dynamism practice.",
+      "round": "Series A",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-21",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 21",
+          "alternative_dates": [],
+          "amount": {
+            "value": 20000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Longeye Raises $20M Series A as More Than 50 Justice Agencies Adopt Its AI Investigative Platform",
+          "url": "https://www.businesswire.com/news/home/20261021359350/en/Longeye-Raises-$20M-Series-A-as-More-Than-50-Justice-Agencies-Adopt-Its-AI-Investigative-Platform",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "thefashionlaw.com timeline",
+          "url": "https://www.thefashionlaw.com/a-running-timeline-of-legal-tech-funding-and-ma-tfl/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Included for its role in justice-system evidence review."
+      ]
+    },
+    {
+      "id": "yurideks-2026-10-23-funding",
+      "company_id": "yurideks",
+      "company_name": "Yurideks",
+      "company_aliases": [],
+      "website": null,
+      "product": "Voice-first software for lawyers in Uzbekistan.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-10-23",
+      "buyer": null,
+      "investors": "Unnamed angel investors.",
+      "round": null,
+      "review_status": "pending",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-23",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 23",
+          "alternative_dates": [],
+          "amount": {
+            "value": 250000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Uzbekistan's Yurideks raises $250K angel round for voice legal AI",
+          "url": "https://dealroom.co/news/167944-uzbekistan-s-yurideks-raises-250k-angel-round-for-voice-legal-ai/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Funds Flow",
+          "url": "https://www.legaltech.com/post/funds-flow-december-2026",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Dealroom attributes the date and amount to a Yoshlar Ventures Telegram post. The underlying post was not retrieved."
+      ]
+    },
+    {
+      "id": "page-2026-10-26-acquisition",
+      "company_id": "page",
+      "company_name": "Page",
+      "company_aliases": [],
+      "website": null,
+      "product": "AI horizon-scanning platform monitoring legislative and regulatory activity (US federal and all 50 states, incl. committee hearings). to be integrated into Clio's Vincent.",
+      "category": "legal_research",
+      "type": "acquisition",
+      "announcement_date": "2026-10-26",
+      "buyer": "Clio",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-26",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 26",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Terms not disclosed. BetaKit: closed in October. Clio's ninth acquisition. 12-person team joins."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Clio Acquires Horizon Scanning Platform, Page",
+          "url": "https://www.clio.com/about/press/clio-acquires-page-horizon-scanning/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "ClioCon 2026: A Quick Wrap-Up of Everything Clio Announced Today (And It's A Lot)",
+          "url": "https://www.lawnext.com/2026/10/cliocon-2026-a-quick-wrap-up-of-everything-clio-announced-today-and-its-a-lot.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Law.com — Clio Acquires Regulatory Monitoring Company Page",
+          "url": "https://law.com/legaltechnews/2026/10/26/clio-acquires-regulatory-monitoring-company-page-",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Clio’s release confirms the acquisition. No separate closing date was located."
+      ]
+    },
+    {
+      "id": "fluxcap-2026-10-28-funding",
+      "company_id": "fluxcap",
+      "company_name": "FluxCap",
+      "company_aliases": [],
+      "website": "https://www.fluxcap.com/",
+      "product": "Litigation workspace for research, case development and trial preparation.",
+      "category": "litigation_and_discovery",
+      "type": "funding",
+      "announcement_date": "2026-10-28",
+      "buyer": null,
+      "investors": "Y Combinator, Bloomberg Beta, Deep Work Capital, Coalition Operators, Burford Capital and Omidyar Network.",
+      "round": "Seed",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-28",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 28",
+          "alternative_dates": [],
+          "amount": {
+            "value": 6400000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "FluxCap announcement",
+          "url": "https://www.prnewswire.com/news-releases/former-justice-department-antitrust-leaders-and-leading-engineers-launch-fluxcap-a-deep-legal-tech-product-built-to-amplify-the-power-of-excellent-lawyers-302921624.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Law.com Legaltech News",
+          "url": "https://www.law.com/legaltechnews/2026/11/03/antitrust-leaders-dive-into-legal-tech-with-agentic-ai-litigation-platform-fluxcap/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "andri-2026-10-29-acquisition",
+      "company_id": "andri",
+      "company_name": "Andri",
+      "company_aliases": [],
+      "website": "https://www.andri.ai/",
+      "product": "Legal research, drafting and case analysis for smaller law firms.",
+      "category": "legal_research",
+      "type": "acquisition",
+      "announcement_date": "2026-10-29",
+      "buyer": "Blinqx Legal",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-29",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 29",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Andri joins Blinqx",
+          "url": "https://www.andri.ai/en/news/blinqx",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "A Running Timeline of Legal Tech Funding and M&A",
+          "url": "https://www.thefashionlaw.com/a-running-timeline-of-legal-tech-funding-and-ma-tfl/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Andri.ai news page",
+          "url": "https://www.andri.ai/pl/news/blinqx",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Advocatenblad",
+          "url": "https://www.advocatenblad.nl/2026/10/29/andri-onder-een-dak-met-basenet/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": []
+    },
+    {
+      "id": "lexpera-2026-10-30-acquisition",
+      "company_id": "lexpera",
+      "company_name": "Lexpera S.A.",
+      "company_aliases": [],
+      "website": null,
+      "product": "Legal information and publishing group operating in Slovenia, Croatia and Türkiye.",
+      "category": "legal_research",
+      "type": "acquisition",
+      "announcement_date": "2026-10-30",
+      "buyer": "Total Specific Solutions",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-10-30",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "October 30",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Transaction Updates",
+          "url": "https://totalspecificsolutions.com/about-us/transaction-updates",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "A Running Timeline of Legal Tech Funding and M&A",
+          "url": "https://www.thefashionlaw.com/a-running-timeline-of-legal-tech-funding-and-ma-tfl/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "TURUNC law firm advisory note",
+          "url": "https://turunc.av.tr/news/turunc-advises-royalton-partners-on-lexperas-acquisition-by-total-specific-solutions-firm-marks-landmark-legaltech-exit/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Some coverage dates this 2026-11-02; 2026-10-30 is the earliest public announcement found."
+      ]
+    },
+    {
+      "id": "athena-2026-11-03-funding",
+      "company_id": "athena",
+      "company_name": "Athena",
+      "company_aliases": [],
+      "website": null,
+      "product": "Technology-enabled transactional legal services for commercial real estate.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-11-03",
+      "buyer": null,
+      "investors": "Led by a16z Speedrun.",
+      "round": "Pre-seed",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-03",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 3",
+          "alternative_dates": [],
+          "amount": {
+            "value": 2500000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ex-Legora and Big Law attorneys get a16z Speedrun backing",
+          "url": "https://www.globenewswire.com/news-release/2026/11/03/3394373/0/en/ex-legora-and-big-law-attorneys-get-a16z-speedrun-backing-for-athena-bringing-the-ai-native-legal-service-to-commercial-real-estate.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Artificial Lawyer - Ex-Legorans Bag $2.4m For Real Estate AI Native",
+          "url": "https://www.artificiallawyer.com/2026/11/03/ex-legorans-bag-2-4m-for-real-estate-ai-native/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Other coverage reported 2,400,000 USD."
+      ]
+    },
+    {
+      "id": "advia-2026-11-06-acquisition",
+      "company_id": "advia",
+      "company_name": "advIA",
+      "company_aliases": [],
+      "website": null,
+      "product": "Legal research and drafting software for Portuguese lawyers.",
+      "category": "legal_research",
+      "type": "acquisition",
+      "announcement_date": "2026-11-06",
+      "buyer": "ByTheLaw",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-06",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 6",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "ByTheLaw acquisition notice",
+          "url": "https://bythelaw.com/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Jornal de Negócios on ByTheLaw and advIA",
+          "url": "https://www.jornaldenegocios.pt/economia/justica/lex/amp/bythelaw-adquire-advia-e-passa-a-chegar-a-um-em-cada-cinco-advogados-portugueses",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Dealroom",
+          "url": "https://dealroom.co/news/170228-bythelaw-buys-advia-reaching-1-in-5-portuguese-lawyers/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Iberian Lawyer",
+          "url": "https://iberianlawyer.com/bythelaw-acquires-advia-platform-adding-8000/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "lawster-2026-11-08-funding",
+      "company_id": "lawster",
+      "company_name": "Lawster",
+      "company_aliases": [],
+      "website": null,
+      "product": "Subscription legal services for businesses, delivered with proprietary software.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-11-08",
+      "buyer": null,
+      "investors": "Syndicate of technology angels.",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-08",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 8",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Jonas Karles Lawster skrotar juristens timdebitering - backas av tunga tech-änglar - Breakit",
+          "url": "https://www.breakit.se/artikel/47960/jonas-karles-lawster-skrotar-juristens-timdebitering-backas-av-tunga-tech-anglar",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Lawster tar in sju miljoner kronor från techänglar",
+          "url": "https://www.legaltech.se/lawster-tar-in-sju-miljoner-kronor-fran-techanglar/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "A Running Timeline of Legal Tech Funding and M&A",
+          "url": "https://www.thefashionlaw.com/a-running-timeline-of-legal-tech-funding-and-ma-tfl/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Dealroom",
+          "url": "https://dealroom.co/news/173035-sweden-s-lawster-raises-710k-to-replace-the-billable-hour-with-ai/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "SEK 7,000,000, outside the MCP currency enum. Some coverage calls the first external round seed. An issuer stage label was not found."
+      ]
+    },
+    {
+      "id": "blackletter-2026-11-09-funding",
+      "company_id": "blackletter",
+      "company_name": "Blackletter",
+      "company_aliases": [],
+      "website": null,
+      "product": "Fixed-fee corporate legal services using proprietary contract and transaction software.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-11-09",
+      "buyer": null,
+      "investors": "Led by Lerer Hippeau.",
+      "round": "Seed",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-09",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 9",
+          "alternative_dates": [],
+          "amount": {
+            "value": 6000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Startup Law Firm Blackletter Raises $6 Million From Lerer Hippeau - Business Insider",
+          "url": "https://www.businessinsider.com/startup-law-firm-blackletter-raises-6-million-from-lerer-hippeau-2026-11",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Blackletter Bags $6m for Transactional New Mod - Artificial Lawyer",
+          "url": "https://www.artificiallawyer.com/2026/11/09/blackletter-bags-6m-for-transactional-new-mod/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": []
+    },
+    {
+      "id": "aac-consulting-2026-11-10-acquisition",
+      "company_id": "aac-consulting",
+      "company_name": "AAC Consulting",
+      "company_aliases": [],
+      "website": null,
+      "product": "Implementation and support for law firm financial management software from Aderant.",
+      "category": "legal_operations",
+      "type": "acquisition",
+      "announcement_date": "2026-11-10",
+      "buyer": "Harbor",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-10",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 10",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Harbor acquires Aderant consultancy AAC Consulting - Legal IT Insider",
+          "url": "https://legaltechnology.com/harbor-acquires-aderant-consultancy-aac-consulting/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Reset, shift or maturation: what 2026's 16 eDiscovery deals suggest so far",
+          "url": "https://complexdiscovery.com/reset-shift-or-maturation-what-2026s-16-ediscovery-deals-suggest-so-far/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Law.com Legaltech News",
+          "url": "https://www.law.com/legaltechnews/2026/11/10/harbor-acquires-aderant-focused-consultancy-aac/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "blue-j-2026-11-10-funding",
+      "company_id": "blue-j",
+      "company_name": "Blue J",
+      "company_aliases": [],
+      "website": "https://www.bluej.com/",
+      "product": "Tax law research and advisory software for legal and tax practitioners.",
+      "category": "legal_research",
+      "type": "funding",
+      "announcement_date": "2026-11-10",
+      "buyer": null,
+      "investors": "Led by JMI Equity, with Oak HC/FT, Sapphire Ventures and Intrepid Growth Partners.",
+      "round": "Series E",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-10",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 10",
+          "alternative_dates": [],
+          "amount": {
+            "value": 176000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Blue J Announces Series E Funding",
+          "url": "https://www.bluej.com/blog/blue-j-announces-series-e-funding",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "A Running Timeline of Legal Tech Funding and M&A",
+          "url": "https://www.thefashionlaw.com/a-running-timeline-of-legal-tech-funding-and-ma-tfl/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "LawSites - Blue J raises $176M",
+          "url": "https://www.lawnext.com/2026/11/tax-research-platform-blue-j-raises-176m-to-expand-its-agentic-ai-and-reach-new-markets.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Canadian Lawyer - Blue J raises US$176 million Series E",
+          "url": "https://www.canadianlawyermag.com/cl-plus/deals/4411",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": []
+    },
+    {
+      "id": "lawfty-2026-11-11-funding",
+      "company_id": "lawfty",
+      "company_name": "Lawfty",
+      "company_aliases": [],
+      "website": "https://www.lawfty.com/",
+      "product": "Personal injury intake and attorney matching with an affiliated law practice.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-11-11",
+      "buyer": null,
+      "investors": "The LegalTech Fund.",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-11",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 11",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Lawfty Announces Strategic Investment from The LegalTech Fund",
+          "url": "https://www.businesswire.com/news/home/20261111135261/en/Lawfty-Announces-Strategic-Investment-from-The-LegalTech-Fund",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Why We Invested in Lawfty",
+          "url": "https://www.legaltech.com/post/why-we-invested-in-lawfty",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "FinSMEs - Lawfty receives investment from The LegalTech Fund",
+          "url": "https://www.finsmes.com/2026/11/lawfty-receives-investment-from-the-legaltech-fund.html",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Both parties confirm the strategic growth investment. The incremental amount was undisclosed and the terms did not establish a control acquisition.",
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "eldigesto-2026-11-12-acquisition",
+      "company_id": "eldigesto",
+      "company_name": "elDigesto",
+      "company_aliases": [],
+      "website": null,
+      "product": "Chilean legal AI, legal sources and digital tools for lawyers.",
+      "category": "legal_research",
+      "type": "acquisition",
+      "announcement_date": "2026-11-12",
+      "buyer": "Grupo Tirant",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-12",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 12",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Grupo Tirant adquiere la start-up chilena elDigesto",
+          "url": "https://veredictum.cl/comunicado-grupo-tirant-adquiere-la-start-up-chilena-eldigesto/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Grupo Tirant refuerza su apuesta tecnológica con la compra de la start-up chilena de IA jurídica elDigesto",
+          "url": "https://www.europapress.es/comunicados/empresas-00908/noticia-comunicado-grupo-tirant-refuerza-apuesta-tecnologica-adquisicion-start-up-chilena-ia-juridica-eld-20261113140248.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Confilegal - Grupo Tirant compra elDigesto",
+          "url": "https://confilegal.com/20261113-grupo-tirant-compra-eldigesto-inteligencia-artificial-juridica/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "meo-2026-11-13-acquisition",
+      "company_id": "meo",
+      "company_name": "Meo",
+      "company_aliases": [],
+      "website": "https://www.meo.io/",
+      "product": "Client due diligence and anti-money-laundering workflows with a focus on Danish law firms.",
+      "category": "legal_operations",
+      "type": "acquisition",
+      "announcement_date": "2026-11-13",
+      "buyer": "Twoday",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-13",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 13",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Twoday’s Addo Sign announcement",
+          "url": "https://www.addosign.com/en/news/twoday-products-acquires-meo-digital-identity-management",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Dealroom - Twoday buys KYC startup Meo",
+          "url": "https://dealroom.co/news/172748-twoday-buys-kyc-startup-meo-to-bundle-identity-and-compliance-tools/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Some coverage dates this 2026-11-14; 2026-11-13 is the earliest public announcement found.",
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "alecto-2026-11-16-funding",
+      "company_id": "alecto",
+      "company_name": "Alecto",
+      "company_aliases": [],
+      "website": null,
+      "product": "Technology-enabled consumer law firm initially focused on conveyancing.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-11-16",
+      "buyer": null,
+      "investors": "Led by Insight Partners, with Firstminute Capital, Blue Lion Global, Andrena Ventures, FJ Labs, Antiportfolio Ventures, Rigby Group, Mishcon de Reya and angels.",
+      "round": "Seed",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-16",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 16",
+          "alternative_dates": [],
+          "amount": {
+            "value": 20000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Goodwin Advises Alecto on $20 Million Seed Round",
+          "url": "https://www.goodwinlaw.com/en/news-and-events/news/2026/11/announcements-technology-goodwin-advises-alecto-20-million-seed-round",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "A Running Timeline of Legal Tech Funding and M&A",
+          "url": "https://www.thefashionlaw.com/a-running-timeline-of-legal-tech-funding-and-ma-tfl/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Legal Futures - AI-native conveyancing firm raises £15m in seed funding",
+          "url": "https://www.legalfutures.co.uk/latest-news/ai-native-conveyancing-firm-raises-15m-in-seed-funding",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Some coverage dates this 2026-11-17; 2026-11-16 is the earliest public announcement found.",
+        "Other coverage reported 15,000,000 GBP."
+      ]
+    },
+    {
+      "id": "morgan-2026-11-16-funding",
+      "company_id": "morgan",
+      "company_name": "Morgan",
+      "company_aliases": [],
+      "website": null,
+      "product": "Insolvency practice software for statutory reporting, case work and recoveries.",
+      "category": "legal_operations",
+      "type": "funding",
+      "announcement_date": "2026-11-16",
+      "buyer": null,
+      "investors": "Led by Blackbird, with SideStage Ventures, Archangel, TEN13, The Eights, BlackSheep and industry investors.",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-16",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 16",
+          "alternative_dates": [],
+          "amount": {
+            "value": 3650000,
+            "currency": "AUD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Morgan raises AUD $3.65 million seed round led by Blackbird",
+          "url": "https://cfotech.co.uk/story/morgan-raises-aud-3-65-million-seed-round-led-by-blackbird",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Trade coverage calls the round seed. Included for its statutory insolvency workflows."
+      ]
+    },
+    {
+      "id": "finch-legal-2026-11-17-funding",
+      "company_id": "finch-legal",
+      "company_name": "Finch Legal",
+      "company_aliases": [],
+      "website": null,
+      "product": "Pre-litigation workflow and paralegal support for personal injury firms.",
+      "category": "litigation_and_discovery",
+      "type": "funding",
+      "announcement_date": "2026-11-17",
+      "buyer": null,
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-17",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 17",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Form D amount sold combines current sales and prior convertible proceeds."
+        }
+      ],
+      "sources": [
+        {
+          "label": "EDGAR Filing Documents for 0001231919-26-001591",
+          "url": "https://www.sec.gov/Archives/edgar/data/2073379/000123191926001591/0001231919-26-001591-index.htm",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "SEC FORM D",
+          "url": "https://www.sec.gov/Archives/edgar/data/2073379/000123191926001591/xslFormDX01/primary_doc.xml",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Dealroom (from SEC Form D)",
+          "url": "https://dealroom.co/news/173861-finch-sells-75-5m-in-equity-for-personal-injury-legal-ai/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "The November 17 Form D first publicly disclosed the November 4 first sale. It reports US$75,487,177 sold against a US$85,029,663 target, including US$10,030,000 previously received for converted securities. The combined figure is excluded from new-money subtotals.",
+        "Some coverage dates this 2026-11-04; 2026-11-17 is the earliest public announcement found.",
+        "Other coverage reported 75,500,000 USD."
+      ]
+    },
+    {
+      "id": "lexdo-it-2025-11-11-funding",
+      "company_id": "lexdo-it",
+      "company_name": "LexDo.it",
+      "company_aliases": [],
+      "website": "https://www.lexdo.it/",
+      "product": "Digital business formation and legal administration in Italy.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2025-11-11",
+      "buyer": null,
+      "investors": null,
+      "round": "Pre-Series A",
+      "review_status": "pending",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-17",
+          "kind": "extension",
+          "date_precision": "day",
+          "date_label": "November 17",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "LexDo.it lands €1.7M to boost its platform for launching and running businesses - Tech.eu",
+          "url": "https://tech.eu/2025/11/11/lexdoit-lands-eur17m-to-boost-its-platform-for-launching-and-running-businesses/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Italian startup LexDo.it extends funding to €2.4 million as it adds HR and registered-office services - Startup.eu - Startup.eu",
+          "url": "https://www.startup.eu/investments/lexdo-it-2-4-m-11-2026",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "November 2026 extension amount undisclosed. €2.4 million is cumulative over 18 months. Original €1.7 million round was announced in November 2025."
+      ]
+    },
+    {
+      "id": "tilder-2026-11-17-acquisition",
+      "company_id": "tilder",
+      "company_name": "Tilder",
+      "company_aliases": [],
+      "website": null,
+      "product": "Contract review software applying client playbooks under lawyer supervision.",
+      "category": "contracts",
+      "type": "acquisition",
+      "announcement_date": "2026-11-17",
+      "buyer": "Founders Law",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-17",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 17",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Brent Hoberman-backed Founders Law acquires AI legal platform",
+          "url": "https://businesscloud.co.uk/news/brent-hoberman-backed-founders-law-acquires-ai-legal-platform/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Founders Law acquires Tilder and welcomes Chris Bridges as Chief Transformation Officer",
+          "url": "https://www.founders-law.co.uk/blog/founders-law-acquires-tilder-and-welcomes-chris-bridges-as-chief-transformation-officer",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Startup-focused law firm acquires AI platform to boost services - Legal Futures",
+          "url": "https://www.legalfutures.co.uk/latest-news/startup-focused-law-firm-acquires-ai-platform-to-boost-services",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Some coverage dates this 2026-11-18; 2026-11-17 is the earliest public announcement found."
+      ]
+    },
+    {
+      "id": "perry-ai-2026-11-18-funding",
+      "company_id": "perry-ai",
+      "company_name": "Perry AI",
+      "company_aliases": [],
+      "website": "https://useperry.com/",
+      "product": "Legal workflow, compliance and transaction software for private capital funds.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-11-18",
+      "buyer": null,
+      "investors": "Led by Haatch, with Antler, Arāya Ventures, Syncorp Ventures and other investors.",
+      "round": "Seed",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-18",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 18",
+          "alternative_dates": [],
+          "amount": {
+            "value": 2200000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perry AI raises $2.2M seed funding",
+          "url": "https://useperry.com/news/seed-round/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "FinSMEs - Perry AI raises $2.2M in seed funding",
+          "url": "https://www.finsmes.com/2026/11/perry-ai-raises-2-2m-in-seed-funding.html",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "kitera-2026-11-20-acquisition",
+      "company_id": "kitera",
+      "company_name": "KiteRa",
+      "company_aliases": [],
+      "website": "https://www.kitera.co.jp/",
+      "product": "Software for drafting and managing workplace rules and labor compliance policies.",
+      "category": "legal_operations",
+      "type": "acquisition",
+      "announcement_date": "2026-11-20",
+      "buyer": "Sansan",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-20",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 20",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Notification Regarding Acquisition of Shares in KiteRa, Inc. (Making It a Subsidiary)",
+          "url": "https://www.corp-sansan.com/news/2026/ir_1120.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Sansan株式会社による当社株式の取得に関するお知らせ",
+          "url": "https://www.kitera.co.jp/news/20261120news/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Sansan disclosed JPY 7.124 billion for shares and rights, or about JPY 7.134 billion with expenses. JPY is outside the MCP enum. December 11 was the planned close. Completion was not verified."
+      ]
+    },
+    {
+      "id": "intelligent-legal-solutions-2026-11-24-funding",
+      "company_id": "intelligent-legal-solutions",
+      "company_name": "Intelligent Legal Solutions",
+      "company_aliases": [
+        "ILS"
+      ],
+      "website": "https://intelligentlegalsolutions.co.uk/",
+      "product": "ProVision software for private-fund lawyers to manage side letters and elections.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-11-24",
+      "buyer": null,
+      "investors": "Co-led by Aquiline and BlackFin Capital Partners, with Chicago Ventures and The LegalTech Fund.",
+      "round": "Series A",
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-24",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 24",
+          "alternative_dates": [],
+          "amount": {
+            "value": 11000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "ILS (Intelligent Legal Solutions) Raises $11 Million Series A Co-Led by Aquiline and BlackFin",
+          "url": "https://www.businesswire.com/news/home/20261124389633/en/ILS-Intelligent-Legal-Solutions-Raises-$11-Million-Series-A-Co-Led-by-Aquiline-and-BlackFin",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Intelligent Legal Solutions secures $11M Series A to expand ProVision platform - Tech.eu",
+          "url": "https://tech.eu/2026/11/24/intelligent-legal-solutions-secures-11m-series-a-to-expand-provision-platform",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Artificial Lawyer - Ex-Goodwin Lawyers Raise $11m For Funds Startup",
+          "url": "https://www.artificiallawyer.com/2026/11/25/ex-goodwin-lawyers-raise-11m-for-funds-startup/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "FinSMEs - Intelligent Legal Solutions raises $11M Series A",
+          "url": "https://www.finsmes.com/2026/11/intelligent-legal-solutions-raises-11m-in-series-a-funding.html",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Separate from the March seed. US$15 million is cumulative funding."
+      ]
+    },
+    {
+      "id": "reversa-2026-11-24-funding",
+      "company_id": "reversa",
+      "company_name": "Reversa",
+      "company_aliases": [],
+      "website": "https://reversa.ai/",
+      "product": "Software for monitoring regulations and managing legal and regulatory obligations.",
+      "category": "legal_operations",
+      "type": "funding",
+      "announcement_date": "2026-11-24",
+      "buyer": null,
+      "investors": "Pre-seed led by Itnig, with Jobandtalent co-founders and angels.",
+      "round": "Pre-seed",
+      "review_status": "pending",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-24",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 24",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "reversa.ai",
+          "url": "https://reversa.ai/news/reversa-pre-seed-round-itnig",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Agentic AI regulatory startup Reversa raises €750k in pre-seed funding - Legal IT Insider",
+          "url": "https://legaltechnology.com/agentic-ai-regulatory-startup-reversa-raises-e750k-in-pre-seed-funding/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Startup.eu - Reversa raises EUR 750K pre-seed",
+          "url": "https://www.startup.eu/investments/reversa-750-k-pre-seed-11-2026",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "The company disclosed €750,000 in financing including pre-seed and named Enisa and CDTI support. The standalone equity amount is unconfirmed. Legal IT Insider attributed the full amount to pre-seed.",
+        "Other coverage reported 750,000 EUR."
+      ]
+    },
+    {
+      "id": "safewill-2026-11-25-funding",
+      "company_id": "safewill",
+      "company_name": "Safewill",
+      "company_aliases": [],
+      "website": "https://safewill.com/",
+      "product": "Digital wills and estate administration for Australian consumers.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-11-25",
+      "buyer": null,
+      "investors": "Co-led by King River Capital and Reinventure, with Carthona Capital, Flying Fox Ventures and other investors.",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-25",
+          "kind": "announcement",
+          "date_precision": "qualified",
+          "date_label": "November 25",
+          "alternative_dates": [
+            "2026-11-26"
+          ],
+          "amount": {
+            "value": 15000000,
+            "currency": "AUD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Safewill Raises A$15M Series C",
+          "url": "https://www.thesaasnews.com/news/safewill-raises-a15m-series-c/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Online estate planner Safewill raises $15 million Series C - Startup Daily",
+          "url": "https://www.startupdaily.net/topic/funding/online-estate-planner-safewill-raises-15-million-series-c/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Trade coverage calls it Series C. November 25 appears as the funding date, with accessible publication dates on November 26."
+      ]
+    },
+    {
+      "id": "reql-2026-11-26-majority-investment",
+      "company_id": "reql",
+      "company_name": "Reql Labs",
+      "company_aliases": [
+        "Reql"
+      ],
+      "website": null,
+      "product": "Banking regulatory intelligence software that checks new rules against policies and agreements.",
+      "category": "legal_operations",
+      "type": "majority_investment",
+      "announcement_date": "2026-11-26",
+      "buyer": "CredAble",
+      "investors": null,
+      "round": null,
+      "review_status": "pending",
+      "scope": "borderline",
+      "milestones": [
+        {
+          "date": "2026-11-26",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 26",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "StartupOriginals on CredAble and Reql",
+          "url": "https://startuporiginals.in/funding/mergers-acquisitions/india-startup-acquisitions-week-nov-23-2026",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Builders in Fintech on Reql",
+          "url": "https://buildersinfintech.ai/news/credable-acquires-a-70-stake-in-ai-regtech-reql",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Control acquisition of a 70% stake. Retained as borderline because Reql primarily supports bank regulatory compliance."
+      ]
+    },
+    {
+      "id": "juridika-2026-11-30-acquisition",
+      "company_id": "juridika",
+      "company_name": "Juridika AS",
+      "company_aliases": [],
+      "website": "https://juridika.no/",
+      "product": "Norwegian legal publishing and online commentary.",
+      "category": "legal_research",
+      "type": "acquisition",
+      "announcement_date": "2026-11-30",
+      "buyer": "Karnov Group Norway",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-11-30",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "November 30",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "completion",
+          "date_precision": "day",
+          "date_label": "December 1",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Karnov confirmed full ownership."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Karnov Group expands in Norway and intends to combine Karnov’s AI platform with best-in-class proprietary legal content - Karnov Group",
+          "url": "https://www.karnovgroup.com/en/karnov-group-expands-in-norway-and-intends-to-combine-karnovs-ai-platform-with-best-in-class-proprietary-legal-content/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Karnov Group har tillträtt aktierna i Juridika AS - Karnov Group",
+          "url": "https://www.karnovgroup.com/en/karnov-group-har-tilltratt-aktierna-i-juridika-as/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Enterprise value NOK 350 million, outside the MCP enum. DIBkunnskap is an intragroup transfer. The acquisition loan is separate from venture financing."
+      ]
+    },
+    {
+      "id": "diraimondo-schroeder-2026-12-02-acquisition",
+      "company_id": "diraimondo-schroeder",
+      "company_name": "DiRaimondo & Schroeder LLP",
+      "company_aliases": [],
+      "website": null,
+      "product": "Corporate immigration practice joining Manifest’s technology-enabled legal services platform.",
+      "category": "other_legaltech",
+      "type": "acquisition",
+      "announcement_date": "2026-12-02",
+      "buyer": "Manifest Law",
+      "investors": null,
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-12-02",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "December 2",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Manifest Law announcement",
+          "url": "https://manifestlaw.com/press/diraimondo-schroeder-chooses-manifest",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Manifest kicks off 'agentic law firm roll-up' with acquisition of DiRaimondo & Schroeder - Legal IT Insider",
+          "url": "https://legaltechnology.com/manifest-kicks-off-agentic-law-firm-roll-up-with-acquisition-of-diraimondo-schroeder/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "TMTPost - Manifest acquires DiRaimondo & Schroeder (citing TechCrunch and Manifest)",
+          "url": "https://www.tmtpost.com/8234622.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "piqmarkets",
+          "url": "https://piqmarkets.com/story/manifest-buys-immigration-law-firm-diraimondo-schroeder",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Wisevoter",
+          "url": "https://wisevoter.com/world/us/2026/12/02/manifest-law-acquires-diraimondo-schroeder-immigration",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "The parties did not disclose a price in the opened sources.",
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    },
+    {
+      "id": "mntsq-2026-12-02-funding",
+      "company_id": "mntsq",
+      "company_name": "MNTSQ",
+      "company_aliases": [],
+      "website": "https://mntsq.co.jp/",
+      "product": "Japanese contract lifecycle management and legal workflow software.",
+      "category": "contracts",
+      "type": "funding",
+      "announcement_date": "2026-12-02",
+      "buyer": null,
+      "investors": "Equity led by ALL STAR SAAS FUND, with SBI Investment, Japan Post Insurance NEXT Partners and Mitsubishi UFJ Innovation Partners. Lenders unnamed.",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-12-02",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "December 2",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "MNTSQ、11.2億円の資金調達を実施　エンタープライズのガバナンス・リスク・コンプライアンス領域へ拡大",
+          "url": "https://mntsq.co.jp/news/release/funding-202612",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "JPY 1.12 billion in combined equity and debt, without component amounts. JPY is outside the MCP enum. One record for the combined financing."
+      ]
+    },
+    {
+      "id": "indocs-2026-12-04-funding",
+      "company_id": "indocs",
+      "company_name": "InDocs",
+      "company_aliases": [],
+      "website": "https://indocs.ai/",
+      "product": "Brazilian contract management and analysis for legal departments.",
+      "category": "contracts",
+      "type": "funding",
+      "announcement_date": "2026-12-04",
+      "buyer": null,
+      "investors": "Crowdfunding investors through EqSeed.",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-12-04",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "December 4",
+          "alternative_dates": [],
+          "amount": {
+            "value": 620000,
+            "currency": "BRL",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "InDocs capta R$ 620 mil na EqSeed para ampliar IA no jurídico corporativo - Startups",
+          "url": "https://startups.com.br/negocios/indocs-capta-r-620-mil-na-eqseed-para-ampliar-ia-no-juridico-corporativo/",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Equity crowdfunding. Reported proceeds BRL 620,000 against a BRL 600,000 target.",
+        "Some coverage dates this 2026-12-07; 2026-12-04 is the earliest public announcement found."
+      ]
+    },
+    {
+      "id": "litem-2026-12-09-funding",
+      "company_id": "litem",
+      "company_name": "Litem",
+      "company_aliases": [
+        "Deposely, Inc."
+      ],
+      "website": "https://litem.com/",
+      "product": "Litigation intelligence platform covering depositions, case facts and evidence.",
+      "category": "litigation_and_discovery",
+      "type": "funding",
+      "announcement_date": "2026-12-09",
+      "buyer": null,
+      "investors": "Clio Ventures",
+      "round": null,
+      "review_status": "reviewed",
+      "scope": "core",
+      "milestones": [
+        {
+          "date": "2026-12-09",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "December 9",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "label": "Litem’s December investment release",
+          "url": "https://www.prnewswire.com/news-releases/litem-secures-investment-from-clio-and-debuts-litem-facts-in-private-beta-302961168.html",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Clio Ventures announcement",
+          "url": "https://www.clio.com/about/press/clio-ventures-litem/",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "FinSMEs - Litem receives investment from Clio Ventures",
+          "url": "https://www.finsmes.com/2026/12/litem-receives-investment-from-clio-ventures.html",
+          "report": "2026-12-11-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Both parties confirm the strategic investment. The amount is undisclosed. The releases do not establish whether it is part of the September offering.",
+        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+      ]
+    }
+  ],
+  "milestones_for_existing": [
+    {
+      "transaction_id": "intelligent-legal-solutions-2026-03-09-funding",
+      "milestone": {
+        "date": "2026-05-13",
+        "kind": "extension",
+        "date_precision": "qualified",
+        "date_label": "May 13",
+        "alternative_dates": [],
+        "amount": {
+          "value": 1000000,
+          "currency": "USD",
+          "qualifier": "reported"
+        },
+        "amount_eligible_for_subtotal": true,
+        "review_status": "reviewed",
+        "evidence_level": "report_primary",
+        "source_report": "2026-12-11-research.json",
+        "notes": "The public issuer post dates to May 13 UTC based on its post ID. Counsel confirms a seed extension. The June 2 investor newsletter was later coverage."
+      },
+      "sources": [
+        {
+          "label": "We’re pleased to welcome Aquiline as an investor in Intelligent Legal Solutions, following a $1M investment that brings our total funding to over $4M. They join Chicago Ventures and The LegalTech…",
+          "url": "https://www.linkedin.com/posts/intelligent-legal-solutions-limited_were-pleased-to-welcome-aquiline-as-an-investor-activity-7460282737795629056-UbI3",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "ILS Investment in Legal Tech and Private Capital",
+          "url": "https://www.linkedin.com/posts/aquiline-capital-partners_were-delighted-to-announce-our-investment-activity-7460305133076172800-nOjv",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Congratulations to our client, Intelligent Legal Solutions, on its Series Seed extension led by Aquiline. The round brings the company’s total funding to more than $4m.   Through its ProVision…",
+          "url": "https://www.linkedin.com/posts/orrick-uk_congratulations-to-our-client-intelligent-activity-7460700913733758977-Yckf",
+          "report": "2026-12-11-research.json"
+        },
+        {
+          "label": "Funds Flow",
+          "url": "https://www.legaltech.com/post/funds-flow-june-2026",
+          "report": "2026-12-11-research.json"
+        }
+      ]
+    }
+  ]
+}

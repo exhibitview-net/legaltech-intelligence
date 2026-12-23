@@ -1,0 +1,31 @@
+{
+  // Cloudflare Workers free tier. Replaces the disabled Vercel projects
+  // (exhibitview-intelligence + exhibitview-mcp) with one Worker.
+  "name": "exhibitview-mcp",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./worker/public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/mcp", "/public/mcp", "/health", "/service", "/subscribe"]
+  },
+  // The custom hostname reaches this Worker through a route on the hosting account's zone.
+  "workers_dev": true,
+  "routes": [{ "pattern": "mcp.exhibitview.net/*", "zone_name": "<your-zone>" }],
+  // Email sign-ups from the connection page (see worker/subscribe.ts). List them with `npm run signups`.
+  // Rate limits shared across isolates (free on all plans). Why: a public no-auth endpoint on an account
+  // whose free daily request quota is shared with other Workers on the account. 60 MCP calls a minute per IP is far
+  // above what one assistant session needs; 5 sign-ups a minute per IP stops form spam.
+  "ratelimits": [
+    { "name": "MCP_LIMITER", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } },
+    { "name": "SIGNUP_LIMITER", "namespace_id": "1002", "simple": { "limit": 5, "period": 60 } }
+  ],
+  // Turnstile secret for the sign-up bot check: `npx wrangler secret put TURNSTILE_SECRET` (widget "ExhibitView MCP sign-up").
+  "kv_namespaces": [{ "binding": "SIGNUPS", "id": "<kv-namespace-id>" }],
+  // MCP_PAUSED "true" switches the MCP endpoints off (503); "false" turns them back on.
+  // NOTIFY_FROM: Resend's shared test sender. Why: with no verified domain, Resend only delivers to the account's own
+  // address, which is growth@exhibitview.net, so no DNS change is needed. RESEND_API_KEY is a secret (wrangler secret put).
+  "vars": { "NOTIFY_TO": "growth@exhibitview.net", "NOTIFY_FROM": "ExhibitView MCP <onboarding@resend.dev>", "MCP_PAUSED": "true" },
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,102 @@
+{
+  "verified_at": "2026-10-25T06:53:12.845037+00:00",
+  "client": "Codex CLI, real model-driven tool use",
+  "endpoint": "https://exhibitview-intelligence.vercel.app/mcp",
+  "authentication": "Existing bearer token in process environment; no token in prompt, repository or output",
+  "configuration": "Temporary per-run MCP configuration; no persistent user MCP settings changed",
+  "tools_exercised": [
+    "get_company_history",
+    "get_event",
+    "get_transaction",
+    "search_events",
+    "search_transactions",
+    "summarize_activity"
+  ],
+  "successful_calls": 7,
+  "calls": [
+    {
+      "tool": "search_transactions",
+      "arguments": {
+        "start_date": "2026-09-01",
+        "end_date": "2026-09-30",
+        "date_basis": "activity",
+        "type": "funding",
+        "include_pending": false,
+        "limit": 100
+      },
+      "status": "success"
+    },
+    {
+      "tool": "summarize_activity",
+      "arguments": {
+        "start_date": "2026-09-01",
+        "end_date": "2026-09-30",
+        "date_basis": "activity",
+        "type": "funding",
+        "include_pending": false
+      },
+      "status": "success"
+    },
+    {
+      "tool": "get_company_history",
+      "arguments": {
+        "company": "Fearn"
+      },
+      "status": "success"
+    },
+    {
+      "tool": "search_events",
+      "arguments": {
+        "query": "Legalweek",
+        "city": "New York",
+        "year": 2027,
+        "as_of": "2026-10-25"
+      },
+      "status": "success"
+    },
+    {
+      "tool": "get_transaction",
+      "arguments": {
+        "transaction_id": "harvey-2026-09-09-funding"
+      },
+      "status": "success"
+    },
+    {
+      "tool": "get_event",
+      "arguments": {
+        "event_id": "legalweek-new-york-2027"
+      },
+      "status": "success"
+    },
+    {
+      "tool": "summarize_activity",
+      "arguments": {
+        "company": "Harvey",
+        "start_date": "2026-09-01",
+        "end_date": "2026-09-30",
+        "date_basis": "activity",
+        "type": "funding",
+        "include_pending": false
+      },
+      "status": "success"
+    }
+  ],
+  "assertions": [
+    "6 September funding transactions",
+    "Harvey September incremental funding USD600M",
+    "Fearn one original transaction",
+    "Legalweek one merged event, three claims, supplied_unverified"
+  ],
+  "armature": {
+    "endpoint_updated": true,
+    "reachability": "ready, 6 tools",
+    "receipt": "Seven model-driven calls visible after the 18 hosted-verification calls in one grouped 25-call trace; zero failed calls in trace.",
+    "automated_judgement": "pending when observed",
+    "workspace": "account ownership not migrated"
+  },
+  "limitations": [
+    "This validates Codex CLI only, not ChatGPT, Copilot, Claude web/Desktop or every evaluation prompt.",
+    "Research source pages were not independently verified.",
+    "Armature still has the previously documented nested dependency advisory."
+  ]
+}

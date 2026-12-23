@@ -1,0 +1,30 @@
+{
+  "verified_at": "2026-10-25T08:05:10.079Z",
+  "base_url": "https://exhibitview-intelligence.vercel.app",
+  "platform_authentication": "none",
+  "dataset_version": "2026-10-10.2",
+  "checks": [
+    "event search deduplication",
+    "event source claims retrieval",
+    "homepage identity",
+    "health",
+    "unauthenticated rejection",
+    "invalid token rejection",
+    "raw dataset inaccessible",
+    "MCP initialization",
+    "six tools",
+    "September funding count",
+    "Fearn deduplication",
+    "Harvey subtotal",
+    "transaction source retrieval",
+    "eleven resources",
+    "anonymous MCP initialization",
+    "six anonymous read-only tools",
+    "anonymous queries across all six tools",
+    "nonexistent write tool rejected",
+    "hostile public origin rejected",
+    "oversized public request rejected",
+    "allowed-origin CORS preflight",
+    "private credentials inaccessible"
+  ]
+}

@@ -1,0 +1,11 @@
+.vercel
+.env*
+private
+node_modules
+check-deployment-safety.mjs
+verify-hosted.mjs
+deployment-safety.json
+routes.json
+*-verification.json
+README.md
+verification.json

@@ -1,0 +1,53 @@
+{
+  "projectId": "prj_Cf5WkB8DWOo2bmd8CGfu8tr5pPmV",
+  "teamId": "team_rDiuOqJEImNzq4BFOxeE1PUb",
+  "projectName": "exhibitview-mcp",
+  "ownedDomain": "exhibitview-mcp.vercel.app",
+  "canonicalSource": "MCP",
+  "customDomains": [],
+  "microfrontends": false,
+  "previousHealthyDeployment": {
+    "id": "dpl_6gZCaDciEE6RAZf8K1TTx9WnZd7T",
+    "url": "https://exhibitview-q292gutku-exhibitview.vercel.app",
+    "verifiedAt": "2026-10-25T08:46:39.435Z",
+    "productionDomain": "https://exhibitview-mcp.vercel.app"
+  },
+  "protectedAssets": {
+    "assets/claude.svg": "275ca4840b549ce7d144d8e10b905a410467c26a4c9f4e52bf8a5267080370fe",
+    "assets/copilot.svg": "541fcc8884578f663901d4df5c83b542e02a73058c5f9ae50f6436d05c442d8c",
+    "assets/exhibitview-logo.png": "62ceab6bfc20e5addd48fac633462b99f26897b33af6f3a617550670a2f13913",
+    "assets/google-preferred-source.png": "b366b46fbb81d84c7e25a75f99ec8880796ce1d1dbf7e46f91db6ed8710b0584",
+    "assets/openai.svg": "83218106b7b459fb9a9813e8bcb8cd2c2c8b2258a47aab565c0f6c24f5139c07",
+    "assets/trial-presenter.png": "7a5ba407b65bc7e181b4bbee9742669c93575ffaaf90b046c1cddc793491200c",
+    "assets/mcp-funding-answer.png": "ae4896f5a9c8aaf43d679d1a00351a63c1ea1e7d7ba59d063b6d83480361d569",
+    "assets/mcp-acquisitions-answer.png": "f8d063b2ede136ffb9ec785be9b1f6b1d7fcf804eedd4912b9214dd9c8035ff7"
+  },
+  "protectedRoutes": [
+    "/",
+    "/llms.txt",
+    "/setup/copilot-mcp-config.json",
+    "/robots.txt",
+    "/sitemap.xml",
+    "/assets/claude.svg",
+    "/assets/copilot.svg",
+    "/assets/exhibitview-logo.png",
+    "/assets/google-preferred-source.png",
+    "/assets/openai.svg",
+    "/assets/trial-presenter.png",
+    "/usage",
+    "/setup/claude-mcp-config.json",
+    "/setup/codex-config.toml",
+    "/assets/mcp-funding-answer.png",
+    "/assets/mcp-acquisitions-answer.png"
+  ],
+  "verifiedStagedBuild": {
+    "deploymentId": "dpl_A6CBtHERyVb6rtibkP7eXGNdeTV4",
+    "url": "https://exhibitview-a1u8zyrt7-exhibitview.vercel.app",
+    "projectId": "prj_Cf5WkB8DWOo2bmd8CGfu8tr5pPmV"
+  },
+  "currentHealthyDeployment": {
+    "id": "dpl_A6CBtHERyVb6rtibkP7eXGNdeTV4",
+    "url": "https://exhibitview-a1u8zyrt7-exhibitview.vercel.app",
+    "verifiedAt": "2026-10-25T09:09:16.126Z"
+  }
+}

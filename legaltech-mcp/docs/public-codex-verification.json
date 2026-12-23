@@ -1,0 +1,53 @@
+{
+  "client": "Codex CLI",
+  "endpoint": "https://exhibitview-intelligence.vercel.app/public/mcp",
+  "authentication": "none; URL-only per-run configuration",
+  "tools": [
+    "get_company_history",
+    "get_event",
+    "get_transaction",
+    "search_events",
+    "search_transactions",
+    "summarize_activity"
+  ],
+  "successful_calls": 9,
+  "calls": [
+    {
+      "tool": "search_transactions",
+      "status": "completed"
+    },
+    {
+      "tool": "search_transactions",
+      "status": "completed"
+    },
+    {
+      "tool": "summarize_activity",
+      "status": "completed"
+    },
+    {
+      "tool": "get_company_history",
+      "status": "completed"
+    },
+    {
+      "tool": "search_events",
+      "status": "completed"
+    },
+    {
+      "tool": "get_transaction",
+      "status": "completed"
+    },
+    {
+      "tool": "get_transaction",
+      "status": "completed"
+    },
+    {
+      "tool": "get_transaction",
+      "status": "completed"
+    },
+    {
+      "tool": "get_event",
+      "status": "completed"
+    }
+  ],
+  "persistent_settings_changed": false
+}

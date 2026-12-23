@@ -1,0 +1,22 @@
+{
+  "verified_at": "2026-10-25T08:10:06.881220+00:00",
+  "client": "Claude Code 2.1.280",
+  "model": "claude-opus-5-5",
+  "endpoint": "https://exhibitview-intelligence.vercel.app/public/mcp",
+  "authentication": "none; isolated URL-only configuration",
+  "mcp_servers": [
+    {
+      "name": "exhibitviewPublic",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "successful_calls": 2,
+  "tools": [
+    "mcp__exhibitviewPublic__search_transactions",
+    "mcp__exhibitviewPublic__get_transaction"
+  ],
+  "scope": "two-tool smoke test; not all six tools or the 30-case suite",
+  "first_attempt": "local Bun runtime segmentation fault; retry with local settings excluded succeeded",
+  "persistent_settings_changed": false
+}

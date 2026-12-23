@@ -1,0 +1,13 @@
+node_modules/
+data/*.sqlite*
+.env
+dist/
+.vercel/
+private/
+.vercel
+.env*
+worker/public/
+.wrangler/
+
+# Account-specific deploy config (names the hosting zone). Template: wrangler.example.jsonc
+wrangler.jsonc

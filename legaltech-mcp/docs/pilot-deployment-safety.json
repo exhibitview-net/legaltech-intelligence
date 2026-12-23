@@ -1,0 +1,16 @@
+{
+  "projectId": "prj_9nhuR855dfp5F6EslEE9umZgJGRO",
+  "teamId": "team_iuS6f17hGlybP3aU2agcIlzB",
+  "projectName": "exhibitview-legaltech-mcp",
+  "canonicalSource": "legaltech-mcp",
+  "ownedDomain": "exhibitview-legaltech-mcp.vercel.app",
+  "customDomains": [],
+  "existingDeploymentBeforeFirstRelease": null,
+  "microfrontends": false,
+  "protectedRoutes": [
+    "/",
+    "/health",
+    "/mcp"
+  ],
+  "releaseRule": "Stage production with --skip-domain; verify the exact staged URL with verify-remote.ts; promote only that verified build. Never relink this folder to another project."
+}

@@ -1,0 +1,22 @@
+{
+  "routes": [
+    "/",
+    "/llms.txt",
+    "/setup/copilot-mcp-config.json",
+    "/robots.txt",
+    "/sitemap.xml",
+    "/assets/claude.svg",
+    "/assets/copilot.svg",
+    "/assets/exhibitview-logo.png",
+    "/assets/google-preferred-source.png",
+    "/assets/openai.svg",
+    "/assets/trial-presenter.png",
+    "/usage",
+    "/setup/claude-mcp-config.json",
+    "/setup/codex-config.toml",
+    "/assets/mcp-funding-answer.png",
+    "/assets/mcp-acquisitions-answer.png"
+  ],
+  "customDomains": [],
+  "microfrontends": false
+}

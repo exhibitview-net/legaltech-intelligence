@@ -1,0 +1,1114 @@
+{
+  "metadata": {
+    "as_of": "2026-10-10",
+    "coverage_start": "2026-10-10",
+    "coverage_end": "2027-12-31",
+    "method": "Organizer-edition confirmation prioritized; conflicting pages retained; not exhaustive",
+    "confirmed_dated_count": 31,
+    "announced_date_pending_count": 3,
+    "unconfirmed_recurring_count": 8
+  },
+  "confirmed_upcoming_events": [
+    {
+      "name": "Legal Geek Conference 2026",
+      "edition": 2026,
+      "start_date": "2026-10-14",
+      "end_date": "2026-10-15",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "Old Truman Brewery",
+      "attendance_format": "in-person",
+      "organizer": "Legal Geek",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "legal AI",
+        "innovation",
+        "legal operations"
+      ],
+      "intended_audience": [
+        "law firms",
+        "corporate counsel",
+        "legal technology providers"
+      ],
+      "official_website": "https://www.legalgeek.co/conference/",
+      "registration_url": "https://www.legalgeek.co/conference/",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.legalgeek.co/conference/"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": ""
+    },
+    {
+      "name": "CLI APAC Summit 2026",
+      "edition": 2026,
+      "start_date": "2026-10-19",
+      "end_date": "2026-10-20",
+      "city": "Sydney",
+      "country": "Australia",
+      "venue": "Hilton Sydney",
+      "attendance_format": "in-person",
+      "organizer": "Centre for Legal Innovation / College of Law",
+      "category": "legal innovation",
+      "main_topics": [
+        "AI governance",
+        "legal delivery",
+        "legal operations"
+      ],
+      "intended_audience": [
+        "law firm leaders",
+        "GCs",
+        "legal innovators"
+      ],
+      "official_website": "https://www.cli.collaw.com/annual-summit",
+      "registration_url": "https://www.cli.collaw.com/annual-summit",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.cli.collaw.com/annual-summit"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Oct 19 is optional presummit workshop; main conference Oct 20."
+    },
+    {
+      "name": "ClioCon 2026",
+      "edition": 2026,
+      "start_date": "2026-10-26",
+      "end_date": "2026-10-27",
+      "city": "Boston",
+      "country": "United States",
+      "venue": "Hynes Convention Center",
+      "attendance_format": "hybrid",
+      "organizer": "Clio",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "practice management",
+        "AI",
+        "firm growth"
+      ],
+      "intended_audience": [
+        "law firm owners",
+        "attorneys",
+        "legal operations"
+      ],
+      "official_website": "https://cliocon.com/",
+      "registration_url": "https://cliocon.com/register/",
+      "status": "registration open",
+      "source_urls": [
+        "https://cliocon.com/",
+        "https://cliocon.com/virtual-experience/"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": ""
+    },
+    {
+      "name": "IBA Innovation Shaping Tomorrow 2026",
+      "edition": 2026,
+      "start_date": "2026-11-11",
+      "end_date": "2026-11-13",
+      "city": "Seoul",
+      "country": "South Korea",
+      "venue": null,
+      "attendance_format": "in-person",
+      "organizer": "International Bar Association",
+      "category": "broader legal industry",
+      "main_topics": [
+        "technology law",
+        "innovation",
+        "digital regulation"
+      ],
+      "intended_audience": [
+        "lawyers",
+        "technology counsel"
+      ],
+      "official_website": "https://www.ibanet.org/conferences",
+      "registration_url": "https://www.ibanet.org/conferences",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.ibanet.org/conferences"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Venue not verified."
+    },
+    {
+      "name": "IBA African Competition Law Conference 2026",
+      "edition": 2026,
+      "start_date": "2026-11-12",
+      "end_date": "2026-11-13",
+      "city": "Nairobi",
+      "country": "Kenya",
+      "venue": null,
+      "attendance_format": "in-person",
+      "organizer": "International Bar Association",
+      "category": "broader legal industry",
+      "main_topics": [
+        "competition law",
+        "digital markets"
+      ],
+      "intended_audience": [
+        "African law firms",
+        "competition counsel"
+      ],
+      "official_website": "https://www.ibanet.org/conferences",
+      "registration_url": "https://www.ibanet.org/conferences",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.ibanet.org/conferences"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Broader conference; venue not verified."
+    },
+    {
+      "name": "ILTACON Europe 2026",
+      "edition": 2026,
+      "start_date": "2026-11-16",
+      "end_date": "2026-11-17",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "Royal Society of Medicine, 1 Wimpole Street",
+      "attendance_format": "in-person",
+      "organizer": "International Legal Technology Association",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "legal IT",
+        "security",
+        "innovation"
+      ],
+      "intended_audience": [
+        "CIOs",
+        "CTOs",
+        "law firm IT leaders"
+      ],
+      "official_website": "https://www.iltanet.org/europe/faq-eu",
+      "registration_url": null,
+      "status": "announced",
+      "source_urls": [
+        "https://www.iltanet.org/europe/faq-eu",
+        "https://www.iltanet.org/about/brandhub/resources/events"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Organizer says both dates; some marketing text describes compressed single-day programme."
+    },
+    {
+      "name": "Digital Justice Summit 2026",
+      "edition": 2026,
+      "start_date": "2026-11-23",
+      "end_date": "2026-11-24",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": null,
+      "attendance_format": "in-person",
+      "organizer": "Wegweiser Media & Conferences",
+      "category": "legal innovation",
+      "main_topics": [
+        "digital justice",
+        "court modernization",
+        "legal technology"
+      ],
+      "intended_audience": [
+        "justice leaders",
+        "government",
+        "law firms"
+      ],
+      "official_website": "https://www.digital-justice.de/de/event/6673/registrations",
+      "registration_url": "https://www.digital-justice.de/de/event/6673/registrations",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.digital-justice.de/de/event/6673/registrations"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Specific venue not verified."
+    },
+    {
+      "name": "Building the Law Firm of the Future 2026",
+      "edition": 2026,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-26",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "Fishmongers Hall",
+      "attendance_format": "in-person",
+      "organizer": "International Bar Association",
+      "category": "broader legal industry",
+      "main_topics": [
+        "AI",
+        "pricing",
+        "law firm management"
+      ],
+      "intended_audience": [
+        "managing partners",
+        "law firm executives"
+      ],
+      "official_website": "https://www.ibanet.org/conference-details/CONF2846",
+      "registration_url": "https://www.ibanet.org/conference-details/CONF2846",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.ibanet.org/conference-details/CONF2846"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": ""
+    },
+    {
+      "name": "IBA India Litigation and ADR Symposium 2026",
+      "edition": 2026,
+      "start_date": "2026-11-27",
+      "end_date": "2026-11-28",
+      "city": "New Delhi",
+      "country": "India",
+      "venue": null,
+      "attendance_format": "in-person",
+      "organizer": "International Bar Association",
+      "category": "broader legal industry",
+      "main_topics": [
+        "litigation",
+        "arbitration",
+        "dispute resolution"
+      ],
+      "intended_audience": [
+        "litigators",
+        "law firms"
+      ],
+      "official_website": "https://www.ibanet.org/conferences",
+      "registration_url": "https://www.ibanet.org/conferences",
+      "status": "announced",
+      "source_urls": [
+        "https://www.ibanet.org/conferences"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Venue not verified."
+    },
+    {
+      "name": "IBA Next Gen Legal Summit 2026",
+      "edition": 2026,
+      "start_date": "2026-11-27",
+      "end_date": "2026-11-27",
+      "city": "New Delhi",
+      "country": "India",
+      "venue": null,
+      "attendance_format": "in-person",
+      "organizer": "International Bar Association",
+      "category": "legal innovation",
+      "main_topics": [
+        "technology",
+        "legal practice",
+        "disputes"
+      ],
+      "intended_audience": [
+        "lawyers",
+        "legal innovators"
+      ],
+      "official_website": "https://www.ibanet.org/conferences",
+      "registration_url": "https://www.ibanet.org/conferences",
+      "status": "announced",
+      "source_urls": [
+        "https://www.ibanet.org/conferences"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Venue not verified."
+    },
+    {
+      "name": "German Legal Tech Summit 2026",
+      "edition": 2026,
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "city": "Hannover",
+      "country": "Germany",
+      "venue": "Hannover Congress Centrum, Eilenriedehalle",
+      "attendance_format": "in-person",
+      "organizer": "German Legal Tech Summit",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "legal AI",
+        "legal technology",
+        "innovation"
+      ],
+      "intended_audience": [
+        "legal professionals",
+        "providers",
+        "law firms"
+      ],
+      "official_website": "https://germanlegaltechsummit.com/",
+      "registration_url": "https://germanlegaltechsummit.com/",
+      "status": "registration open",
+      "source_urls": [
+        "https://germanlegaltechsummit.com/"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": ""
+    },
+    {
+      "name": "CLOC Europe Summit 2027",
+      "edition": 2027,
+      "start_date": "2027-02-04",
+      "end_date": "2027-02-04",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": null,
+      "attendance_format": "in-person",
+      "organizer": "CLOC",
+      "category": "legal operations",
+      "main_topics": [
+        "AI deployment",
+        "operating models",
+        "legal ops"
+      ],
+      "intended_audience": [
+        "legal operations professionals",
+        "legal executives"
+      ],
+      "official_website": "https://europesummit.cloc.org/",
+      "registration_url": "https://europesummit.cloc.org/",
+      "status": "registration open",
+      "source_urls": [
+        "https://europesummit.cloc.org/"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Venue not independently confirmed."
+    },
+    {
+      "name": "IBA 7th Silicon Hills Conference 2027",
+      "edition": 2027,
+      "start_date": "2027-02-10",
+      "end_date": "2027-02-12",
+      "city": "Austin",
+      "country": "United States",
+      "venue": null,
+      "attendance_format": "in-person",
+      "organizer": "International Bar Association",
+      "category": "broader legal industry",
+      "main_topics": [
+        "technology law",
+        "innovation",
+        "digital regulation"
+      ],
+      "intended_audience": [
+        "technology lawyers",
+        "law firms"
+      ],
+      "official_website": "https://www.ibanet.org/conferences",
+      "registration_url": "https://www.ibanet.org/conferences",
+      "status": "announced",
+      "source_urls": [
+        "https://www.ibanet.org/conferences"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Venue not verified."
+    },
+    {
+      "name": "LegalEx London 2027",
+      "edition": 2027,
+      "start_date": "2027-02-11",
+      "end_date": "2027-02-11",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "Convene 133 Houndsditch",
+      "attendance_format": "in-person",
+      "organizer": "LegalEx",
+      "category": "broader legal industry",
+      "main_topics": [
+        "law practice",
+        "legal technology",
+        "AI"
+      ],
+      "intended_audience": [
+        "law firms",
+        "legal vendors"
+      ],
+      "official_website": "https://www.legalex.co.uk/london",
+      "registration_url": "https://www.legalex.co.uk/get-tickets",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.legalex.co.uk/london"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Free ticket ballot; general paid tickets not yet on sale."
+    },
+    {
+      "name": "LegalEx Manchester 2027",
+      "edition": 2027,
+      "start_date": "2027-02-24",
+      "end_date": "2027-02-24",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "venue": "Deansgate Hotel",
+      "attendance_format": "in-person",
+      "organizer": "LegalEx",
+      "category": "broader legal industry",
+      "main_topics": [
+        "law practice",
+        "legal AI",
+        "technology"
+      ],
+      "intended_audience": [
+        "law firms",
+        "legal suppliers"
+      ],
+      "official_website": "https://www.legalex.co.uk/manchester",
+      "registration_url": "https://www.legalex.co.uk/get-tickets",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.legalex.co.uk/manchester"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Free ticket ballot; paid tickets coming soon."
+    },
+    {
+      "name": "Legalweek New York 2027",
+      "edition": 2027,
+      "start_date": "2027-03-01",
+      "end_date": "2027-03-03",
+      "city": "New York",
+      "country": "United States",
+      "venue": "North Javits Center",
+      "attendance_format": "in-person",
+      "organizer": "ALM / Law.com",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "e-discovery",
+        "legal AI",
+        "legal technology"
+      ],
+      "intended_audience": [
+        "law firms",
+        "corporate legal",
+        "litigation technology buyers"
+      ],
+      "official_website": "https://www.event.law.com/legalweek/2026-exhibitors",
+      "registration_url": null,
+      "status": "announced",
+      "source_urls": [
+        "https://www.event.law.com/legalweek/2026-exhibitors",
+        "https://www.event.law.com/legalweek/who-is-attending?page=125&per-page=50"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Organizer page is under 2026-exhibitors path but has 2027 heading and dates. Third-party calendars show March 8-11; organizer takes precedence."
+    },
+    {
+      "name": "ABA TECHSHOW 2027",
+      "edition": 2027,
+      "start_date": "2027-03-03",
+      "end_date": "2027-03-06",
+      "city": "Chicago",
+      "country": "United States",
+      "venue": "McCormick Place",
+      "attendance_format": "in-person",
+      "organizer": "American Bar Association Law Practice Division",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "practice technology",
+        "courtroom tools",
+        "law practice management"
+      ],
+      "intended_audience": [
+        "lawyers",
+        "legal professionals",
+        "vendors"
+      ],
+      "official_website": "https://www.techshow.com/",
+      "registration_url": "https://www.techshow.com/",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.techshow.com/",
+        "https://www.techshow.com/conference/"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Expo runs March 3-5; conference through March 6."
+    },
+    {
+      "name": "IBA Asia Pacific Regional Forum Biennial Conference 2027",
+      "edition": 2027,
+      "start_date": "2027-03-03",
+      "end_date": "2027-03-05",
+      "city": "Seoul",
+      "country": "South Korea",
+      "venue": null,
+      "attendance_format": "in-person",
+      "organizer": "International Bar Association",
+      "category": "broader legal industry",
+      "main_topics": [
+        "cross-border legal practice",
+        "corporate law"
+      ],
+      "intended_audience": [
+        "Asia-Pacific law firms",
+        "in-house counsel"
+      ],
+      "official_website": "https://www.ibanet.org/conferences",
+      "registration_url": "https://www.ibanet.org/conferences",
+      "status": "announced",
+      "source_urls": [
+        "https://www.ibanet.org/conferences"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Venue not verified."
+    },
+    {
+      "name": "British Legal Technology Forum 2027",
+      "edition": 2027,
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "Old Billingsgate",
+      "attendance_format": "in-person",
+      "organizer": "Netlaw Media",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "legal IT",
+        "AI",
+        "cybersecurity"
+      ],
+      "intended_audience": [
+        "law firm leadership",
+        "legal IT",
+        "in-house counsel"
+      ],
+      "official_website": "https://www.britishlegalitforum.com/",
+      "registration_url": "https://www.britishlegalitforum.com/",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.britishlegalitforum.com/"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": ""
+    },
+    {
+      "name": "IBA Latin American Regional Forum Conference 2027",
+      "edition": 2027,
+      "start_date": "2027-03-15",
+      "end_date": "2027-03-17",
+      "city": "São Paulo",
+      "country": "Brazil",
+      "venue": null,
+      "attendance_format": "in-person",
+      "organizer": "International Bar Association",
+      "category": "broader legal industry",
+      "main_topics": [
+        "AI",
+        "energy",
+        "capital",
+        "business law"
+      ],
+      "intended_audience": [
+        "international lawyers",
+        "law firm leaders"
+      ],
+      "official_website": "https://www.ibanet.org/conferences",
+      "registration_url": null,
+      "status": "announced",
+      "source_urls": [
+        "https://www.ibanet.org/conferences"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Venue not verified."
+    },
+    {
+      "name": "IBA Annual Litigation Forum 2027",
+      "edition": 2027,
+      "start_date": "2027-03-17",
+      "end_date": "2027-03-19",
+      "city": "Mumbai",
+      "country": "India",
+      "venue": null,
+      "attendance_format": "in-person",
+      "organizer": "International Bar Association",
+      "category": "broader legal industry",
+      "main_topics": [
+        "litigation",
+        "dispute resolution",
+        "legal practice change"
+      ],
+      "intended_audience": [
+        "litigators",
+        "law firms"
+      ],
+      "official_website": "https://www.ibanet.org/conferences",
+      "registration_url": null,
+      "status": "announced",
+      "source_urls": [
+        "https://www.ibanet.org/conferences"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Venue not verified."
+    },
+    {
+      "name": "Legal Geek Europe 2027",
+      "edition": 2027,
+      "start_date": "2027-04-13",
+      "end_date": "2027-04-13",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "Passenger Terminal Amsterdam",
+      "attendance_format": "in-person",
+      "organizer": "Legal Geek",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "legal AI",
+        "legal operations",
+        "innovation"
+      ],
+      "intended_audience": [
+        "law firms",
+        "in-house counsel",
+        "technology providers"
+      ],
+      "official_website": "https://www.legalgeek.co/europe/",
+      "registration_url": "https://tickets.legalgeek.co/europe-2027/11686291?reg_type_id=1166223",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.legalgeek.co/europe/",
+        "https://tickets.legalgeek.co/europe-2027/11686291?reg_type_id=1166223"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": ""
+    },
+    {
+      "name": "Legal Innovation & Tech Fest Australia 2027",
+      "edition": 2027,
+      "start_date": "2027-04-28",
+      "end_date": "2027-04-29",
+      "city": "Sydney",
+      "country": "Australia",
+      "venue": "Hyatt Regency Sydney",
+      "attendance_format": "in-person",
+      "organizer": "Eventful People",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "generative AI",
+        "agentic AI",
+        "law firm innovation"
+      ],
+      "intended_audience": [
+        "law firm leaders",
+        "in-house lawyers",
+        "legal technologists"
+      ],
+      "official_website": "https://www.legalfestival.com/",
+      "registration_url": "https://www.legalfestival.com/",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.legalfestival.com/"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": ""
+    },
+    {
+      "name": "CLOC Global Institute 2027",
+      "edition": 2027,
+      "start_date": "2027-05-10",
+      "end_date": "2027-05-13",
+      "city": "Las Vegas",
+      "country": "United States",
+      "venue": "ARIA Resort & Casino",
+      "attendance_format": "in-person",
+      "organizer": "CLOC",
+      "category": "legal operations",
+      "main_topics": [
+        "legal ops",
+        "technology",
+        "business alignment"
+      ],
+      "intended_audience": [
+        "legal operations teams",
+        "GCs",
+        "law department leaders"
+      ],
+      "official_website": "https://globalinstitute.cloc.org/",
+      "registration_url": "https://globalinstitute.cloc.org/",
+      "status": "announced",
+      "source_urls": [
+        "https://globalinstitute.cloc.org/history/",
+        "https://globalinstitute.cloc.org/"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Public registration scheduled to open Nov 2, 2026."
+    },
+    {
+      "name": "AB2L Lawtech Experience 2027",
+      "edition": 2027,
+      "start_date": "2027-05-12",
+      "end_date": "2027-05-13",
+      "city": "Rio de Janeiro",
+      "country": "Brazil",
+      "venue": "Pier Mauá",
+      "attendance_format": "in-person",
+      "organizer": "AB2L",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "legal innovation",
+        "legal AI",
+        "lawtech startups"
+      ],
+      "intended_audience": [
+        "Brazilian legal professionals",
+        "lawtech companies"
+      ],
+      "official_website": "https://ab2l-lex.com.br/",
+      "registration_url": "https://ab2l-lex.com.br/",
+      "status": "registration open",
+      "source_urls": [
+        "https://ab2l-lex.com.br/"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Homepage says May 12-13; embedded agenda has May 13-14. Reconfirm date."
+    },
+    {
+      "name": "Legal Innovation Festival SE Asia 2027",
+      "edition": 2027,
+      "start_date": "2027-05-12",
+      "end_date": "2027-05-13",
+      "city": "Singapore",
+      "country": "Singapore",
+      "venue": "Suntec Singapore Convention & Exhibition Centre",
+      "attendance_format": "in-person",
+      "organizer": "Legal Innovation Festival SE Asia / Eventful People",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "generative AI",
+        "legal innovation",
+        "legal practice technology"
+      ],
+      "intended_audience": [
+        "law firms",
+        "legal operations",
+        "in-house counsel"
+      ],
+      "official_website": "https://www.legalinnovationsea.com/",
+      "registration_url": "https://www.legalinnovationsea.com/",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.legalinnovationsea.com/",
+        "https://www.legalinnovationsea.com/aboutus"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Conflicting organizer pages: home says May 12-13, /aboutus says April 7-8; treat dates as provisional."
+    },
+    {
+      "name": "IBA Beyond the Algorithm 2027",
+      "edition": 2027,
+      "start_date": "2027-05-30",
+      "end_date": "2027-06-01",
+      "city": "Dublin",
+      "country": "Ireland",
+      "venue": null,
+      "attendance_format": "in-person",
+      "organizer": "International Bar Association",
+      "category": "legal innovation",
+      "main_topics": [
+        "AI native business",
+        "technology law",
+        "regulation"
+      ],
+      "intended_audience": [
+        "technology lawyers",
+        "law firms"
+      ],
+      "official_website": "https://www.ibanet.org/conferences",
+      "registration_url": "https://www.ibanet.org/conferences",
+      "status": "announced",
+      "source_urls": [
+        "https://www.ibanet.org/conferences"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Venue not verified."
+    },
+    {
+      "name": "Legal Geek Growth 2027",
+      "edition": 2027,
+      "start_date": "2027-06-09",
+      "end_date": "2027-06-09",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "Woolwich Works",
+      "attendance_format": "in-person",
+      "organizer": "Legal Geek with Law Society of England and Wales",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "SME firm technology",
+        "law practice management",
+        "growth"
+      ],
+      "intended_audience": [
+        "small and mid-sized law firms"
+      ],
+      "official_website": "https://www.legalgeek.co/growth/",
+      "registration_url": "https://www.legalgeek.co/growth/",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.legalgeek.co/growth/"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": ""
+    },
+    {
+      "name": "LegalTechTalk Europe 2027",
+      "edition": 2027,
+      "start_date": "2027-06-16",
+      "end_date": "2027-06-17",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "InterContinental London – The O2 and Magazine London",
+      "attendance_format": "in-person",
+      "organizer": "LegalTechTalk",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "AI",
+        "legal automation",
+        "legal transformation"
+      ],
+      "intended_audience": [
+        "law firm leaders",
+        "corporate counsel",
+        "vendors"
+      ],
+      "official_website": "https://www.legaltech-talk.com/",
+      "registration_url": "https://www.legaltech-talk.com/register/",
+      "status": "registration open",
+      "source_urls": [
+        "https://www.legaltech-talk.com/"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": ""
+    },
+    {
+      "name": "ILTACON 2027",
+      "edition": 2027,
+      "start_date": "2027-08-08",
+      "end_date": "2027-08-12",
+      "city": "Nashville",
+      "country": "United States",
+      "venue": "Gaylord Opryland Resort & Spa",
+      "attendance_format": "in-person",
+      "organizer": "International Legal Technology Association",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "legal IT",
+        "litigation support technology",
+        "knowledge management"
+      ],
+      "intended_audience": [
+        "CIOs",
+        "legal technologists",
+        "law firms"
+      ],
+      "official_website": "https://www.iltanet.org/iltacon/home",
+      "registration_url": null,
+      "status": "announced",
+      "source_urls": [
+        "https://www.iltanet.org/iltacon/home",
+        "https://www.iltanet.org/iltacon/about/faq"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": ""
+    },
+    {
+      "name": "LegalTechTalk USA 2027",
+      "edition": 2027,
+      "start_date": "2027-12-13",
+      "end_date": "2027-12-15",
+      "city": "Miami Beach",
+      "country": "United States",
+      "venue": "Fontainebleau Miami Beach",
+      "attendance_format": "in-person",
+      "organizer": "LegalTechTalk",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "legal transformation",
+        "AI",
+        "legal operations"
+      ],
+      "intended_audience": [
+        "law firms",
+        "in-house teams",
+        "vendors"
+      ],
+      "official_website": "https://www.legaltech-talk.com/",
+      "registration_url": "https://www.legaltech-talk.com/register/",
+      "status": "announced",
+      "source_urls": [
+        "https://www.legaltech-talk.com/"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Pre-registration or enquiry available; general registration status not independently established."
+    }
+  ],
+  "announced_dates_pending": [
+    {
+      "name": "IBA Annual Conference 2027",
+      "edition": 2027,
+      "start_date": null,
+      "end_date": null,
+      "city": "Singapore",
+      "country": "Singapore",
+      "venue": null,
+      "attendance_format": "in-person",
+      "organizer": "International Bar Association",
+      "category": "broader legal industry",
+      "main_topics": [
+        "international business law",
+        "dispute resolution",
+        "innovation"
+      ],
+      "intended_audience": [
+        "law firm partners",
+        "corporate counsel",
+        "international lawyers"
+      ],
+      "official_website": "https://www.ibanet.org/conference-details/CONF2667",
+      "registration_url": null,
+      "status": "announced",
+      "source_urls": [
+        "https://www.ibanet.org/conference-details/CONF2667"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Edition and city confirmed; conference dates and venue not established by checked edition page. Separate meeting-room booking calendar refers to Nov 15-18, not proof of conference date."
+    },
+    {
+      "name": "Legal Innovation Summit 2027",
+      "edition": 2027,
+      "start_date": null,
+      "end_date": null,
+      "city": "Johannesburg",
+      "country": "South Africa",
+      "venue": null,
+      "attendance_format": "hybrid",
+      "organizer": "Legal Innovation Summit",
+      "category": "legal innovation",
+      "main_topics": [
+        "AI",
+        "legal innovation",
+        "legal leadership"
+      ],
+      "intended_audience": [
+        "African legal executives",
+        "law firms",
+        "legal operations"
+      ],
+      "official_website": "https://legalinnovationsummit.co.za/",
+      "registration_url": "https://legalinnovationsummit.co.za/",
+      "status": "registration open",
+      "source_urls": [
+        "https://legalinnovationsummit.co.za/"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Organizer explicitly says dates to be confirmed; limited livestream and on-demand."
+    },
+    {
+      "name": "Legal Geek North America 2027",
+      "edition": 2027,
+      "start_date": null,
+      "end_date": null,
+      "city": null,
+      "country": null,
+      "venue": null,
+      "attendance_format": "in-person",
+      "organizer": "Legal Geek",
+      "category": "dedicated legaltech",
+      "main_topics": [
+        "legal technology",
+        "corporate innovation"
+      ],
+      "intended_audience": [
+        "law firms",
+        "corporate counsel"
+      ],
+      "official_website": "https://www.legalgeek.co/events/",
+      "registration_url": null,
+      "status": "announced",
+      "source_urls": [
+        "https://www.legalgeek.co/events/",
+        "https://www.legalgeek.co/north-america/"
+      ],
+      "last_verified": "2026-10-10",
+      "unresolved_details": "Events index says coming soon, but specific North America page says 2027 news coming soon; edition mention not a confirmed date or city."
+    }
+  ],
+  "unconfirmed_recurring": [
+    {
+      "name": "RelFest Chicago/London/Sydney 2027",
+      "last_checked": "2026-10-10",
+      "reason": "No official announcement of an eligible upcoming edition verified in reviewed organizer sources.",
+      "organizer_url": "https://www.relativity.com/resources/events/"
+    },
+    {
+      "name": "ClioCon 2027",
+      "last_checked": "2026-10-10",
+      "reason": "No official announcement of an eligible upcoming edition verified in reviewed organizer sources.",
+      "organizer_url": "https://cliocon.com/"
+    },
+    {
+      "name": "Legal Geek Conference London 2027",
+      "last_checked": "2026-10-10",
+      "reason": "No official announcement of an eligible upcoming edition verified in reviewed organizer sources.",
+      "organizer_url": "https://www.legalgeek.co/events/"
+    },
+    {
+      "name": "German Legal Tech Summit 2027",
+      "last_checked": "2026-10-10",
+      "reason": "No official announcement of an eligible upcoming edition verified in reviewed organizer sources.",
+      "organizer_url": "https://germanlegaltechsummit.com/"
+    },
+    {
+      "name": "ILTACON Europe 2027",
+      "last_checked": "2026-10-10",
+      "reason": "No official announcement of an eligible upcoming edition verified in reviewed organizer sources.",
+      "organizer_url": "https://www.iltanet.org/europe/faq-eu"
+    },
+    {
+      "name": "ACC Annual Meeting 2027",
+      "last_checked": "2026-10-10",
+      "reason": "No official announcement of an eligible upcoming edition verified in reviewed organizer sources.",
+      "organizer_url": "https://www.acc.com/education-events"
+    },
+    {
+      "name": "ABA Annual Meeting 2027",
+      "last_checked": "2026-10-10",
+      "reason": "No official announcement of an eligible upcoming edition verified in reviewed organizer sources.",
+      "organizer_url": "https://www.americanbar.org/"
+    },
+    {
+      "name": "Digital Justice Summit 2027",
+      "last_checked": "2026-10-10",
+      "reason": "No official announcement of an eligible upcoming edition verified in reviewed organizer sources.",
+      "organizer_url": "https://www.digital-justice.de/"
+    }
+  ],
+  "coverage": {
+    "regions_checked": [
+      "North America",
+      "Latin America",
+      "Europe",
+      "Middle East",
+      "Africa",
+      "Asia-Pacific"
+    ],
+    "organizer_calendars": [
+      "Legal Geek",
+      "ILTA",
+      "CLOC",
+      "Clio",
+      "ABA TECHSHOW",
+      "ALM Legalweek",
+      "IBA",
+      "ACC",
+      "Relativity",
+      "LegalTechTalk",
+      "LegalEx",
+      "AB2L",
+      "Eventful People",
+      "German Legal Tech Hub",
+      "German Legal Tech Summit",
+      "Legal Innovation Summit South Africa",
+      "IBA Technology Law Committee",
+      "ACEDS",
+      "Legal Tech Verband Deutschland",
+      "Legal Tech Verzeichnis"
+    ],
+    "limitations": [
+      "Limited official-edition verification in Middle East",
+      "Regional coverage incomplete",
+      "Third-party aggregator dates not accepted without organizer proof",
+      "Some event sites contain stale contradictory content",
+      "No guarantee all future schedule changes captured"
+    ]
+  }
+}

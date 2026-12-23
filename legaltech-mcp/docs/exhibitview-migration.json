@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-10-25",
+  "projectId": "prj_ZzRDfTgLZw0nSGapF5e5lgJ3pjAV",
+  "teamId": "team_rDiuOqJEImNzq4BFOxeE1PUb",
+  "deploymentId": "dpl_BF41ezepRGPmapfZua5vdFkkdegu",
+  "endpoint": "https://exhibitview-intelligence.vercel.app/mcp",
+  "old_pilot_preserved": "https://exhibitview-legaltech-mcp.vercel.app/mcp",
+  "staged_checks": 14,
+  "production_checks": 14,
+  "local_tests": 26,
+  "git_auto_deploy": false,
+  "html_pages_published": false,
+  "remaining": "Other assistant applications, broader eval suite, Armature account ownership; nested Armature Zod advisory remains.",
+  "armature_endpoint_updated": true,
+  "codex_cli_successful_calls": 7,
+  "armature_receipt_observed": true
+}

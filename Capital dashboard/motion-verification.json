@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-10-10T09:46:24.107Z",
+  "checks": [
+    "fixed hover readout",
+    "no native chart tooltip",
+    "keyboard navigation and drilldown",
+    "total versus excluded comparison",
+    "dual trend lines",
+    "category cadence drilldown",
+    "compact buyer list",
+    "reduced motion"
+  ],
+  "buyerListHeight": 310,
+  "errors": []
+}

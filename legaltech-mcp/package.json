@@ -1,0 +1,34 @@
+{
+  "name": "exhibitview-legaltech-deals-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "extract": "python3 scripts/extract_reports.py",
+    "import": "node --experimental-strip-types src/import.ts",
+    "start": "node --experimental-strip-types src/stdio.ts",
+    "serve": "node --experimental-strip-types src/http.ts",
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "check": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "import:events": "python3 scripts/build_events.py",
+    "site:cf": "node scripts/build-worker-site.mjs",
+    "deploy:cf": "npm run site:cf && npx wrangler deploy",
+    "data:build": "python3 scripts/build_dataset.py && python3 scripts/add_research_updates.py",
+    "signups": "node scripts/list-signups.mjs"
+  },
+  "dependencies": {
+    "@armature-tech/mcp-analytics": "0.6.45",
+    "@modelcontextprotocol/node": "2.1.1",
+    "@modelcontextprotocol/server": "2.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.3.1",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}

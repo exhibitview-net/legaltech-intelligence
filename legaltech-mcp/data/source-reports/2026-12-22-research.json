@@ -1,0 +1,559 @@
+{
+  "report": "2026-12-22-research.json",
+  "coverage_end": "2026-12-22",
+  "dataset_version": "2026-12-22.1",
+  "supersedes": [],
+  "inputs": [
+    "Supplied research, 2026-12-22 (four deals, primary pages opened)",
+    "https://legaltechcircle.com/market-signals/acquisitions/",
+    "https://legaltechcircle.com/market-signals/funding-tracker/",
+    "MCP/Research updates/2026-12-deals/claude-gapfill-2026-12-11-to-22.json"
+  ],
+  "excluded": [
+    {
+      "name": "Narrative (USD 25M Series A, 2 Dec)",
+      "reason": "Risk and compliance software for banks and fintechs, not legal-focused."
+    },
+    {
+      "name": "Enter (EUR 80M Series B dated 18 Dec on techfundingmap.com)",
+      "reason": "Every other source dates this round to May 2026, already in the dataset. Likely a tracker error."
+    },
+    {
+      "name": "Cellebrite / Vetric",
+      "reason": "Web intelligence for investigations, not legal work."
+    },
+    {
+      "name": "Interpath / Forensic Risk Alliance",
+      "reason": "Forensic accounting firm; ComplexDiscovery counts it as eDiscovery M&A. Reconsider if following that tracker."
+    },
+    {
+      "name": "Illuminate Tech",
+      "reason": "Online-safety compliance software, not legal-focused."
+    },
+    {
+      "name": "Fortress USD 2B legal assets fund, Zinco, OASYS NOW",
+      "reason": "Litigation finance fund, accounting software and health data; not legaltech deals."
+    },
+    {
+      "name": "Twin1 AI (USD 5M seed extension, Nov 2026)",
+      "reason": "Horizontal AI for several regulated industries; excluded on 11 Dec as not core legaltech."
+    },
+    {
+      "name": "Juritas (EUR 1.4M pre-seed, Nov 2026)",
+      "reason": "Rejected on 2026-12-11 after a hand check of the source."
+    }
+  ],
+  "transactions": [
+    {
+      "id": "zeno-2026-12-18-acquisition",
+      "company_id": "zeno",
+      "company_name": "Zeno",
+      "company_aliases": [],
+      "website": null,
+      "product": "Dutch legal AI for legal research and reasoning, used by over 200 Dutch law firms.",
+      "category": "legal_research",
+      "type": "acquisition",
+      "announcement_date": "2026-12-18",
+      "buyer": "Wolters Kluwer Legal & Regulatory",
+      "investors": null,
+      "round": null,
+      "milestones": [
+        {
+          "date": "2026-12-18",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-12-18",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-22-research.json",
+          "notes": "Signed and completed on 18 Dec 2026. EUR 20M upfront plus up to EUR 10M deferred on performance targets (EUR 30M total). Rotterdam; 34 staff join Wolters Kluwer; expected ARR over EUR 3M by year-end 2026."
+        }
+      ],
+      "review_status": "reviewed",
+      "scope": "core",
+      "sources": [
+        {
+          "label": "Yahoo Finance - Wolters Kluwer acquires Dutch legal AI provider Zeno",
+          "url": "https://finance.yahoo.com/technology/ai/articles/wolters-kluwer-acquires-dutch-legal-130700198.html",
+          "report": "2026-12-22-research.json"
+        },
+        {
+          "label": "Wolters Kluwer - Wolters Kluwer acquires Dutch legal AI provider Zeno",
+          "url": "https://www.wolterskluwer.com/en/news/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno",
+          "report": "2026-12-22-research.json"
+        },
+        {
+          "label": "GlobeNewswire - Wolters Kluwer acquires Dutch legal AI provider Zeno",
+          "url": "https://www.globenewswire.com/news-release/2026/12/18/3424341/0/en/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno.html",
+          "report": "2026-12-22-research.json"
+        },
+        {
+          "label": "EU-Startups - Rotterdam-based legal AI startup Zeno acquired by Wolters Kluwer for up to EUR 30 million",
+          "url": "https://www.eu-startups.com/2026/12/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-e30-million",
+          "report": "2026-12-22-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Signed and completed on 18 Dec 2026. EUR 20M upfront plus up to EUR 10M deferred on performance targets (EUR 30M total).",
+        "Rotterdam; 34 staff join Wolters Kluwer; expected ARR over EUR 3M by year-end 2026."
+      ]
+    },
+    {
+      "id": "legly-2026-12-17-acquisition",
+      "company_id": "legly",
+      "company_name": "Legly",
+      "company_aliases": [],
+      "website": null,
+      "product": "AI contract review and analysis: finds clauses and risks and extracts periods, liability and amounts.",
+      "category": "contracts",
+      "type": "acquisition",
+      "announcement_date": "2026-12-17",
+      "buyer": "Oneflow AB",
+      "investors": null,
+      "round": null,
+      "milestones": [
+        {
+          "date": "2026-12-17",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-12-17",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-22-research.json",
+          "notes": "About SEK 19.6M: about SEK 3.9M cash, the rest in 887,751 new Oneflow shares at SEK 17.65 (about 3% dilution). Roughly USD 1.8M to 2.1M depending on exchange rate. Malmo, Sweden; three staff. Completion expected December 2026. Oneflow board member Lars Appelstal holds a minority stake in Legly."
+        }
+      ],
+      "review_status": "reviewed",
+      "scope": "core",
+      "sources": [
+        {
+          "label": "Oneflow - Oneflow acquires Legly",
+          "url": "https://oneflow.com/ir/media/press-releases/oneflow-acquires-legly/",
+          "report": "2026-12-22-research.json"
+        },
+        {
+          "label": "Oneflow via Cision - Oneflow acquires Legly",
+          "url": "https://news.cision.com/oneflow/r/oneflow-acquires-legly,c4437918",
+          "report": "2026-12-22-research.json"
+        },
+        {
+          "label": "Dealroom - Oneflow buys AI contract firm Legly",
+          "url": "https://dealroom.co/news/182736-oneflow-buys-ai-contract-firm-legly-for-1-84m/",
+          "report": "2026-12-22-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "About SEK 19.6M: about SEK 3.9M cash, the rest in 887,751 new Oneflow shares at SEK 17.65 (about 3% dilution). Roughly USD 1.8M to 2.1M depending on exchange rate.",
+        "Malmo, Sweden; three staff. Completion expected December 2026. Oneflow board member Lars Appelstal holds a minority stake in Legly."
+      ]
+    },
+    {
+      "id": "atticor-group-2026-12-15-merger",
+      "company_id": "atticor-group",
+      "company_name": "Atticor Group",
+      "company_aliases": [],
+      "website": null,
+      "product": "Tech-enabled services platform for personal injury law firms: marketing, intake technology, HR and back office (non-legal services).",
+      "category": "other_legaltech",
+      "type": "merger",
+      "announcement_date": "2026-12-15",
+      "buyer": "Irenic Acquisition Corp. (Nasdaq: IACQ), a SPAC",
+      "investors": null,
+      "round": null,
+      "milestones": [
+        {
+          "date": "2026-12-15",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-12-15",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-22-research.json",
+          "notes": "SPAC business combination announced 15 Dec 2026; expected to close in Q2 2027. Figures differ by source and by measure: Holland & Knight (18 Dec) says pro forma enterprise value about USD 2.6B and USD 150M of committed PIPE capital, ticker ATCR. Reads of the 8-K (filed 21 Dec) gave a USD 1.35B base purchase price, USD 100M of PIPE subscriptions, and about USD 402.5M of total capital. All kept; not resolved. Borderline: an MSO for law firms that provides non-legal services with AI in document and records work; same treatment as other legal-services platforms."
+        }
+      ],
+      "review_status": "pending",
+      "scope": "borderline",
+      "sources": [
+        {
+          "label": "SEC 8-K - Irenic Acquisition Corp. business combination with Atticor Group",
+          "url": "https://www.sec.gov/Archives/edgar/data/2122505/000110465926139299/tm2632156d1_8k.htm",
+          "report": "2026-12-22-research.json"
+        },
+        {
+          "label": "Holland & Knight - Holland & Knight advises Irenic Acquisition Corp.",
+          "url": "https://www.hklaw.com/en/news/pressreleases/2026/12/holland-knight-advises-irenic-acquisition-corp",
+          "report": "2026-12-22-research.json"
+        },
+        {
+          "label": "Business Wire - Atticor to become a public company through business combination with Irenic Acquisition Corp.",
+          "url": "https://www.businesswire.com/news/home/20261215517288/en/Atticor-a-Tech-Enabled-Services-Platform-Supporting-Law-Firms-to-Become-a-Public-Company-through-Business-Combination-with-Irenic-Acquisition-Corp.",
+          "report": "2026-12-22-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "SPAC business combination announced 15 Dec 2026; expected to close in Q2 2027.",
+        "Figures differ by source and by measure: Holland & Knight (18 Dec) says pro forma enterprise value about USD 2.6B and USD 150M of committed PIPE capital, ticker ATCR. Reads of the 8-K (filed 21 Dec) gave a USD 1.35B base purchase price, USD 100M of PIPE subscriptions, and about USD 402.5M of total capital. All kept; not resolved.",
+        "Borderline: an MSO for law firms that provides non-legal services with AI in document and records work; same treatment as other legal-services platforms."
+      ]
+    },
+    {
+      "id": "nav-technologies-2026-12-14-acquisition",
+      "company_id": "nav-technologies",
+      "company_name": "Nav Technologies",
+      "company_aliases": [
+        "Nav"
+      ],
+      "website": null,
+      "product": "Small-business credit and financing platform (credit bureau data, lender matching).",
+      "category": "other_legaltech",
+      "type": "acquisition",
+      "announcement_date": "2026-12-14",
+      "buyer": "LegalZoom (Nasdaq: LZ)",
+      "investors": null,
+      "round": null,
+      "milestones": [
+        {
+          "date": "2026-12-14",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-12-14",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-22-research.json",
+          "notes": "USD 52.5M cash, signed and closed 14 Dec 2026. Borderline: the buyer is legaltech but Nav itself is small-business credit, not legal work. Kept so LegalZoom questions find it; not core legaltech."
+        }
+      ],
+      "review_status": "pending",
+      "scope": "borderline",
+      "sources": [
+        {
+          "label": "LegalZoom - LegalZoom acquires Nav",
+          "url": "https://www.legalzoom.com/press-releases/legalzoom-acquires-nav-to-bring-business-credit-and-funding-readiness-to-small-businesses",
+          "report": "2026-12-22-research.json"
+        },
+        {
+          "label": "The Globe and Mail - LegalZoom completes $52.5 million acquisition of Nav Technologies",
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/LZ/pressreleases/9316845/legalzoom-completes-525-million-acquisition-of-nav-technologies/",
+          "report": "2026-12-22-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "USD 52.5M cash, signed and closed 14 Dec 2026.",
+        "Borderline: the buyer is legaltech but Nav itself is small-business credit, not legal work. Kept so LegalZoom questions find it; not core legaltech."
+      ]
+    },
+    {
+      "id": "laplas-2026-12-11-majority-investment",
+      "company_id": "laplas",
+      "company_name": "Laplas",
+      "company_aliases": [],
+      "website": null,
+      "product": "Tokyo developer of occupation-specific AI agents; flagship Nomaris is a legal AI agent.",
+      "category": "other_legaltech",
+      "type": "majority_investment",
+      "announcement_date": "2026-12-11",
+      "buyer": "Coconala Inc. (TSE)",
+      "investors": null,
+      "round": null,
+      "milestones": [
+        {
+          "date": "2026-12-11",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-12-11",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-22-research.json",
+          "notes": "Coconala takes a 70% stake; about JPY 495M, part paid in shares (JPY is not a stored currency). Legal Tech Circle reports about USD 3M. Pending: only a secondary summary of the TDnet filing was opened. Found via Legal Tech Circle (legaltechcircle.com market signals)."
+        }
+      ],
+      "review_status": "pending",
+      "scope": "borderline",
+      "sources": [
+        {
+          "label": "Platinum Partners - summary of Coconala TDnet timely disclosure (11 Dec 2026)",
+          "url": "https://www.platinumpartners.jp/manews-20261211-coconala-laplas.html",
+          "report": "2026-12-22-research.json"
+        },
+        {
+          "label": "MAonline - Coconala makes Laplas a subsidiary",
+          "url": "https://maonline.jp/news/20261211e",
+          "report": "2026-12-22-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Coconala takes a 70% stake; about JPY 495M, part paid in shares (JPY is not a stored currency). Legal Tech Circle reports about USD 3M.",
+        "Pending: only a secondary summary of the TDnet filing was opened.",
+        "Found via Legal Tech Circle (legaltechcircle.com market signals)."
+      ]
+    },
+    {
+      "id": "ajax-2026-12-15-funding",
+      "company_id": "ajax",
+      "company_name": "Ajax",
+      "company_aliases": [],
+      "website": "https://www.joinajax.com",
+      "product": "AI timekeeping and firm-intelligence platform that drafts attorney time entries as they work.",
+      "category": "practice_management",
+      "type": "funding",
+      "announcement_date": "2026-12-15",
+      "buyer": null,
+      "investors": "Led by Fika Ventures, with Bloomberg Beta, MXV Capital and 14 Ajax customers.",
+      "round": null,
+      "milestones": [
+        {
+          "date": "2026-12-15",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-12-15",
+          "alternative_dates": [],
+          "amount": {
+            "value": 13000000,
+            "currency": "USD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-22-research.json",
+          "notes": "No round label given. Found via Legal Tech Circle (legaltechcircle.com market signals)."
+        }
+      ],
+      "review_status": "reviewed",
+      "scope": "core",
+      "sources": [
+        {
+          "label": "LawSites - Ajax raises $13 million led by Fika Ventures, with 14 customers among its investors",
+          "url": "https://www.lawnext.com/2026/12/ajax-raises-13-million-led-by-fika-ventures-with-14-customers-among-its-investors.html",
+          "report": "2026-12-22-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "No round label given.",
+        "Found via Legal Tech Circle (legaltechcircle.com market signals)."
+      ]
+    },
+    {
+      "id": "bonsai-legal-2026-12-16-funding",
+      "company_id": "bonsai-legal",
+      "company_name": "Bonsai Legal",
+      "company_aliases": [],
+      "website": "https://bonsailegal.com.au",
+      "product": "Sydney AI-native law firm: BonsaiOS drafts IP, corporate, privacy and employment contracts for a flat fee.",
+      "category": "other_legaltech",
+      "type": "funding",
+      "announcement_date": "2026-12-16",
+      "buyer": null,
+      "investors": "High-net-worth investors from Australia and overseas.",
+      "round": "Seed",
+      "milestones": [
+        {
+          "date": "2026-12-16",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-12-16",
+          "alternative_dates": [],
+          "amount": {
+            "value": 2000000,
+            "currency": "AUD",
+            "qualifier": "lower_bound"
+          },
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-22-research.json",
+          "notes": "AUD 2M+ at AUD 10.5M post-money. Dealroom and Legal Tech Circle date it 15 Dec. Found via Legal Tech Circle (legaltechcircle.com market signals)."
+        }
+      ],
+      "review_status": "reviewed",
+      "scope": "core",
+      "sources": [
+        {
+          "label": "Startup Daily - AI law firm Bonsai Legal raises $2 million seed round",
+          "url": "https://www.startupdaily.net/topic/funding/ai-law-firm-bonsai-legal-raises-2-million-seed-round/",
+          "report": "2026-12-22-research.json"
+        },
+        {
+          "label": "Legaltech News - Australian 'AI law firm' Bonsai raises $2M in seed round",
+          "url": "https://www.law.com/legaltechnews/2026/12/16/australian-ai-law-firm-bonsai-raises-2m-in-seed-round/",
+          "report": "2026-12-22-research.json"
+        },
+        {
+          "label": "Dealroom - AI law firm Bonsai Legal raises seed round",
+          "url": "https://dealroom.co/news/182173-ai-law-firm-bonsai-legal-raises-1-29m-seed-round/",
+          "report": "2026-12-22-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "AUD 2M+ at AUD 10.5M post-money. Dealroom and Legal Tech Circle date it 15 Dec.",
+        "Found via Legal Tech Circle (legaltechcircle.com market signals)."
+      ]
+    },
+    {
+      "id": "parachute-2026-12-16-funding",
+      "company_id": "parachute",
+      "company_name": "Parachute",
+      "company_aliases": [],
+      "website": "https://www.goparachute.ai",
+      "product": "AI workflow platform for law firms of 1 to 200 lawyers: drafting, contract review, research, meeting notes.",
+      "category": "practice_management",
+      "type": "funding",
+      "announcement_date": "2026-12-16",
+      "buyer": null,
+      "investors": "Led by Tidal Ventures, with Rampersand, Investible, Galileo Ventures and Co Ventures.",
+      "round": "Seed",
+      "milestones": [
+        {
+          "date": "2026-12-16",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-12-16",
+          "alternative_dates": [],
+          "amount": {
+            "value": 4650000,
+            "currency": "AUD",
+            "qualifier": "reported"
+          },
+          "amount_eligible_for_subtotal": true,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-22-research.json",
+          "notes": "Same company as parachute-2026-02-18-funding (AUD 1.8M pre-seed); this is a new round. First reported by AFR Street Talk on 16 Dec. Found via Legal Tech Circle (legaltechcircle.com market signals)."
+        }
+      ],
+      "review_status": "reviewed",
+      "scope": "core",
+      "sources": [
+        {
+          "label": "LegalTechTalk - Parachute raises A$4.65m seed round to expand into the UK and North America",
+          "url": "https://www.legaltech-talk.com/parachute-raises-a4-65m-seed-round-to-expand-into-the-uk-and-north-america/",
+          "report": "2026-12-22-research.json"
+        },
+        {
+          "label": "Dealroom - Legal AI startup Parachute raises seed to target smaller firms",
+          "url": "https://dealroom.co/news/182256-legal-ai-startup-parachute-raises-2-98m-seed-to-target-smaller-firms/",
+          "report": "2026-12-22-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "Same company as parachute-2026-02-18-funding (AUD 1.8M pre-seed); this is a new round. First reported by AFR Street Talk on 16 Dec.",
+        "Found via Legal Tech Circle (legaltechcircle.com market signals)."
+      ]
+    },
+    {
+      "id": "dispute-buddy-2026-12-22-funding",
+      "company_id": "dispute-buddy",
+      "company_name": "Dispute Buddy",
+      "company_aliases": [],
+      "website": null,
+      "product": "AI that scans texts, emails and messages for patterns of coercive control and produces an evidence report.",
+      "category": "litigation",
+      "type": "funding",
+      "announcement_date": "2026-12-22",
+      "buyer": null,
+      "investors": "Led by Dame Theresa Gattung; Epic Angels the largest investor.",
+      "round": "Seed",
+      "milestones": [
+        {
+          "date": "2026-12-22",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-12-22",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-22-research.json",
+          "notes": "NZD 820k (NZD is not a stored currency). Pending: NBR original is paywalled; date from Dealroom only."
+        }
+      ],
+      "review_status": "pending",
+      "scope": "borderline",
+      "sources": [
+        {
+          "label": "Dealroom - Dispute Buddy raises seed to scale coercive-control legal AI",
+          "url": "https://dealroom.co/news/184262-dispute-buddy-raises-442k-seed-to-scale-coercive-control-legal-ai/",
+          "report": "2026-12-22-research.json"
+        },
+        {
+          "label": "NBR - Legal tech startup Dispute Buddy raises $820,000 from angels",
+          "url": "https://www.nbr.co.nz/tech/legal-tech-startup-dispute-buddy-raises-820000-from-angels/",
+          "report": "2026-12-22-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "NZD 820k (NZD is not a stored currency). Pending: NBR original is paywalled; date from Dealroom only."
+      ]
+    },
+    {
+      "id": "lina-law-2026-12-02-funding-disclosure",
+      "company_id": "lina-law",
+      "company_name": "Lina Law",
+      "company_aliases": [],
+      "website": null,
+      "product": "Brussels AI-native business law firm (Belgium and France); Lina OS agents do research, review and drafting.",
+      "category": "other_legaltech",
+      "type": "funding_disclosure",
+      "announcement_date": "2026-12-02",
+      "buyer": null,
+      "investors": "Led by Hexa, plus two unnamed VC firms.",
+      "round": null,
+      "milestones": [
+        {
+          "date": "2026-12-02",
+          "kind": "announcement",
+          "date_precision": "day",
+          "date_label": "2026-12-02",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-22-research.json",
+          "notes": "EUR 900k raised to date (cumulative pre-seed, not a newly closed round), so no amount is counted. Plans a EUR 5M to 10M seed by year-end; nothing announced by 22 Dec. Legal Tech Circle lists it as a USD 1.1M seed. Found via Legal Tech Circle (legaltechcircle.com market signals)."
+        }
+      ],
+      "review_status": "reviewed",
+      "scope": "core",
+      "sources": [
+        {
+          "label": "Legal Futures - European AI-first law firm aims to become English ABS",
+          "url": "https://www.legalfutures.co.uk/latest-news/european-ai-first-law-firm-aims-to-become-english-abs",
+          "report": "2026-12-22-research.json"
+        }
+      ],
+      "report_evidence": [],
+      "notes": [
+        "EUR 900k raised to date (cumulative pre-seed, not a newly closed round), so no amount is counted. Plans a EUR 5M to 10M seed by year-end; nothing announced by 22 Dec. Legal Tech Circle lists it as a USD 1.1M seed.",
+        "Found via Legal Tech Circle (legaltechcircle.com market signals)."
+      ]
+    }
+  ],
+  "milestones_for_existing": []
+}

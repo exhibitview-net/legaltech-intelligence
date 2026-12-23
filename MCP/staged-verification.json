@@ -1,0 +1,28 @@
+{
+  "verified_at": "2026-10-25T09:08:43.075Z",
+  "url": "https://exhibitview-a1u8zyrt7-exhibitview.vercel.app",
+  "platform_login": true,
+  "routes": [
+    "/",
+    "/llms.txt",
+    "/setup/copilot-mcp-config.json",
+    "/robots.txt",
+    "/sitemap.xml",
+    "/assets/claude.svg",
+    "/assets/copilot.svg",
+    "/assets/exhibitview-logo.png",
+    "/assets/google-preferred-source.png",
+    "/assets/openai.svg",
+    "/assets/trial-presenter.png",
+    "/usage",
+    "/setup/claude-mcp-config.json",
+    "/setup/codex-config.toml",
+    "/assets/mcp-funding-answer.png",
+    "/assets/mcp-acquisitions-answer.png"
+  ],
+  "checks": [
+    "page and downloads match local release bytes",
+    "six original logo/product assets preserved",
+    "private files and deployment guards not public"
+  ]
+}

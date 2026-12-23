@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-10-10T09:45:26.004Z",
+  "monthlyMetricsChecked": 9,
+  "checks": [
+    "original round counts",
+    "original acquisition counts",
+    "eligible USD totals",
+    "extension deduplication",
+    "company and buyer timelines",
+    "completion milestone",
+    "largest round toggle",
+    "chart modes",
+    "currency switch",
+    "category drilldown",
+    "buyer expansion",
+    "AI clipboard",
+    "CSV export",
+    "desktop/mobile overflow"
+  ],
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "w": 1440,
+      "h": 2469
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "w": 1280,
+      "h": 2469
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "w": 390,
+      "h": 4354
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-10-10T07:24:53.767Z",
+  "results": [
+    {
+      "width": 1440,
+      "height": 900,
+      "scrollHeight": 900,
+      "scrollWidth": 1440,
+      "viewportHeight": 900,
+      "viewportWidth": 1440
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "scrollHeight": 768,
+      "scrollWidth": 1366,
+      "viewportHeight": 768,
+      "viewportWidth": 1366
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scrollHeight": 720,
+      "scrollWidth": 1280,
+      "viewportHeight": 720,
+      "viewportWidth": 1280
+    },
+    {
+      "width": 1280,
+      "height": 680,
+      "scrollHeight": 680,
+      "scrollWidth": 1280,
+      "viewportHeight": 680,
+      "viewportWidth": 1280
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scrollHeight": 1669,
+      "scrollWidth": 390,
+      "viewportHeight": 844,
+      "viewportWidth": 390
+    }
+  ],
+  "checks": [
+    "sample topic switching",
+    "installation client switching",
+    "clipboard prompt copy",
+    "ChatGPT pending status",
+    "video iframe launch"
+  ],
+  "errors": []
+}

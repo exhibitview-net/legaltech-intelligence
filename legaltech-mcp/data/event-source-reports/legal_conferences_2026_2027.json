@@ -1,0 +1,640 @@
+{
+  "generated_at": "2026-10-10",
+  "coverage_period": [
+    "2026-10-10",
+    "2027-12-31"
+  ],
+  "records": [
+    {
+      "event": "ITechLaw 2026 European Conference",
+      "edition_year": 2026,
+      "start": "2026-10-21",
+      "end": "2026-10-23",
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "venue": "Copenhagen Marriott Hotel",
+      "format": "In-person",
+      "organizer": "International Technology Law Association (ITechLaw)",
+      "category": "Broader legal/technology law conference",
+      "topics": "Technology law, AI, data, digital regulation",
+      "audience": "Technology lawyers, in-house counsel, policymakers",
+      "website": "https://www.itechlaw.org/events/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://www.itechlaw.org/events/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Registration link and full program not verified from the event page."
+      ]
+    },
+    {
+      "event": "Fenalaw 2026",
+      "edition_year": 2026,
+      "start": "2026-10-27",
+      "end": "2026-10-29",
+      "city": "São Paulo",
+      "country": "Brazil",
+      "venue": "Not verified",
+      "format": "In-person",
+      "organizer": "Fenalaw",
+      "category": "Broader legal conference with legaltech/innovation content",
+      "topics": "Legal innovation, legaltech, law-firm management, corporate legal",
+      "audience": "Brazilian and LatAm lawyers, law firms, legal departments",
+      "website": "https://fenalaw.com.br/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://www.businesswire.com/news/home/20261008858178/pt"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Official venue and registration link not verified; São Paulo inferred from event branding and should be confirmed."
+      ]
+    },
+    {
+      "event": "ClioCon 2026",
+      "edition_year": 2026,
+      "start": "2026-10-26",
+      "end": "2026-10-27",
+      "city": "Boston",
+      "country": "United States",
+      "venue": "Hynes Convention Center, 900 Boylston St.",
+      "format": "In-person",
+      "organizer": "Clio",
+      "category": "Legaltech / practice management",
+      "topics": "Legal AI, law-firm growth, practice management, legal innovation",
+      "audience": "Law firms, legal professionals, legaltech vendors",
+      "website": "https://cliocon.com/",
+      "registration": "https://cliocon.com/register/",
+      "status": "Registration open",
+      "sources": [
+        "https://cliocon.com/",
+        "https://cliocon.com/register/",
+        "https://cliocon.com/faq/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": []
+    },
+    {
+      "event": "JUS + LAW InnovaTech 2026",
+      "edition_year": 2026,
+      "start": "2026-11-02",
+      "end": "2026-11-06",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "venue": "Parque de la Innovación",
+      "format": "In-person",
+      "organizer": "ALTA (Asociación de Impulsores de Legaltech en Argentina) with GCBA",
+      "category": "Legaltech / legal innovation",
+      "topics": "Legaltech, judicial innovation, legal AI, LatAm legal ecosystem",
+      "audience": "Legaltech founders, law firms, courts, in-house teams, public sector",
+      "website": "https://altargentina.tech/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://altargentina.tech/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Day-by-day program and registration link not verified."
+      ]
+    },
+    {
+      "event": "ILTACON Europe 2026",
+      "edition_year": 2026,
+      "start": "2026-11-16",
+      "end": "2026-11-17",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "Not verified",
+      "format": "In-person",
+      "organizer": "International Legal Technology Association (ILTA)",
+      "category": "Legaltech / legal IT",
+      "topics": "Legal technology, law-firm IT, AI, security, operations",
+      "audience": "Law-firm technology and knowledge professionals",
+      "website": "https://www.iltanet.org/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://bindlegal.com/resources/insights/legal-tech-events-guide/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Date and location come from an industry events guide rather than a directly retrieved ILTA event page; confirm with ILTA before booking."
+      ]
+    },
+    {
+      "event": "LTH DemoDozen 2026",
+      "edition_year": 2026,
+      "start": "2026-11-12",
+      "end": "2026-11-12",
+      "city": "Virtual",
+      "country": "Virtual",
+      "venue": "Virtual",
+      "format": "Virtual",
+      "organizer": "Legal Technology Hub (LTH)",
+      "category": "Legaltech showcase",
+      "topics": "Legaltech product demonstrations, procurement, innovation",
+      "audience": "Legal buyers, innovators, vendors",
+      "website": "https://lthconferences.legaltechnologyhub.com/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://lthconferences.legaltechnologyhub.com/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Registration link not verified."
+      ]
+    },
+    {
+      "event": "LTH & EY Future Corporate Legal: The Corporate Legal Innovation Conference 2026",
+      "edition_year": 2026,
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "city": "New York",
+      "country": "United States",
+      "venue": "Not verified",
+      "format": "In-person",
+      "organizer": "Legal Technology Hub (LTH) and EY",
+      "category": "Legal operations / corporate legal innovation",
+      "topics": "Legal operations, legal AI, corporate legal transformation",
+      "audience": "General counsel, legal operations, in-house counsel",
+      "website": "https://lthconferences.legaltechnologyhub.com/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://lthconferences.legaltechnologyhub.com/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Venue and registration link not verified."
+      ]
+    },
+    {
+      "event": "Legal Tech Africa Conference (LTAC) 2027",
+      "edition_year": 2027,
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "city": "Johannesburg",
+      "country": "South Africa",
+      "venue": "The Galleria",
+      "format": "In-person",
+      "organizer": "Afriwise and Legaltech Hub",
+      "category": "Legaltech / legal innovation",
+      "topics": "African legaltech, access to justice, legal AI, legal-market innovation",
+      "audience": "African lawyers, legaltech founders, in-house teams, investors",
+      "website": "https://www.afriwise.com/blog/afriwise-legaltech-hub-announce-co-hosted-africa-legal-technology-events",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://www.afriwise.com/blog/afriwise-legaltech-hub-announce-co-hosted-africa-legal-technology-events",
+        "https://www.linkedin.com/posts/afriwise_legal-tech-africa-conference-2027-attend-activity-7491395478333362178-aG4A"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Registration link not verified."
+      ]
+    },
+    {
+      "event": "SOLID West 2027",
+      "edition_year": 2027,
+      "start": "2027-02-02",
+      "end": "2027-02-02",
+      "city": "San Francisco",
+      "country": "United States",
+      "venue": "Not verified",
+      "format": "In-person",
+      "organizer": "SOLID",
+      "category": "Legal innovation / business of law",
+      "topics": "Legal innovation, AI, governance, business of law",
+      "audience": "Senior legal leaders, law-firm executives, in-house counsel",
+      "website": "https://legalopshq.com/events",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://legalopshq.com/events"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Exact venue, organizer event page, and registration link not independently verified."
+      ]
+    },
+    {
+      "event": "LSC Innovations in Technology Conference (ITC27) 2027",
+      "edition_year": 2027,
+      "start": "2027-02-03",
+      "end": "2027-02-05",
+      "city": "New Orleans",
+      "country": "United States",
+      "venue": "Hilton New Orleans Riverside",
+      "format": "In-person",
+      "organizer": "Legal Services Corporation (LSC)",
+      "category": "Legaltech / access to justice",
+      "topics": "Technology for legal aid, AI, digital tools, access to justice",
+      "audience": "Legal-aid organizations, courts, technologists, funders",
+      "website": "https://www.lsc.gov/itc27",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://www.lsc.gov/itc27"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Registration link not verified."
+      ]
+    },
+    {
+      "event": "LawFest 2027",
+      "edition_year": 2027,
+      "start": "2027-02-25",
+      "end": "2027-02-26",
+      "city": "Auckland",
+      "country": "New Zealand",
+      "venue": "Not verified",
+      "format": "In-person",
+      "organizer": "LawFest",
+      "category": "Legaltech / legal innovation",
+      "topics": "Legal technology, AI, innovation for law firms and in-house teams",
+      "audience": "NZ and APAC legal professionals",
+      "website": "https://www.lawfest.co.nz/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://www.xperate.com/events"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Date and city sourced from a vendor events page; official LawFest page and venue not directly verified."
+      ]
+    },
+    {
+      "event": "Legalweek New York 2027",
+      "edition_year": 2027,
+      "start": "2027-03-01",
+      "end": "2027-03-03",
+      "city": "New York",
+      "country": "United States",
+      "venue": "North Javits Center, 445 11th Ave.",
+      "format": "In-person",
+      "organizer": "ALM / Law.com",
+      "category": "Legaltech / e-discovery / legal AI",
+      "topics": "Legal AI, e-discovery, litigation technology, legal operations, law-firm technology",
+      "audience": "Law firms, corporate legal, legaltech vendors, litigation professionals",
+      "website": "https://www.event.law.com/legalweek/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://www.event.law.com/legalweek/",
+        "https://www.opus2.com/resources/events/legalweek/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Direct registration link not captured from the official page."
+      ]
+    },
+    {
+      "event": "ABA TECHSHOW 2027",
+      "edition_year": 2027,
+      "start": "2027-03-03",
+      "end": "2027-03-06",
+      "city": "Chicago",
+      "country": "United States",
+      "venue": "McCormick Place",
+      "format": "In-person",
+      "organizer": "American Bar Association Law Practice Division",
+      "category": "Legaltech / practice management",
+      "topics": "Practice technology, AI, cybersecurity, law-firm operations",
+      "audience": "Attorneys, legal administrators, law-firm professionals",
+      "website": "https://www.techshow.com/",
+      "registration": "https://events.americanbar.org/event/c32d6da8-3769-419f-b5ab-4945399a0a1c/regProcessStep1",
+      "status": "Registration open",
+      "sources": [
+        "https://www.techshow.com/",
+        "https://www.techshow.com/conference/",
+        "https://events.americanbar.org/event/c32d6da8-3769-419f-b5ab-4945399a0a1c/summary"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Some third-party calendars list May 10–13, 2027; the ABA official site and registration page both state March 3–6, 2027."
+      ]
+    },
+    {
+      "event": "British Legal Technology Forum 2027",
+      "edition_year": 2027,
+      "start": "2027-03-09",
+      "end": "2027-03-09",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "Old Billingsgate",
+      "format": "In-person",
+      "organizer": "Netlaw Media",
+      "category": "Legaltech / legal IT",
+      "topics": "Legal IT, AI, cybersecurity, innovation, legal operations",
+      "audience": "Law-firm leaders, IT, knowledge, operations and legaltech vendors",
+      "website": "https://www.britishlegalitforum.com/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://www.britishlegalitforum.com/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Registration link not verified."
+      ]
+    },
+    {
+      "event": "ACC Legal Operations Conference 2027",
+      "edition_year": 2027,
+      "start": "2027-04-18",
+      "end": "2027-04-20",
+      "city": "Chicago",
+      "country": "United States",
+      "venue": "Not verified",
+      "format": "In-person",
+      "organizer": "Association of Corporate Counsel (ACC)",
+      "category": "Legal operations / in-house counsel",
+      "topics": "Legal operations, legal department management, technology, AI, metrics",
+      "audience": "Legal operations professionals, GCs, corporate legal teams",
+      "website": "https://www.acc.com/legalopscon",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://www.acc.com/legalopscon",
+        "https://www.acc.com/sites/default/files/2026-09/LOC27-SaG.pdf"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Venue and public registration link not verified from the official PDF/site."
+      ]
+    },
+    {
+      "event": "LTH Velocity UK 2027",
+      "edition_year": 2027,
+      "start": "2027-04-20",
+      "end": "2027-04-20",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "Not verified",
+      "format": "In-person",
+      "organizer": "Legal Technology Hub (LTH)",
+      "category": "Legaltech market / vendors and investors",
+      "topics": "Legaltech vendors, investment, procurement, market development",
+      "audience": "Legaltech founders, investors, legal buyers",
+      "website": "https://lthconferences.legaltechnologyhub.com/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://lthconferences.legaltechnologyhub.com/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Venue and registration link not verified."
+      ]
+    },
+    {
+      "event": "LTH Horizons London 2027",
+      "edition_year": 2027,
+      "start": "2027-04-22",
+      "end": "2027-04-22",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "Not verified",
+      "format": "In-person",
+      "organizer": "Legal Technology Hub (LTH)",
+      "category": "Legal innovation",
+      "topics": "Legal innovation, AI, transformation, corporate legal",
+      "audience": "Law firms, in-house teams, legaltech leaders",
+      "website": "https://lthconferences.legaltechnologyhub.com/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://lthconferences.legaltechnologyhub.com/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Venue and registration link not verified."
+      ]
+    },
+    {
+      "event": "Legal Innovation 2027",
+      "edition_year": 2027,
+      "start": null,
+      "end": null,
+      "city": "Zürich",
+      "country": "Switzerland",
+      "venue": "Not verified",
+      "format": "In-person",
+      "organizer": "Swiss Legal Tech Association with the Swiss Bar Association",
+      "category": "Legaltech / legal innovation",
+      "topics": "Client-centric legal services, legal AI, innovation",
+      "audience": "Swiss and European legal professionals",
+      "website": "https://www.legalinnovation.ch/",
+      "registration": null,
+      "status": "Announced; dates pending",
+      "sources": [
+        "https://www.legalinnovation.ch/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "The site references both November and a Thursday, 7 May schedule; exact 2027 dates and venue are unresolved."
+      ]
+    },
+    {
+      "event": "Legal Innovation Festival SE Asia 2027",
+      "edition_year": 2027,
+      "start": "2027-05-12",
+      "end": "2027-05-13",
+      "city": "Singapore",
+      "country": "Singapore",
+      "venue": "Suntec Singapore Convention & Exhibition Centre",
+      "format": "In-person",
+      "organizer": "Legal Innovation Festival SE Asia",
+      "category": "Legaltech / legal innovation",
+      "topics": "Legal innovation, AI, legal transformation in Southeast Asia",
+      "audience": "APAC law firms, in-house counsel, legaltech ecosystem",
+      "website": "https://www.legalinnovationsea.com/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://www.legalinnovationsea.com/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Registration link not verified."
+      ]
+    },
+    {
+      "event": "CLOC Global Institute 2027",
+      "edition_year": 2027,
+      "start": "2027-05-10",
+      "end": "2027-05-13",
+      "city": "Las Vegas",
+      "country": "United States",
+      "venue": "ARIA Resort & Casino",
+      "format": "In-person",
+      "organizer": "Corporate Legal Operations Consortium (CLOC)",
+      "category": "Legal operations",
+      "topics": "Legal operations, AI deployment, legal department transformation, technology",
+      "audience": "Legal operations, GCs, corporate legal, vendors",
+      "website": "https://globalinstitute.cloc.org/",
+      "registration": null,
+      "status": "Announced; public registration opens 2026-11-02",
+      "sources": [
+        "https://globalinstitute.cloc.org/",
+        "https://globalinstitute.cloc.org/history/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": []
+    },
+    {
+      "event": "Legal Operations Konferenz 2027",
+      "edition_year": 2027,
+      "start": "2027-06-08",
+      "end": "2027-06-09",
+      "city": "Cologne (Köln)",
+      "country": "Germany",
+      "venue": "Not verified",
+      "format": "In-person",
+      "organizer": "JUVE / nwb",
+      "category": "Legal operations",
+      "topics": "Legal department transformation, legal tech, AI, operating models",
+      "audience": "German-speaking in-house counsel and legal operations leaders",
+      "website": "https://www.legal-ops.de/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://www.legal-ops.de/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Venue and registration link not verified."
+      ]
+    },
+    {
+      "event": "LegalTechTalk Europe 2027",
+      "edition_year": 2027,
+      "start": "2027-06-16",
+      "end": "2027-06-17",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "InterContinental London at The O2 and Magazine London",
+      "format": "In-person",
+      "organizer": "LegalTechTalk",
+      "category": "Legaltech / legal transformation",
+      "topics": "Legal AI, transformation, e-discovery, innovation, business of law",
+      "audience": "Law firms, in-house teams, legaltech vendors, investors",
+      "website": "https://www.legaltech-talk.com/",
+      "registration": "https://www.legaltech-talk.com/register/",
+      "status": "Pre-registration open",
+      "sources": [
+        "https://www.legaltech-talk.com/",
+        "https://www.legaltech-talk.com/register/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "The site labels the action “pre-register”; general ticket sales may not yet be open."
+      ]
+    },
+    {
+      "event": "ILTACON 2027",
+      "edition_year": 2027,
+      "start": "2027-08-08",
+      "end": "2027-08-12",
+      "city": "Nashville",
+      "country": "United States",
+      "venue": "Gaylord Opryland Resort & Convention Center",
+      "format": "In-person",
+      "organizer": "International Legal Technology Association (ILTA)",
+      "category": "Legaltech / legal IT",
+      "topics": "Law-firm technology, AI, security, knowledge management, legal operations",
+      "audience": "Law-firm, corporate legal and government technology professionals",
+      "website": "https://www.iltacon.org/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://bindlegal.com/resources/insights/legal-tech-events-guide/",
+        "https://lthconferences.legaltechnologyhub.com/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Dates/venue are corroborated by two industry calendars rather than a directly retrieved ILTA 2027 event page; confirm with ILTA."
+      ]
+    },
+    {
+      "event": "Legalweek Asia 2027",
+      "edition_year": 2027,
+      "start": "2027-09-28",
+      "end": "2027-09-29",
+      "city": "Singapore",
+      "country": "Singapore",
+      "venue": "Sands Expo & Convention Centre",
+      "format": "In-person",
+      "organizer": "ALM / Law.com",
+      "category": "Legaltech / legal AI",
+      "topics": "Legal technology, AI, innovation, APAC legal market",
+      "audience": "APAC and international law firms, in-house teams, vendors",
+      "website": "https://www.event.law.com/legalweek-asia",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://www.event.law.com/legalweek-asia",
+        "https://www.law.com/international-edition/2026/09/09/lawcom-launches-legalweek-asia-in-singapore/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Registration link not verified."
+      ]
+    },
+    {
+      "event": "LTH Horizons New York 2027",
+      "edition_year": 2027,
+      "start": "2027-09-16",
+      "end": "2027-09-16",
+      "city": "New York",
+      "country": "United States",
+      "venue": "Not verified",
+      "format": "In-person",
+      "organizer": "Legal Technology Hub (LTH)",
+      "category": "Legal innovation",
+      "topics": "Legal innovation, AI, transformation",
+      "audience": "Law firms, in-house teams, legaltech leaders",
+      "website": "https://lthconferences.legaltechnologyhub.com/",
+      "registration": null,
+      "status": "Save the date",
+      "sources": [
+        "https://lthconferences.legaltechnologyhub.com/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Listed as “SAVE THE DATE”; venue and registration not announced."
+      ]
+    },
+    {
+      "event": "LegalTechTalk USA 2027",
+      "edition_year": 2027,
+      "start": "2027-12-13",
+      "end": "2027-12-15",
+      "city": "Miami Beach",
+      "country": "United States",
+      "venue": "Fontainebleau Miami Beach",
+      "format": "In-person",
+      "organizer": "LegalTechTalk",
+      "category": "Legaltech / legal transformation",
+      "topics": "Legal AI, transformation, e-discovery, innovation, business of law",
+      "audience": "US and international law firms, in-house teams, vendors, investors",
+      "website": "https://www.legaltech-talk.com/",
+      "registration": null,
+      "status": "Announced",
+      "sources": [
+        "https://www.legaltech-talk.com/"
+      ],
+      "last_verified": "2026-10-10",
+      "uncertainties": [
+        "Registration link not verified."
+      ]
+    }
+  ]
+}

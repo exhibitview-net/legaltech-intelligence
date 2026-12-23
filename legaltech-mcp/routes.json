@@ -1,0 +1,26 @@
+{
+  "service": "exhibitview-legaltech-mcp",
+  "routes": [
+    {
+      "path": "/",
+      "status": 200,
+      "marker": "ExhibitView Legaltech Deals MCP"
+    },
+    {
+      "path": "/health",
+      "status": 200,
+      "marker": "dataset_version"
+    },
+    {
+      "path": "/mcp",
+      "unauthenticated_status": 401,
+      "authenticated": "MCP initialize + tools/list + query"
+    },
+    {
+      "path": "/public/mcp",
+      "authenticated": "No account or token; MCP initialize + six read-only tools + query"
+    }
+  ],
+  "custom_domains": [],
+  "microfrontends": false
+}

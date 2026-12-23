@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MCP | ExhibitView</title><link rel="canonical" href="https://mcp.exhibitview.net/"><meta name="description" content="Bring legaltech funding, acquisitions and upcoming legal conferences into your AI assistant with the ExhibitView MCP."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#F4F7FC;--card:#FFFFFF;--alt:#FBFCFE;--chip:#F1F4F9;--line:#E3E8F0;--blue:#2563EB;--blue-ink:#1D4ED8;--blue-soft:#EAF1FE;--blue-line:#C9DAFB;--navy:#14213D;--ink:#1F2937;--muted:#5B6475;--faint:#8A93A5;--tp:#1E3A8A;--shadow:0 1px 2px rgba(20,33,61,.05),0 8px 24px rgba(20,33,61,.06);--t:150ms ease;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.5;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+button,a{touch-action:manipulation}button{font:inherit;cursor:pointer}a{color:inherit;text-decoration:none}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid rgba(37,99,235,.35);outline-offset:2px;border-radius:8px}
+.hidden{display:none}
+
+/* Header */
+header{height:64px;background:var(--card);border-bottom:1px solid var(--line)}
+header .bar{max-width:1180px;height:100%;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+header img{display:block;width:172px;height:auto}
+header nav{display:flex;gap:6px;align-items:center;font-size:14px;font-weight:500;color:var(--muted)}
+header nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;border-radius:10px;transition:color var(--t)}
+header nav a:hover{color:var(--navy)}
+header nav .active{color:var(--blue);font-weight:600}
+header nav .nav-cta{margin-left:8px;padding:0 16px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--navy);font-weight:600;transition:border-color var(--t),transform var(--t)}
+header nav .nav-cta:hover{border-color:var(--blue-line);transform:translateY(-1px)}
+
+/* Hero */
+main{max-width:1180px;margin:0 auto;padding:32px 24px 8px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px;align-items:start}
+.eyebrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;text-transform:uppercase;letter-spacing:.1em;font-size:12px;font-weight:600;line-height:1.3;color:var(--blue)}
+.pill{background:var(--blue-soft);color:var(--blue-ink);border:1px solid var(--blue-line);border-radius:999px;padding:3px 10px;font-size:11px;letter-spacing:.08em}
+h1{font-size:34px;line-height:1.15;letter-spacing:-.02em;font-weight:700;color:var(--navy);margin:12px 0 10px}
+h1 span{color:var(--blue)}
+.intro{font-size:15.5px;line-height:1.5;color:var(--muted);max-width:600px;margin:0}
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 14px}
+.feature{display:grid;grid-template-columns:32px 1fr;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px}
+.icon{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;color:var(--blue);background:var(--blue-soft);font-size:17px;font-weight:600}
+.feature b{display:block;font-size:14.5px;line-height:1.35;color:var(--navy);margin:1px 0 4px}
+.feature p{font-size:13px;line-height:1.45;color:var(--muted);margin:0}
+
+/* Sample question card */
+.preview{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.preview-top{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--alt);border-bottom:1px solid var(--line);padding:9px 12px 9px 16px}
+.preview-label{font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.topics{display:flex;gap:2px;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:3px}
+.topics button{background:transparent;border:0;padding:6px 12px;border-radius:999px;color:var(--muted);font-size:13px;font-weight:500;transition:background var(--t),color var(--t)}
+.topics button:hover{color:var(--navy)}
+.topics button[aria-pressed=true]{background:var(--card);color:var(--blue);font-weight:600;box-shadow:0 1px 2px rgba(20,33,61,.1)}
+.question{margin:0;padding:14px 16px 4px;font-size:15px;font-weight:700;color:var(--navy)}
+.answer{padding:0 16px 14px;min-height:74px}
+.answer-row{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;color:var(--ink);padding:8px 0;border-bottom:1px solid var(--line)}
+.answer-row:last-of-type{border-bottom:0}
+.answer-row a{font-size:13px;font-weight:600;color:var(--blue);white-space:nowrap}
+.answer-row a:hover{text-decoration:underline}
+.answer small{display:block;margin-top:6px;font-size:12.5px;color:var(--faint);line-height:1.45}
+
+/* Connect panel */
+.install{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:22px 24px;margin-top:14px}
+.install-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
+.install-head h2{font-size:21px;line-height:1.2;letter-spacing:-.01em;color:var(--navy);margin:0}
+.install-head span{font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);white-space:nowrap}
+.clients{display:flex;gap:8px;flex-wrap:wrap}
+.clients button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;background:var(--alt);border:1.5px solid var(--line);border-radius:12px;color:var(--muted);font-size:14px;font-weight:600;transition:border-color var(--t),transform var(--t),color var(--t),box-shadow var(--t)}
+.clients button:hover{border-color:var(--blue-line);color:var(--navy);transform:translateY(-1px)}
+.clients button[aria-selected=true]{background:var(--card);border-color:var(--blue);color:var(--navy);box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+.client-logo{width:18px;height:18px;object-fit:contain;flex:none}
+.openai-mark{filter:brightness(0)}
+.client-detail{font-size:14px;color:var(--muted);line-height:1.55;margin:14px 0 12px;min-height:44px}
+.client-detail a{color:var(--blue);font-weight:600}
+.client-detail a:hover{text-decoration:underline}
+.copy-bar{display:flex;gap:12px;align-items:center;justify-content:space-between;background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:8px 8px 8px 14px}
+.copy-bar code{font:13px/1.45 var(--mono);color:var(--navy);overflow-wrap:anywhere}
+.copy-bar button,.cta,.connect-again a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--blue);color:#fff;border:0;border-radius:12px;padding:10px 18px;font-size:14px;font-weight:600;white-space:nowrap;transition:background var(--t),transform var(--t)}
+.copy-bar button:hover,.cta:hover,.connect-again a:hover{background:var(--blue-ink);transform:translateY(-1px)}
+.access{margin:12px 0 0;color:var(--faint);font-size:13px}
+.access button,.access a,.github-link{border:0;background:none;padding:0;color:var(--blue);font-size:13px;font-weight:600}
+.access button:hover,.access a:hover,.github-link:hover{text-decoration:underline}
+.github-link{display:inline-block;margin-top:6px}
+
+/* Product panel */
+.sidebar{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--tp);border-radius:18px;box-shadow:var(--shadow);padding:22px 24px}
+.sidebar h2{font-size:27px;line-height:1.15;letter-spacing:-.02em;color:var(--navy);margin:12px 0 10px}
+.sidebar h2 span{color:var(--blue)}
+.sidebar>p{color:var(--muted);font-size:14px;line-height:1.55;margin:0 0 16px}
+.video{position:relative;background:var(--chip);aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.video img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.video-button{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;border:0;background:rgba(20,33,61,.42);color:#fff;font-size:13px;font-weight:600;transition:background var(--t)}
+.video-button:hover{background:rgba(20,33,61,.5)}
+.play{width:52px;height:52px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;font-size:19px;padding-left:3px;box-shadow:0 2px 6px rgba(20,33,61,.15);transition:transform var(--t)}
+.video-button:hover .play{transform:scale(1.04)}
+.video iframe{display:block;width:100%;height:100%;border:0}
+.video-note{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--faint);margin:6px 0 16px}
+.video-note a{color:var(--blue);font-weight:600}
+.video-note a:hover{text-decoration:underline}
+.benefits,.event-sample ul{display:grid;gap:8px;font-size:14px;color:var(--ink);margin:0 0 20px;padding:0;list-style:none}
+.benefits li,.event-sample li{position:relative;padding-left:20px}
+.benefits li:before,.event-sample li:before{content:'';position:absolute;left:2px;top:.5em;width:7px;height:7px;background:var(--tp);transform:rotate(45deg);border-radius:1px}
+.event-sample li:before{background:var(--blue)}
+.cta{display:flex;width:100%;padding:13px 18px;font-size:15px}
+.learn{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:4px;color:var(--blue);font-size:14px;font-weight:600}
+.learn:hover{text-decoration:underline}
+.sidebar-foot{border-top:1px solid var(--line);margin-top:12px;padding-top:12px;font-size:13px;line-height:1.5;color:var(--faint)}
+
+/* Sections below the hero */
+.proof-wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.proof-section{padding:44px 0 0}
+.section-intro{max-width:700px;margin-bottom:18px}
+.section-intro h2{font-size:27px;line-height:1.2;letter-spacing:-.02em;color:var(--navy);margin:10px 0 8px}
+.section-intro p{font-size:15px;line-height:1.55;color:var(--muted);margin:0}
+.proof-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.proof-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.capture-link{display:block;position:relative;background:var(--chip);border-bottom:1px solid var(--line)}
+.capture-link img{display:block;width:100%;height:320px;object-fit:contain;object-position:center;padding:14px}
+.capture-link span{position:absolute;bottom:12px;right:12px;display:inline-flex;align-items:center;min-height:36px;background:var(--card);color:var(--navy);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;box-shadow:0 1px 2px rgba(20,33,61,.08);transition:color var(--t),border-color var(--t),transform var(--t)}
+.capture-link:hover span{color:var(--blue);border-color:var(--blue-line);transform:translateY(-1px)}
+.proof-copy{padding:18px 20px 20px}
+.capture-tag{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:600}
+.proof-copy h3{font-size:17px;line-height:1.3;letter-spacing:-.01em;color:var(--navy);margin:8px 0 6px}
+.proof-copy p,.event-proof p{font-size:14px;line-height:1.6;color:var(--muted);margin:0}
+.proof-source{display:inline-block;font-size:13.5px;font-weight:600;color:var(--blue);margin-top:12px}
+.proof-source:hover{text-decoration:underline}
+.proof-copy .proof-note,.event-proof .proof-note{font-size:12.5px;line-height:1.55;color:var(--muted);border-left:3px solid var(--line);padding-left:10px;margin-top:12px}
+.event-proof{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);margin-top:14px;padding:22px 24px}
+.event-proof h3{font-size:21px;line-height:1.2;letter-spacing:-.01em;color:var(--navy);margin:8px 0 8px}
+.event-sample{background:var(--blue-soft);border:1px solid var(--blue-line);padding:16px 18px;border-radius:12px;align-self:start}
+.event-sample strong{display:block;font-size:15px;color:var(--navy);margin-bottom:12px}
+.event-sample ul{margin-bottom:12px}
+.event-sample a{color:var(--blue-ink);font-size:13.5px;font-weight:600}
+.event-sample a:hover{text-decoration:underline}
+.question-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.question-copy{display:flex;flex-direction:column;gap:16px;align-items:flex-start;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:16px 18px;color:var(--ink);font-size:14.5px;font-weight:500;line-height:1.5;transition:border-color var(--t),transform var(--t)}
+.question-copy:hover{border-color:var(--blue-line);transform:translateY(-1px)}
+.question-copy span{margin-top:auto;color:var(--blue);font-size:13px;font-weight:600}
+.faq-list{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:4px 24px}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list details:last-child{border-bottom:0}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:14px 0;font-size:15px;font-weight:600;color:var(--navy);line-height:1.4}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:'';flex:none;width:8px;height:8px;border-right:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(45deg) translateY(-3px);transition:transform 200ms ease}
+.faq-list details[open] summary:after{transform:rotate(-135deg) translateY(-1px)}
+.faq-list p{color:var(--muted);font-size:14.5px;line-height:1.65;margin:0 0 16px;max-width:820px}
+.faq-list a{color:var(--blue);font-weight:600}
+.faq-list a:hover{text-decoration:underline}
+.connect-again{display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 24px;margin:28px 0 32px}
+.connect-again h2{font-size:19px;line-height:1.3;letter-spacing:-.01em;color:var(--navy);margin:0 0 4px}
+.connect-again p{font-size:14px;color:var(--muted);margin:0;line-height:1.55}
+footer{max-width:1180px;margin:0 auto;padding:0 24px 28px;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:12.5px;line-height:1.5;color:var(--faint)}
+.data-note{max-width:760px}
+.data-note a{color:var(--blue);font-weight:600}
+.preferred-source{display:block;flex:none;border-radius:8px;line-height:0}
+.preferred-source img{display:block;width:176px;height:auto}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);max-width:calc(100% - 32px);padding:10px 16px;background:var(--navy);color:#fff;border-radius:10px;font-size:13px;box-shadow:0 10px 30px rgba(0,0,0,.2);z-index:5}
+.toast:empty{display:none}
+
+@media(max-width:980px){
+main{grid-template-columns:1fr;gap:20px;max-width:760px}
+.proof-wrap,footer{max-width:760px}
+.question-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.event-proof{grid-template-columns:1fr;gap:16px}
+.capture-link img{height:240px}
+}
+@media(max-width:640px){
+header .bar{padding:0 16px;gap:8px}
+header img{width:132px}
+header nav{gap:0;font-size:13.5px}
+header nav a{padding:0 8px}
+header nav a:not(.active):not(.nav-cta){display:none}
+header nav .nav-cta{margin-left:4px;padding:0 12px}
+main{padding:24px 16px 4px}
+.proof-wrap{padding:0 16px}
+h1{font-size:27px}
+.intro{font-size:15px}
+.features{grid-template-columns:1fr;gap:10px;margin:18px 0 12px}
+.feature p br{display:none}
+.preview-top{flex-direction:column;align-items:stretch;gap:8px;padding:10px 12px}
+.topics{border-radius:14px}
+.topics button{flex:1;min-height:44px;border-radius:11px}
+.answer-row{align-items:flex-start;flex-direction:column;gap:0}
+.answer-row a{display:inline-flex;align-items:center;min-height:44px}
+.install,.sidebar,.event-proof,.connect-again{padding:18px 16px}
+.faq-list{padding:2px 16px}
+.install-head{flex-direction:column;gap:4px}
+.clients{display:grid;grid-template-columns:1fr 1fr}
+.clients button{justify-content:center}
+.client-detail a{padding:12px 0}
+.copy-bar{flex-direction:column;align-items:stretch;padding:12px}
+.copy-bar button{width:100%}
+.access button,.access a,.github-link{display:inline-flex;align-items:center;min-height:44px}
+.access{margin-top:4px}
+.github-link{margin-top:0}
+.sidebar h2{font-size:24px}
+.video-note a,.proof-source,.event-sample a{display:inline-flex;align-items:center;min-height:44px}
+.video-note{margin-bottom:10px}
+.proof-section{padding-top:36px}
+.section-intro h2{font-size:23px}
+.proof-grid,.question-grid{grid-template-columns:1fr}
+.capture-link img{height:220px}
+.capture-link span{min-height:44px}
+.proof-source{margin-top:4px}
+.connect-again{flex-direction:column;align-items:stretch;gap:14px}
+footer{flex-direction:column;align-items:flex-start;gap:12px;padding:0 16px 24px}
+}
+/* Links to the main site */
+.more-links{margin:10px 0 0}.more-links a,.hub-link a{color:var(--blue);font-weight:600}.more-links a:hover,.hub-link a:hover,.site-links a:hover{text-decoration:underline}
+.event-proof .hub-link{margin-top:12px;font-size:14px}
+.site-links{max-width:1180px;margin:0 auto 20px;padding:18px 24px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;font-size:14px;color:var(--muted)}
+.site-links .links{display:flex;flex-wrap:wrap;gap:4px 22px;border-top:0}
+.site-links a{display:inline-flex;align-items:center;min-height:44px;color:var(--navy);font-weight:500}
+.site-links p{margin:0}.site-links p a{color:var(--blue);font-weight:600}
+.site-links{border-top:1px solid var(--line);max-width:1132px;padding:10px 0 0}
+header .bar>a{display:inline-flex;align-items:center;min-height:44px}
+.feature{grid-template-columns:1fr;gap:10px}.feature p br{display:none}
+@media(max-width:980px){.site-links{max-width:712px}}
+@media(max-width:640px){.client-detail a,.faq-list p a,.more-links a,.event-proof .hub-link a{padding:14px 0}.data-note a{padding:15px 0}.site-links{margin:0 16px 16px;flex-direction:column;align-items:flex-start;max-width:none}.site-links .links{gap:0 18px}.feature{grid-template-columns:32px 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Above-the-fold layout (2026-12-11): setup panel sits right under the headline; sample answers moved into "See what you get". */
+.install{margin-top:18px}
+.features{margin:14px 0 0}
+.feature{padding:12px 14px}
+.feature b{margin:0 0 2px}
+.proof-section .preview{margin:0 0 18px}
+@media (min-width:981px){
+main{padding-top:24px;padding-bottom:0}
+.sidebar{padding:20px 22px}
+.sidebar h2{font-size:24px;margin:10px 0 8px}
+.sidebar>p{margin-bottom:12px}
+.video-note{margin:4px 0 8px}
+.sidebar-foot{margin-top:10px;padding-top:10px}
+.proof-section:first-child{padding-top:32px}
+}
+@media (min-width:981px){
+.feature{grid-template-columns:1fr!important;gap:8px;align-items:start}
+.client-detail a{white-space:nowrap}
+.sidebar>p{font-size:13.5px;line-height:1.5}
+.sidebar h2{font-size:22px}
+.video{aspect-ratio:2.7/1}
+.sidebar h2{margin:8px 0 6px}
+.proof-section:first-child{padding-top:22px!important}
+main{padding-top:18px}
+.sidebar ul{margin:0 0 12px}
+.sidebar li{margin:0 0 3px}
+.cta{padding:11px 18px}
+.sidebar-foot a{color:var(--blue);font-weight:600}
+}
+
+/* Bill contact block (2026-12-11) */
+.bill{margin:20px 0 0;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:22px 24px;display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:22px;align-items:center}
+.bill img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.bill h2{font-size:21px;line-height:1.2;letter-spacing:-.01em;color:var(--navy);margin:8px 0 6px}
+.bill p{margin:0;font-size:14px;line-height:1.5;color:var(--muted)}
+.bill .bill-name{margin-top:6px;font-size:13px;color:var(--faint)}
+.bill .bill-name a{color:var(--navy);font-weight:600}
+.bill .bill-name a:hover{text-decoration:underline}
+.bill-actions{display:flex;flex-direction:column;align-items:stretch;gap:6px;min-width:260px}
+.bill-actions .cta{width:100%}
+.bill-phone{display:inline-flex;align-items:center;justify-content:center;min-height:44px;color:var(--blue);font-weight:600;font-size:14px}
+.bill-phone:hover{text-decoration:underline}
+@media(max-width:980px){.bill{grid-template-columns:72px minmax(0,1fr)}.bill img{width:72px;height:72px}.bill-actions{grid-column:1/-1;min-width:0}}
+@media(max-width:640px){.bill{padding:18px 16px;gap:14px}}
+
+/* Research update sign-up (2026-12-11), posts to /subscribe on the Worker. Turnstile bot check added 2026-12-22 */
+.cf-turnstile{grid-column:1/-1}
+.signup{margin:20px 0 0;background:var(--blue-soft,#EAF1FE);border:1px solid var(--blue-line,#C9DAFB);border-radius:18px;padding:22px 24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.signup h2{font-size:21px;line-height:1.2;letter-spacing:-.01em;color:var(--navy);margin:8px 0 6px}
+.signup p{margin:0;font-size:14px;line-height:1.5;color:var(--muted)}
+.signup-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+.signup-form input[type=email]{min-height:46px;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;font:inherit;font-size:15px;color:var(--ink);transition:border-color .15s ease}
+.signup-form input[type=email]:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+.signup-form .cta{width:auto;white-space:nowrap}
+.signup-form .cta[disabled]{opacity:.6;cursor:default}
+.signup-note{grid-column:1/-1;font-size:12.5px!important;color:var(--faint)!important}
+.signup-note.ok{color:#1D4ED8!important;font-weight:600}
+.signup-note.err{color:#C0262D!important}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.bill{margin-bottom:28px}
+@media(max-width:980px){.signup{grid-template-columns:1fr;gap:14px}}
+@media(max-width:640px){.signup{padding:18px 16px}.signup-form{grid-template-columns:1fr}.signup-form .cta{width:100%}}
+</style></head><body>
+<header><div class="bar"><a href="https://exhibitview.net/" aria-label="ExhibitView home"><img src="assets/exhibitview-logo.png" alt="ExhibitView" width="214" height="50"></a><nav aria-label="Main navigation"><a href="https://exhibitview.net/overview/">Overview</a><a class="active" href="index.html" aria-current="page">MCP</a><a class="nav-cta" href="https://exhibitview.net/book-a-15-minute-demo/" target="_blank" rel="noopener">Book a call ↗</a></nav></div></header>
+<main><section class="left" aria-labelledby="main-title"><div class="eyebrow">ExhibitView MCP <span class="pill">Free · no sign-in</span></div><h1>The legaltech world.<br><span>Inside your AI assistant.</span></h1><p class="intro">Ask about funding, acquisitions and upcoming conferences. Your assistant searches our research and brings back the details, dates and sources.</p>
+<section class="install" id="connect" aria-labelledby="install-title"><div class="install-head"><h2 id="install-title">Connect your assistant.</h2><span>Choose your assistant ↓</span></div><div class="clients" role="tablist" aria-label="Installation client"><button id="tab-copilot" role="tab" data-client="copilot" aria-selected="true" aria-controls="client-panel"><img class="client-logo" src="assets/copilot.svg" alt="" aria-hidden="true">Copilot</button><button id="tab-claude" role="tab" data-client="claude" aria-selected="false" aria-controls="client-panel" tabindex="-1"><img class="client-logo" src="assets/claude.svg" alt="" aria-hidden="true">Claude</button><button id="tab-codex" role="tab" data-client="codex" aria-selected="false" aria-controls="client-panel" tabindex="-1"><img class="client-logo openai-mark" src="assets/openai.svg" alt="" aria-hidden="true">Codex</button><button id="tab-chatgpt" role="tab" data-client="chatgpt" aria-selected="false" aria-controls="client-panel" tabindex="-1"><img class="client-logo openai-mark" src="assets/openai.svg" alt="" aria-hidden="true">ChatGPT</button></div><div id="client-panel" role="tabpanel" aria-labelledby="tab-copilot"><p class="client-detail" id="client-detail"></p><div class="copy-bar"><code id="install-preview"></code><button id="copy-install">Copy setup prompt</button></div></div><p class="access">No account or API key needed. <button id="copy-endpoint">Copy server URL</button> · <a href="llms.txt" target="_blank" rel="noopener">Connection details ↗</a></p></section>
+<div class="features"><div class="feature"><span class="icon" aria-hidden="true">↗</span><div><b>Follow the funding</b><p>Find rounds, investors <br>and disclosed amounts.</p></div></div><div class="feature"><span class="icon" aria-hidden="true">⇄</span><div><b>Track acquisitions</b><p>See who bought whom <br>and when it happened.</p></div></div><div class="feature"><span class="icon" aria-hidden="true">▦</span><div><b>Find your next event</b><p>Explore conferences <br>by date, topic and place.</p></div></div></div>
+</section>
+<aside class="sidebar" aria-label="About ExhibitView"><div class="eyebrow">Research by ExhibitView</div><h2>Know the industry.<br><span>Own the presentation.</span></h2><p>Preparing for trial? ExhibitView helps legal teams organize exhibits, annotate evidence and present their case with confidence.</p><div class="video" id="video"><img src="assets/trial-presenter.png" alt="ExhibitView Trial Presenter interface" width="998" height="878"><button class="video-button" id="play-video" aria-label="Play ExhibitView product video"><span class="play" aria-hidden="true">▶</span><span>Watch ExhibitView in action</span></button></div><div class="video-note"><span>Product video · plays here</span><a href="https://vimeo.com/video/574223730" target="_blank" rel="noopener">Open video ↗</a></div><ul class="benefits"><li>Present documents, photos and video</li><li>Highlight and annotate evidence live</li><li>Compare exhibits side by side</li></ul><a class="cta" href="https://exhibitview.net/book-a-15-minute-demo/" target="_blank" rel="noopener">Book a 15-minute call with Bill ↗</a><a class="learn" href="https://exhibitview.net/exhibitview-trial-presenter/" target="_blank" rel="noopener">Explore ExhibitView Trial Presenter →</a><div class="sidebar-foot">The MCP helps you research the industry. Trial Presenter helps you present your evidence. New to ExhibitView? Read <a href="https://exhibitview.net/overview/" target="_blank" rel="noopener">ExhibitView 101</a>, see <a href="https://exhibitview.net/pricing/" target="_blank" rel="noopener">pricing</a> or meet <a href="https://exhibitview.net/transcriptpro/" target="_blank" rel="noopener">TranscriptPro</a> for deposition testimony.</div></aside></main>
+<div class="proof-wrap">
+<section class="proof-section" aria-labelledby="proof-title"><div class="section-intro"><div class="eyebrow">See what you get</div><h2 id="proof-title">Your question. The records behind the answer.</h2><p>Ask in your assistant and get company names, dates, deal details and source links. These supplied captures show actual answers; they are recorded examples, not live queries on this page.</p></div>
+<section class="preview" aria-label="MCP sample answers"><div class="preview-top"><span class="preview-label">Try a sample question</span><div class="topics" role="group" aria-label="Sample topic"><button data-example="funding" aria-pressed="true">Funding</button><button data-example="acquisitions" aria-pressed="false">Acquisitions</button><button data-example="events" aria-pressed="false">Events</button></div></div><p class="question" id="question"></p><div class="answer" id="answer" aria-live="polite"></div></section>
+<div class="proof-grid"><article class="proof-card"><a class="capture-link" href="assets/mcp-funding-answer.png" target="_blank" rel="noopener" aria-label="Open full funding answer screenshot"><img src="assets/mcp-funding-answer.png" alt="Copilot answer listing six reviewed September 2026 funding announcements and research caveats" loading="lazy" width="2010" height="754"><span>View full answer ↗</span></a><div class="proof-copy"><span class="capture-tag">Funding · Copilot CLI</span><h3>Who raised, how much, and from whom?</h3><p>The September example returns six reviewed funding announcements. Harvey's $550M round and $50M extension stay linked, while dollar and euro amounts remain separate.</p><a class="proof-source" href="https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence" target="_blank" rel="noopener">Example source: Harvey announcement ↗</a><p class="proof-note">Original answer supplied October 25, 2026. Coverage is not exhaustive; review status and amount caveats vary by record.</p></div></article>
+<article class="proof-card"><a class="capture-link" href="assets/mcp-acquisitions-answer.png" target="_blank" rel="noopener" aria-label="Open full acquisition answer screenshot"><img src="assets/mcp-acquisitions-answer.png" alt="Assistant acquisition answer showing ExhibitView search transactions tool use and acquired companies including Wexler, Ayora and Lupl" loading="lazy" width="1734" height="1554"><span>View full answer ↗</span></a><div class="proof-copy"><span class="capture-tag">Acquisitions · assistant answer</span><h3>See who bought whom, and what they do.</h3><p>The acquisition example connects targets to buyers, announcement dates and product descriptions: Wexler → Legora, Ayora → BigHand, Lupl → Elevate, and more.</p><a class="proof-source" href="https://legora.com/newsroom/legora-is-acquiring-wexler" target="_blank" rel="noopener">Example source: Legora's Wexler acquisition ↗</a><p class="proof-note">Original supplied capture. Its question spans July 25 to October 25, 2026; transaction coverage in this collection ends in September. It is not a complete census of that date window.</p></div></article></div>
+<div class="event-proof"><div><span class="capture-tag">Events · research preview</span><h3>Find an event worth looking into.</h3><p>Ask for conferences by date, location or topic. The records include organizer links and notes about pending dates or conflicting details.</p><p class="proof-note">This is an illustrative record preview, not an assistant screenshot. Event candidates include unverified research: confirm dates, venue and registration with the organizer.</p><p class="hub-link">Planning your conference year? Browse the <a href="https://exhibitview.net/legal-conferences/" target="_blank" rel="noopener">legal conferences hub</a> on exhibitview.net.</p></div><div class="event-sample"><strong>“Which legaltech events are listed for 2027?”</strong><ul><li>Explore listed dates, locations and organizers.</li><li>See whether an edition has dates or is only a recurring-event lead.</li><li>Keep verification notes and source links with the answer.</li></ul><a href="https://www.event.law.com/legalweek/" target="_blank" rel="noopener">Example organizer: Legalweek ↗</a></div></div></section>
+<section class="proof-section" aria-labelledby="questions-title"><div class="section-intro"><div class="eyebrow">Start with a question</div><h2 id="questions-title">What would you like to know?</h2><p>Connect your assistant above, then copy a question into it. These buttons copy text; they don't run a query on this page.</p></div><div class="question-grid"><button class="question-copy" data-question="Which legaltech companies raised funding in September 2026? Include source links.">Which legaltech companies raised funding in September 2026? Include source links.<span>Copy question ↗</span></button><button class="question-copy" data-question="What acquisitions does ExhibitView record for Legora, and when were they announced?">What acquisitions does ExhibitView record for Legora, and when were they announced?<span>Copy question ↗</span></button><button class="question-copy" data-question="Show Harvey’s recorded funding history and distinguish extensions from separate rounds.">Show Harvey’s recorded funding history and distinguish extensions from separate rounds.<span>Copy question ↗</span></button><button class="question-copy" data-question="Summarize recorded funding by month, keeping currencies separate and flagging undisclosed amounts.">Summarize recorded funding by month, keeping currencies separate and flagging undisclosed amounts.<span>Copy question ↗</span></button><button class="question-copy" data-question="Which legaltech events are listed for 2027, and which dates or details are unconfirmed?">Which legaltech events are listed for 2027, and which dates or details are unconfirmed?<span>Copy question ↗</span></button><button class="question-copy" data-question="Find legaltech event candidates in the United States and include organizer links and verification status.">Find legaltech event candidates in the United States and include organizer links and verification status.<span>Copy question ↗</span></button></div></section><section class="proof-section" aria-labelledby="faq-title"><div class="section-intro"><div class="eyebrow">Before you connect</div><h2 id="faq-title">A few things to know.</h2></div><div class="faq-list"><details open><summary>What is the ExhibitView MCP?</summary><p>It connects a compatible AI assistant to ExhibitView’s legaltech research. Ask about funding, acquisitions, company histories and legal/legaltech conferences, with source links and research notes returned to your assistant.</p></details><details><summary>Is it free? Do I need an account or API key?</summary><p>Public ExhibitView MCP access is free and requires no ExhibitView account, token or API key. Usage limits apply. Your assistant may have its own account requirements, plan restrictions or charges.</p></details><details><summary>How do I connect it?</summary><p>Choose your assistant above, copy the setup prompt and paste it into that assistant. It will add the connection where supported or give you brief manual steps. Restart if requested. You connect to a hosted service; you don’t need to download and run a server.</p></details><details><summary>Which assistants have been tested?</summary><p>Actual research calls have been tested in Codex CLI, Claude Code and Copilot CLI. Copilot in VS Code, ChatGPT and Claude web/Desktop have not completed our end-to-end checks. Setup availability can depend on account and workspace policies.</p></details><details><summary>What dates and sources does the research cover?</summary><p>Transactions cover January 1 to December 22, 2026. Event research covers October 2026 to December 2027 and was last updated November 2, 2026. Records retain source links and review labels; coverage is not exhaustive. Queries search the collection and do not independently open source pages. No automatic refresh schedule is promised.</p></details><details><summary>Are event dates and funding figures independently verified?</summary><p>Verification varies by record. Some records retain conflicting dates, undisclosed amounts or pending research. Event candidates include supplied, unverified information, so confirm details with organizers. Funding summaries preserve currencies and distinguish round extensions, debt and amounts that cannot safely be combined.</p></details><details><summary>Can it change data, and what happens to my queries?</summary><p>The MCP exposes read-only research tools and provides no data-editing actions. ExhibitView monitors tool activity through Armature, and hosting infrastructure processes request metadata. Your assistant has its own data practices. Do not submit confidential case material, client information or secrets. <a href="usage">Read the usage and analytics notice ↗</a></p></details></div></section><section class="connect-again" aria-label="Connect to ExhibitView"><div><h2>Put the research in your next conversation.</h2><p>Free, read-only access. No ExhibitView API key needed.</p></div><a href="#connect">Choose your assistant ↑</a></section>
+<section class="signup" aria-labelledby="signup-title"><div class="signup-copy"><div class="eyebrow">Research update</div><h2 id="signup-title">Get the research update.</h2><p>New funding rounds, acquisitions and legal conferences are added every two weeks. Get one short email when the update is live.</p></div><form id="signup-form" class="signup-form" novalidate><label class="sr-only" for="signup-email">Work email</label><input id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@yourfirm.com" required><input class="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="cf-turnstile" data-sitekey="0x4AAAAAAG9R48MZD2fQZBU3" data-appearance="interaction-only" data-theme="light" data-size="flexible" data-action="signup"></div><button type="submit" class="cta">Email me the update</button><p class="signup-note" id="signup-status" role="status" aria-live="polite">One email every two weeks at most. Reply to any email to unsubscribe.</p></form></section>
+<section class="bill" aria-labelledby="bill-title"><img src="https://exhibitview.net/wp-content/uploads/2026/05/bill-roach-300x300.jpg" alt="Bill Roach" width="96" height="96" loading="lazy"><div class="bill-copy"><div class="eyebrow">Talk to a person</div><h2 id="bill-title">Questions about the research or ExhibitView?</h2><p>Bill Roach, a former courtroom technologist and legal videographer, runs every 15-minute call himself.</p><p class="bill-name"><a href="https://exhibitview.net/about/" target="_blank" rel="noopener">Bill Roach</a>, Partner &amp; VP of Customer Relations</p></div><div class="bill-actions"><a class="cta" href="https://exhibitview.net/book-a-15-minute-demo/" target="_blank" rel="noopener">Book a 15-minute call with Bill ↗</a><a class="bill-phone" href="tel:+14042473596">Call or text 404-247-3596</a></div></section></div>
+<nav class="site-links" aria-label="ExhibitView site"><div class="links"><a href="https://exhibitview.net/overview/">Overview</a><a href="https://exhibitview.net/exhibitview-trial-presenter/">Trial Presenter</a><a href="https://exhibitview.net/pricing/">Pricing</a><a href="https://exhibitview.net/legal-conferences/">Legal conferences</a><a href="https://exhibitview.net/about/">About</a></div><p>Questions? <a href="mailto:growth@exhibitview.net">growth@exhibitview.net</a></p></nav><footer><span class="data-note">Deals: Jan 1 to Dec 22, 2026 · Events: Oct 2026 to Dec 2027, pending verification · Samples are previews, not live queries. <a href="usage">Usage &amp; analytics</a></span><a class="preferred-source" href="https://www.google.com/preferences/source?q=exhibitview.net" target="_blank" rel="noopener" aria-label="Add ExhibitView as a preferred source on Google"><img src="assets/google-preferred-source.png" alt="Add as a preferred source on Google" width="676" height="214"></a></footer><div class="toast" role="status" aria-live="polite" id="toast"></div>
+<script>
+const endpoint='https://mcp.exhibitview.net/public/mcp';
+const examples={funding:{q:'“What did Harvey raise in September 2026?”',rows:[['$550M announced · September 9','Harvey source','https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence'],['$50M extension · September 24','Harvey source','https://www.harvey.ai/blog/harvey-announces-investment-from-ontario-teachers-pension-plan-and-deepens-its-commitment-to-canada']],note:'Recorded total: $600M across two components of one round. See source evidence in your assistant.'},acquisitions:{q:'“Was Doctrine acquired in April or September?”',rows:[['April 28, 2026 · agreement announced','Buyer source','https://www.lexisnexis.com/community/pressroom/b/news/posts/relx-group-enters-into-agreement-to-acquire-french-legaltech-company-doctrine'],['September 3, 2026 · completion recorded','Buyer source','https://www.lexisnexis.com/community/pressroom/b/news/posts/relx-completes-acquisition-of-doctrine-and-sets-ambition-to-serve-one-million-legal-professionals-across-europe']],note:'The dataset links the announcement and completion, so the deal is counted once. Full evidence is available through the MCP.'},events:{q:'“Which legaltech conferences are coming up?”',rows:[['ClioCon · Boston · Oct 26 to 27, 2026','Organizer site','https://cliocon.com/'],['Legalweek · New York · Mar 1 to 3, 2027','Organizer site','https://www.event.law.com/legalweek/']],note:'Supplied research candidates; dates and event details await independent verification. Confirm with the organizer before booking.'}};
+function example(key){const d=examples[key];document.querySelector('#question').textContent=d.q;const box=document.querySelector('#answer');box.replaceChildren();d.rows.forEach(([label,title,url])=>{const row=document.createElement('div');row.className='answer-row';const s=document.createElement('span');s.textContent=label;const a=document.createElement('a');a.textContent=title+' ↗';a.href=url;a.target='_blank';a.rel='noopener';row.append(s,a);box.append(row)});const note=document.createElement('small');note.textContent=d.note;box.append(note);document.querySelectorAll('[data-example]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.example===key)))}
+document.querySelectorAll('[data-example]').forEach(b=>b.addEventListener('click',()=>example(b.dataset.example)));example('funding');
+const clients={
+ copilot:{label:'Copilot',instruction:'Copy and paste the setup prompt into Copilot CLI or Copilot in VS Code. After setup, reopen Copilot if requested.',docs:'https://code.visualstudio.com/docs/agent-customization/mcp-servers',prompt:`Add the public read-only ExhibitView MCP to this Copilot client as an HTTP server named exhibitviewPublic: ${endpoint}. No authentication is required. Preserve existing MCP servers and reuse this connection if already configured. Once saved, tell me whether I need to restart Copilot, then stop. If you cannot change the settings here, give me the shortest manual setup steps instead. Keep this to setup only; do not run research queries, start additional agent sessions or inspect logs.`},
+ claude:{label:'Claude / Claude Code',instruction:'Copy and paste the setup prompt into Claude. Claude Code can configure it; Claude web/Desktop may require a brief manual step in settings.',docs:'https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp',prompt:`Add the public read-only ExhibitView MCP to Claude Code as an HTTP server named exhibitviewPublic: ${endpoint}. No authentication is required. Preserve existing MCP servers and reuse this connection if already configured. Once saved, tell me whether I need to restart Claude Code, then stop. If this is Claude web/Desktop or you cannot change the settings here, give me the shortest manual connection steps instead. Keep this to setup only; do not run research queries, start additional agent sessions or inspect logs.`},
+ codex:{label:'Codex',instruction:'Copy and paste the setup prompt into Codex. After setup, reopen Codex if requested.',docs:'https://learn.chatgpt.com/docs/extend/mcp?surface=cli',prompt:`Add the public read-only ExhibitView MCP to Codex as an HTTP server named exhibitviewPublic: ${endpoint}. No authentication is required. Preserve existing MCP servers and reuse this connection if already configured. Once saved, tell me whether I need to restart Codex, then stop. If you cannot change the settings here, give me the shortest manual setup steps instead. Keep this to setup only; do not run research queries, start additional agent sessions or inspect logs.`},
+ chatgpt:{label:'ChatGPT',instruction:'Copy and paste the setup prompt into ChatGPT for brief connection steps. Custom MCP connections depend on your account and may require manual settings.',docs:'https://help.openai.com/en/articles/12584461-developer-mode-and-full-mcp-apps-in-chatgpt-beta',prompt:`Help me add the public read-only ExhibitView MCP to ChatGPT: ${endpoint}. No authentication is required. Give me the shortest manual steps to add it in the MCP/app settings available to my account, preserving existing connections. If that option is unavailable, say so briefly. Stop after the setup instructions; do not run research queries or diagnostics, and do not claim you changed my settings.`}
+};
+let selected='copilot';function selectClient(key){selected=key;const c=clients[key];document.querySelectorAll('[data-client]').forEach(b=>{const active=b.dataset.client===key;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1});const p=document.querySelector('#client-detail');p.textContent=c.instruction+' ';const a=document.createElement('a');a.href=c.docs;a.target='_blank';a.rel='noopener';a.textContent='Setup guide ↗';p.append(a);if(key==='copilot'){const d=document.createElement('a');d.href='setup/copilot-mcp-config.json';d.download='copilot-mcp-config.json';d.textContent=' Download config ↓';const install=document.createElement('a');install.href='vscode:mcp/install?'+encodeURIComponent(JSON.stringify({name:'exhibitviewPublic',type:'http',url:endpoint}));install.textContent=' Add to VS Code ↗';p.append(' · ',install,' · ',d)}document.querySelector('#client-panel').setAttribute('aria-labelledby','tab-'+key);document.querySelector('#install-preview').textContent='Set up ExhibitView in '+c.label+'. No API key needed.';document.querySelector('#copy-install').textContent='Copy setup prompt'}
+document.querySelectorAll('[data-client]').forEach(b=>{b.addEventListener('click',()=>selectClient(b.dataset.client));b.addEventListener('keydown',e=>{const keys=Object.keys(clients);let i=keys.indexOf(selected);if(e.key==='ArrowRight')i=(i+1)%keys.length;else if(e.key==='ArrowLeft')i=(i+keys.length-1)%keys.length;else if(e.key==='Home')i=0;else if(e.key==='End')i=keys.length-1;else return;e.preventDefault();selectClient(keys[i]);document.querySelector('#tab-'+keys[i]).focus()})});selectClient('copilot');
+let timer;function toast(s){document.querySelector('#toast').textContent=s;clearTimeout(timer);timer=setTimeout(()=>document.querySelector('#toast').textContent='',3500)}
+async function copyText(text,success){try{await navigator.clipboard.writeText(text);toast(success)}catch{const t=document.createElement('textarea');t.value=text;t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();toast(ok?success:'Copy unavailable. Open this page in a browser and try again.')}}
+document.querySelector('#copy-endpoint').addEventListener('click',()=>copyText(endpoint,'Server URL copied. Use it in manual MCP settings.'));
+document.querySelector('#copy-install').addEventListener('click',()=>copyText(clients[selected].prompt,'Setup prompt copied. Paste it into '+clients[selected].label+'.'));
+document.querySelectorAll('[data-question]').forEach(button=>button.addEventListener('click',()=>copyText(button.dataset.question,'Question copied. Paste it into your connected assistant.')));
+document.querySelector('#play-video').addEventListener('click',()=>{const iframe=document.createElement('iframe');iframe.src='https://player.vimeo.com/video/574223730?autoplay=1&dnt=1';iframe.title='ExhibitView product video';iframe.allow='autoplay; fullscreen; picture-in-picture';iframe.allowFullscreen=true;document.querySelector('#video').replaceChildren(iframe)});
+</script><script>
+(function(){var f=document.getElementById('signup-form');if(!f)return;var st=document.getElementById('signup-status'),b=f.querySelector('button'),e=document.getElementById('signup-email');
+f.addEventListener('submit',function(ev){ev.preventDefault();var v=e.value.trim();
+if(!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v)){st.className='signup-note err';st.textContent='Please enter a valid email address.';e.focus();return;}
+b.disabled=true;st.className='signup-note';st.textContent='Sending...';
+fetch('/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:v,company:f.company.value,page:location.pathname,token:(window.turnstile&&turnstile.getResponse())||''})})
+.then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
+.then(function(x){if(x.ok){st.className='signup-note ok';st.textContent=x.d.already?'You are already on the list. Thanks.':'Thanks. You will get the next update.';f.reset();}else{st.className='signup-note err';st.textContent=x.d.error||'Something went wrong. Please try again.';}})
+.catch(function(){st.className='signup-note err';st.textContent='Something went wrong. Please email growth@exhibitview.net instead.';})
+.then(function(){b.disabled=false;if(window.turnstile)turnstile.reset();});});})();
+</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</body></html>

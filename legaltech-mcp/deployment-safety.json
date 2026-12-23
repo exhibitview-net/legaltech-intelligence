@@ -1,0 +1,26 @@
+{
+  "projectId": "prj_ZzRDfTgLZw0nSGapF5e5lgJ3pjAV",
+  "teamId": "team_rDiuOqJEImNzq4BFOxeE1PUb",
+  "projectName": "exhibitview-intelligence",
+  "canonicalSource": "legaltech-mcp",
+  "ownedDomain": "exhibitview-intelligence.vercel.app",
+  "customDomains": [],
+  "existingDeploymentBeforeFirstRelease": null,
+  "microfrontends": false,
+  "protectedRoutes": [
+    "/",
+    "/health",
+    "/mcp",
+    "/public/mcp"
+  ],
+  "releaseRule": "Stage production with --skip-domain; verify the exact staged URL with verify-remote.ts; promote only that verified build. Never relink this folder to another project.",
+  "previousHealthyDeployment": {
+    "id": "dpl_BF41ezepRGPmapfZua5vdFkkdegu",
+    "url": "https://exhibitview-intelligence-obf556zj7-exhibitview.vercel.app"
+  },
+  "currentHealthyDeployment": {
+    "id": "dpl_6kyGeKNhDg5DAr2WyRyoB5NFJwFz",
+    "url": "https://exhibitview-intelligence-6m3hzi6a4-exhibitview.vercel.app",
+    "verifiedAt": "2026-10-25T08:10:06.882021+00:00"
+  }
+}
