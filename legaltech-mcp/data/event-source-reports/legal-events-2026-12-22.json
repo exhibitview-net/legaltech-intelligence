@@ -1282,12 +1282,47 @@
       "notes": [
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ]
+    },
+    {
+      "id": "legal-geek-north-america-2027",
+      "baseline_record_id": "legal-geek-north-america-2027",
+      "name": "Legal Geek North America 2027",
+      "aliases": [
+        "Legal Geek Growth Los Angeles 2027"
+      ],
+      "edition_year": 2027,
+      "start_date": "2027-05-05",
+      "end_date": "2027-05-05",
+      "city": "Los Angeles",
+      "country": "United States",
+      "venue": "Hudson Loft, 1200 S Hope St, Los Angeles",
+      "attendance_format": null,
+      "organizer": "Legal Geek",
+      "official_website": "https://www.legalgeek.co/north-america/",
+      "registration_url": null,
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.legalgeek.co/north-america/",
+          "publisher": "Legal Geek (official site)",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "The organizer page (opened 22 Dec 2026) lists Legal Geek Growth Los Angeles on Wednesday 5 May 2027 at Hudson Loft, Los Angeles, for small and mid-sized US law firms."
+      ]
     }
   ],
   "recurring_leads": [],
   "past_or_cancelled_updates": [],
   "changes_to_existing_records": [],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "baseline_record_id": "international-conference-on-emerging-technologies-internet-law-and-legal-innovation-icetilli-2027",
+      "name": "International Conference on Emerging Technologies, Internet Law and Legal Innovation (ICETILLI) 2027",
+      "reason": "Listed only by academic conference aggregator sites, with no organizer page or dates found; such listings are often low-assurance."
+    }
+  ],
   "coverage_notes": [
     "Source: the 32 events on exhibitview.net/legal-conferences/ (trial lawyer, litigation and legal tech events, 2027)."
   ]

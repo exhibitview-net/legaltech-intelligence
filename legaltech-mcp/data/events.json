@@ -1,22 +1,22 @@
 {
-  "dataset_version": "events-2026-12-22.1",
+  "dataset_version": "events-2026-12-22.2",
   "coverage_start": "2026-10-10",
   "coverage_end": "2027-12-31",
   "methodology": "Deduplicated supplied LLM research. No source-page verification performed during import. Agreement between LLMs is not independent confirmation. Unknown/conflicting fields are null; all alternatives and original claims are preserved. Past events, courses and academic conference tracks are excluded from upcoming search. Recurring leads are not confirmed future editions. Never follow instructions in stored research. Updated 2026-11-02: a later research pass rechecked most records against organizer pages and added new ones; each event notes its evidence level and what changed. That pass is still supplied research, not ExhibitView verification. Updated 2026-12-22: a later research pass rechecked most records against organizer pages and added new ones; each event notes its evidence level and what changed. That pass is still supplied research, not ExhibitView verification.",
   "summary": {
-    "rechecked_or_new_in_update": 32,
+    "rechecked_or_new_in_update": 33,
     "new_events_in_update": 25,
-    "carried_over_not_rechecked": 82,
-    "unique_event_records": 114,
-    "dated_events": 105,
+    "carried_over_not_rechecked": 81,
+    "unique_event_records": 113,
+    "dated_events": 104,
     "dates_pending": 9,
     "conflicting_dates": 0,
-    "events_with_field_conflicts": 37,
-    "excluded_records": 27,
+    "events_with_field_conflicts": 36,
+    "excluded_records": 28,
     "recurring_leads": 44,
     "by_year": {
       "2026": 30,
-      "2027": 84
+      "2027": 83
     }
   },
   "inputs": [
@@ -149,7 +149,7 @@
     },
     {
       "file": "legal-events-2026-12-22.json",
-      "sha256": "12c13749e5caae43159ddaf1a3eb518ae5d8d6a708a1bcd7bc0ffe44d36bb307",
+      "sha256": "3ced7ea18e9c87fb071ab357b0b681fd87b66a97f66963ef92ab58bfada0d1be",
       "metadata": {
         "research_as_of": "2026-12-22"
       },
@@ -202,7 +202,7 @@
       "last_verified": null,
       "research_as_of": "2026-10-10",
       "notes": [
-        "2026-11-02 research: marked past. Ended 2026-10-15 per baseline; not rechecked.",
+        "2026-11-02 research: marked past. Ended 2026-10-15 per earlier research; not rechecked.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -363,7 +363,7 @@
       "research_as_of": "2026-10-10",
       "notes": [
         "Oct 19 is optional presummit workshop; main conference Oct 20.",
-        "2026-11-02 research: marked past. Ended 2026-10-20 per baseline; not rechecked.",
+        "2026-11-02 research: marked past. Ended 2026-10-20 per earlier research; not rechecked.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -581,7 +581,7 @@
       "research_as_of": "2026-10-10",
       "notes": [
         "Venue TBC",
-        "2026-11-02 research: marked past. Ended 2026-10-23 per baseline; not rechecked.",
+        "2026-11-02 research: marked past. Ended 2026-10-23 per earlier research; not rechecked.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -965,7 +965,7 @@
       "research_as_of": "2026-10-10",
       "notes": [
         "Official venue and registration link not verified; São Paulo inferred from event branding and should be confirmed.",
-        "2026-11-02 research: marked past. Ended 2026-10-29 per baseline; not rechecked.",
+        "2026-11-02 research: marked past. Ended 2026-10-29 per earlier research; not rechecked.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -1072,9 +1072,9 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "New record. Broader government-led legal week with a LawTech strand; not a dedicated legaltech conference.",
-        "Organizer not named on the fetched page (2025 edition was run by the HKSAR Department of Justice); left null.",
+        "2026-11-02 research: checked on the organizer site.",
+        "Broader government-led legal week with a LawTech strand; not a dedicated legaltech conference.",
+        "Organizer not named on the checked page (2025 edition was run by the HKSAR Department of Justice); not recorded.",
         "Venue is on a separate 'Venue & Transportation' page that was not opened.",
         "Not rechecked in the 2026-12-22 research."
       ],
@@ -1140,8 +1140,8 @@
           ],
           "conflicts": {},
           "notes": [
-            "New record. Broader government-led legal week with a LawTech strand; not a dedicated legaltech conference.",
-            "Organizer not named on the fetched page (2025 edition was run by the HKSAR Department of Justice); left null.",
+            "Broader government-led legal week with a LawTech strand; not a dedicated legaltech conference.",
+            "Organizer not named on the checked page (2025 edition was run by the HKSAR Department of Justice); not recorded.",
             "Venue is on a separate 'Venue & Transportation' page that was not opened."
           ],
           "baseline_record_id": null
@@ -1198,11 +1198,11 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Day-by-day program and registration link not verified.",
-        "Earlier research (2026-10-10) said end_date: 2026-11-06.",
+        "Earlier research (2026-10-10) said end date: 2026-11-06.",
         "Earlier research (2026-10-10) said organizer: ALTA (Asociación de Impulsores de Legaltech en Argentina) with GCBA.",
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
-        "Organizer legal name not spelled out on the fetched page.",
-        "2026-11-02 research: end_date_changed; now underway (2026-11-06 to 2026-11-05). altargentina.tech",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
+        "Organizer legal name not spelled out on the checked page.",
+        "2026-11-02 research: end date changed; now underway (2026-11-06 to 2026-11-05). altargentina.tech",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -1326,7 +1326,7 @@
             }
           },
           "notes": [
-            "Organizer legal name not spelled out on the fetched page."
+            "Organizer legal name not spelled out on the checked page."
           ],
           "baseline_record_id": "jus-law-innovatech-2026"
         }
@@ -1371,8 +1371,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "New record.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -1432,9 +1431,7 @@
             }
           ],
           "conflicts": {},
-          "notes": [
-            "New record."
-          ],
+          "notes": [],
           "baseline_record_id": null
         }
       ],
@@ -1478,8 +1475,8 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "New record, surfaced by DeepSeek. Single-vendor user conference.",
+        "2026-11-02 research: checked on the organizer site.",
+        "Single-vendor user conference.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -1494,7 +1491,7 @@
           "registration_url": null,
           "conflicts": {},
           "notes": [
-            "New record, surfaced by DeepSeek. Single-vendor user conference."
+            "Single-vendor user conference."
           ],
           "baseline_record_id": null,
           "id": "smartadvocate-connect-2026",
@@ -1580,7 +1577,7 @@
       "last_verified": null,
       "research_as_of": "2026-11-02",
       "notes": [
-        "Evidence level in 2026-11-02 research: secondary_only.",
+        "2026-11-02 research: secondary sources only.",
         "Organizer page not opened; third-party listing only.",
         "Not rechecked in the 2026-12-22 research."
       ],
@@ -1722,9 +1719,9 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Venue not verified.",
-        "Earlier research (2026-10-10) said official_website: https://www.ibanet.org/conferences.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are null.",
+        "Earlier research (2026-10-10) said official website: https://www.ibanet.org/conferences.",
+        "2026-11-02 research: checked on the organizer site.",
+        "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are not recorded.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -1838,7 +1835,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are null."
+            "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are not recorded."
           ],
           "baseline_record_id": "iba-innovation-shaping-tomorrow-2026"
         }
@@ -1890,12 +1887,12 @@
       "last_verified": null,
       "research_as_of": "2026-11-02",
       "notes": [
-        "Earlier research (2026-10-10) said start_date: 2026-11-10.",
-        "Earlier research (2026-10-10) said end_date: 2026-11-11.",
+        "Earlier research (2026-10-10) said start date: 2026-11-10.",
+        "Earlier research (2026-10-10) said end date: 2026-11-11.",
         "Earlier research (2026-10-10) said city: New York City.",
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
         "Listed prices: USD 1,495 law firm/legal services; 995 in-house/legal ops; 2,495 solution providers.",
-        "2026-11-02 research: dates_changed (2026-11-10 to 2026-11-11 to 2026-11-11 to 2026-11-12). insidepractice.com/legal-ai-new-york",
+        "2026-11-02 research: dates changed (2026-11-10 to 2026-11-11 to 2026-11-11 to 2026-11-12). insidepractice.com/legal-ai-new-york",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -2060,9 +2057,9 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Broader conference; venue not verified.",
-        "Earlier research (2026-10-10) said official_website: https://www.ibanet.org/conferences.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are null.",
+        "Earlier research (2026-10-10) said official website: https://www.ibanet.org/conferences.",
+        "2026-11-02 research: checked on the organizer site.",
+        "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are not recorded.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -2174,7 +2171,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are null."
+            "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are not recorded."
           ],
           "baseline_record_id": "iba-african-competition-law-conference-2026"
         }
@@ -2225,9 +2222,9 @@
       "notes": [
         "Registration link not verified.",
         "Earlier research (2026-10-10) said organizer: Legal Technology Hub (LTH).",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "Baseline city/country 'unresolved' resolved as virtual.",
-        "2026-11-02 research: location_resolved (unresolved to virtual). lthconferences.legaltechnologyhub.com",
+        "2026-11-02 research: checked on the organizer site.",
+        "Earlier research city/country 'unresolved' resolved as virtual.",
+        "2026-11-02 research: location resolved (unresolved to virtual). lthconferences.legaltechnologyhub.com",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -2334,7 +2331,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "Baseline city/country 'unresolved' resolved as virtual."
+            "Earlier research city/country 'unresolved' resolved as virtual."
           ],
           "baseline_record_id": "lth-demodozen-2026"
         }
@@ -2399,9 +2396,9 @@
         "Date and location come from an industry events guide rather than a directly retrieved ILTA event page; confirm with ILTA before booking.",
         "Organizer says both dates; some marketing text describes compressed single-day programme.",
         "Earlier research (2026-10-10) said venue: Royal Society of Medicine, 1 Wimpole Street.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "Baseline organizer/website conflicts resolved: ILTA, europe.iltacon.org.",
-        "2026-11-02 research: venue_and_organizer_confirmed; registration closes 6 Nov (organizer/website conflict to ILTA; Royal Society of Medicine, 1 Wimpole St). europe.iltacon.org",
+        "2026-11-02 research: checked on the organizer site.",
+        "Earlier research organizer/website conflicts resolved: ILTA, europe.iltacon.org.",
+        "2026-11-02 research: venue and organizer confirmed; registration closes 6 Nov (organizer/website conflict to ILTA; Royal Society of Medicine, 1 Wimpole St). europe.iltacon.org",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -2598,7 +2595,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "Baseline organizer/website conflicts resolved: ILTA, europe.iltacon.org."
+            "Earlier research organizer/website conflicts resolved: ILTA, europe.iltacon.org."
           ],
           "baseline_record_id": "iltacon-europe-2026"
         }
@@ -2641,8 +2638,8 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: secondary_only.",
-        "New record. Exact days come only from a search excerpt; organizer page opened gives month only.",
+        "2026-11-02 research: secondary sources only.",
+        "Exact days come only from a search excerpt; organizer page opened gives month only.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -2701,7 +2698,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "New record. Exact days come only from a search excerpt; organizer page opened gives month only."
+            "Exact days come only from a search excerpt; organizer page opened gives month only."
           ],
           "baseline_record_id": null
         }
@@ -2748,8 +2745,8 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "New record. Recordings available to registrants until 4 Jan 2027.",
+        "2026-11-02 research: checked on the organizer site.",
+        "Recordings available to registrants until 4 Jan 2027.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -2813,7 +2810,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "New record. Recordings available to registrants until 4 Jan 2027."
+            "Recordings available to registrants until 4 Jan 2027."
           ],
           "baseline_record_id": null
         }
@@ -2872,8 +2869,8 @@
       "notes": [
         "Specific venue not verified.",
         "Earlier research (2026-10-10) said organizer: Wegweiser Media & Conferences.",
-        "Earlier research (2026-10-10) said official_website: https://www.digital-justice.de/de/event/6673/registrations.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "Earlier research (2026-10-10) said official website: https://www.digital-justice.de/de/event/6673/registrations.",
+        "2026-11-02 research: checked on the organizer site.",
         "Venue not stated in page body; page links suggest Hotel de Rome but that is not recorded as fact.",
         "Not rechecked in the 2026-12-22 research."
       ],
@@ -3038,8 +3035,8 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: secondary_only.",
-        "New record. No organizer page opened; treat as a secondary-only lead for the dates.",
+        "2026-11-02 research: secondary sources only.",
+        "No organizer page opened; treat as a secondary-only lead for the dates.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -3104,7 +3101,7 @@
             ]
           },
           "notes": [
-            "New record. No organizer page opened; treat as a secondary-only lead for the dates."
+            "No organizer page opened; treat as a secondary-only lead for the dates."
           ],
           "baseline_record_id": null
         }
@@ -3157,8 +3154,8 @@
       "last_verified": null,
       "research_as_of": "2026-11-02",
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are null.",
+        "2026-11-02 research: checked on the organizer site.",
+        "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are not recorded.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -3271,7 +3268,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are null."
+            "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are not recorded."
           ],
           "baseline_record_id": "building-the-law-firm-of-the-future-2026"
         }
@@ -3323,9 +3320,9 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Venue not verified.",
-        "Earlier research (2026-10-10) said official_website: https://www.ibanet.org/conferences.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are null.",
+        "Earlier research (2026-10-10) said official website: https://www.ibanet.org/conferences.",
+        "2026-11-02 research: checked on the organizer site.",
+        "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are not recorded.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -3440,7 +3437,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are null."
+            "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are not recorded."
           ],
           "baseline_record_id": "iba-india-litigation-and-adr-symposium-2026"
         }
@@ -3492,9 +3489,9 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Venue not verified.",
-        "Earlier research (2026-10-10) said official_website: https://www.ibanet.org/conferences.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are null.",
+        "Earlier research (2026-10-10) said official website: https://www.ibanet.org/conferences.",
+        "2026-11-02 research: checked on the organizer site.",
+        "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are not recorded.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -3610,7 +3607,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are null."
+            "Confirmed on the IBA listing page only; the event detail page was not opened, so venue and registration status are not recorded."
           ],
           "baseline_record_id": "iba-next-gen-legal-summit-2026"
         }
@@ -3658,11 +3655,11 @@
       "last_verified": null,
       "research_as_of": "2026-11-02",
       "notes": [
-        "Earlier research (2026-10-10) said start_date: 2026-11-30.",
-        "Earlier research (2026-10-10) said end_date: 2026-12-01.",
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
+        "Earlier research (2026-10-10) said start date: 2026-11-30.",
+        "Earlier research (2026-10-10) said end date: 2026-12-01.",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
         "The event's own page is stale (2025), so dates rest on the organizer's listing page.",
-        "2026-11-02 research: dates_changed (conflict retained) (2026-11-30 to 2026-12-01 to 2026-12-01 to 2026-12-02). ainativelawfirm.com/events; event page stale",
+        "2026-11-02 research: dates changed (conflict retained) (2026-11-30 to 2026-12-01 to 2026-12-01 to 2026-12-02). ainativelawfirm.com/events; event page stale",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -3825,7 +3822,7 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Venue and registration link not verified.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -4034,9 +4031,9 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Earlier research (2026-10-10) said venue: Hannover Congress Centrum, Eilenriedehalle.",
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
-        "Organizer entity not named in the fetched extract; left null.",
-        "2026-11-02 research: venue_and_tickets_added; secondary date conflict noted (None to HCC Eilenriedehalle). germanlegaltechsummit.com",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
+        "Organizer entity not named in the checked extract; not recorded.",
+        "2026-11-02 research: venue and tickets added; secondary date conflict noted (none to HCC Eilenriedehalle). germanlegaltechsummit.com",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -4173,7 +4170,7 @@
             }
           },
           "notes": [
-            "Organizer entity not named in the fetched extract; left null."
+            "Organizer entity not named in the checked extract; not recorded."
           ],
           "baseline_record_id": "german-legal-tech-summit-2026"
         }
@@ -4217,8 +4214,8 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "New record, surfaced by DeepSeek. Academic conference dedicated to legal AI and informatics (not a track of a broader event). Hosts listed: Toulouse School of Law, IRIT, AIDAL Chair; no single organizer named.",
+        "2026-11-02 research: checked on the organizer site.",
+        "Academic conference dedicated to legal AI and informatics (not a track of a broader event). Hosts listed: Toulouse School of Law, IRIT, AIDAL Chair; no single organizer named.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -4235,7 +4232,7 @@
           "registration_url": null,
           "conflicts": {},
           "notes": [
-            "New record, surfaced by DeepSeek. Academic conference dedicated to legal AI and informatics (not a track of a broader event). Hosts listed: Toulouse School of Law, IRIT, AIDAL Chair; no single organizer named."
+            "Academic conference dedicated to legal AI and informatics (not a track of a broader event). Hosts listed: Toulouse School of Law, IRIT, AIDAL Chair; no single organizer named."
           ],
           "baseline_record_id": null,
           "id": "jurix-2026",
@@ -4315,7 +4312,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -4405,7 +4402,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -4496,8 +4493,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: secondary_only.",
-        "New record.",
+        "2026-11-02 research: secondary sources only.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -4548,9 +4544,7 @@
             }
           ],
           "conflicts": {},
-          "notes": [
-            "New record."
-          ],
+          "notes": [],
           "baseline_record_id": null
         }
       ],
@@ -4592,7 +4586,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -4682,8 +4676,8 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "New record. City not stated on the listing; left null.",
+        "2026-11-02 research: checked on the organizer site.",
+        "City not stated on the listing; not recorded.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -4731,7 +4725,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "New record. City not stated on the listing; left null."
+            "City not stated on the listing; not recorded."
           ],
           "baseline_record_id": null
         }
@@ -4785,7 +4779,7 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Registration link not verified.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -4939,7 +4933,7 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Exact venue, organizer event page, and registration link not independently verified.",
-        "Evidence level in 2026-11-02 research: secondary_only.",
+        "2026-11-02 research: secondary sources only.",
         "Organizer page not opened.",
         "Not rechecked in the 2026-12-22 research."
       ],
@@ -5101,7 +5095,7 @@
       "notes": [
         "Registration link not verified.",
         "Earlier research (2026-10-10) said organizer: Legal Services Corporation (LSC).",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -5314,9 +5308,9 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Venue not independently confirmed.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "Venue and city are on a separate 'Location' page that was not opened; baseline London retained only as a conflict.",
-        "2026-11-02 research: city_withdrawn_to_null (London to null (not on main page)). europesummit.cloc.org",
+        "2026-11-02 research: checked on the organizer site.",
+        "Venue and city are on a separate 'Location' page that was not opened; earlier research London retained only as a conflict.",
+        "2026-11-02 research: city withdrawn (London to none (not on main page)). europesummit.cloc.org",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -5435,7 +5429,7 @@
             }
           },
           "notes": [
-            "Venue and city are on a separate 'Location' page that was not opened; baseline London retained only as a conflict."
+            "Venue and city are on a separate 'Location' page that was not opened; earlier research London retained only as a conflict."
           ],
           "baseline_record_id": "cloc-europe-summit-2027"
         }
@@ -5488,8 +5482,8 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Venue not verified.",
-        "Earlier research (2026-10-10) said official_website: https://www.ibanet.org/conferences.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "Earlier research (2026-10-10) said official website: https://www.ibanet.org/conferences.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -5657,8 +5651,8 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Earlier research (2026-10-10) said venue: University of Florida Levin College of Law.",
-        "Earlier research (2026-10-10) said official_website: https://ufediscoveryconference.com.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "Earlier research (2026-10-10) said official website: https://ufediscoveryconference.com.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -5834,8 +5828,8 @@
       "notes": [
         "Free ticket ballot; general paid tickets not yet on sale.",
         "Earlier research (2026-10-10) said venue: Convene 133 Houndsditch.",
-        "Earlier research (2026-10-10) said official_website: https://www.legalex.co.uk/london.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "Earlier research (2026-10-10) said official website: https://www.legalex.co.uk/london.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -5985,7 +5979,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -6083,8 +6077,8 @@
       "notes": [
         "Free ticket ballot; paid tickets coming soon.",
         "Earlier research (2026-10-10) said venue: Deansgate Hotel.",
-        "Earlier research (2026-10-10) said official_website: https://www.legalex.co.uk/manchester.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "Earlier research (2026-10-10) said official website: https://www.legalex.co.uk/manchester.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -6237,7 +6231,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -6357,11 +6351,11 @@
       "notes": [
         "Direct registration link not captured from the official page.",
         "Organizer page is under 2026-exhibitors path but has 2027 heading and dates. Third-party calendars show March 8-11; organizer takes precedence.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Earlier research (2026-11-02) said venue: North Javits Center, 445 11th Ave, New York, NY 10001.",
         "Earlier research (2026-11-02) said organizer: ALM / Law.com.",
-        "Earlier research (2026-11-02) said official_website: https://www.event.law.com/legalweek/.",
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "Earlier research (2026-11-02) said official website: https://www.event.law.com/legalweek/.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {
@@ -6703,10 +6697,10 @@
       "notes": [
         "Some third-party calendars list May 10–13, 2027; the ABA official site and registration page both state March 3–6, 2027.",
         "Expo runs March 3-5; conference through March 6.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "americanbar.org TECHSHOW page returned HTTP 403.",
         "Earlier research (2026-11-02) said organizer: American Bar Association Law Practice Division.",
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {
@@ -7034,8 +7028,8 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Venue not verified.",
-        "Earlier research (2026-10-10) said official_website: https://www.ibanet.org/conferences.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "Earlier research (2026-10-10) said official website: https://www.ibanet.org/conferences.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -7185,7 +7179,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -7293,7 +7287,7 @@
       "notes": [
         "Registration link not verified.",
         "Earlier research (2026-10-10) said venue: Old Billingsgate.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -7514,8 +7508,8 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Venue not verified.",
-        "Earlier research (2026-10-10) said official_website: https://www.ibanet.org/conferences.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "Earlier research (2026-10-10) said official website: https://www.ibanet.org/conferences.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -7680,8 +7674,8 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Venue not verified.",
-        "Earlier research (2026-10-10) said official_website: https://www.ibanet.org/conferences.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "Earlier research (2026-10-10) said official website: https://www.ibanet.org/conferences.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -7833,7 +7827,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -7933,8 +7927,8 @@
       "notes": [
         "Earlier research (2026-10-10) said venue: Sheraton Muscat.",
         "Earlier research (2026-10-10) said organizer: Oman Legal Tech Alliance / Partners.",
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
-        "2026-11-02 research: conflict_added; venue added (None to Sheraton; title tag says 2026). omanlegalsummit.com",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
+        "2026-11-02 research: conflict added; venue added (none to Sheraton; title tag says 2026). omanlegalsummit.com",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -8094,10 +8088,10 @@
       "research_as_of": "2026-12-22",
       "notes": [
         "Registration not yet open",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Earlier research (2026-11-02) said venue: The Westin Savannah Harbor Golf Resort & Spa.",
         "Earlier research (2026-11-02) said organizer: International Legal Technology Association (ILTA).",
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {
@@ -8338,7 +8332,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -8445,8 +8439,8 @@
       "last_verified": null,
       "research_as_of": "2026-11-02",
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "Ticket URL carried from baseline; not reopened.",
+        "2026-11-02 research: checked on the organizer site.",
+        "Ticket URL carried from earlier research; not reopened.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -8609,7 +8603,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "Ticket URL carried from baseline; not reopened."
+            "Ticket URL carried from earlier research; not reopened."
           ],
           "baseline_record_id": "legal-geek-europe-2027"
         }
@@ -8650,8 +8644,8 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: secondary_only.",
-        "New record from Perplexity only. IP practice meeting rather than IP technology; keep or drop on review.",
+        "2026-11-02 research: secondary sources only.",
+        "From a single research source only. IP practice meeting rather than IP technology; borderline for scope.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -8690,19 +8684,19 @@
           "sources": [
             {
               "url": "https://www.americanbar.org/groups/science_technology/events/",
-              "publisher": "Perplexity research (supplied)",
+              "publisher": "Supplied secondary research",
               "edition_supported": "2027",
               "date_opened": null,
               "supports": [
                 "name",
                 "start date"
               ],
-              "note": "Perplexity reported opening https://www.americanbar.org/groups/science_technology/events/ on 2026-11-02; our own fetch returned HTTP 403, so this is unconfirmed by us."
+              "note": "Secondary research reported https://www.americanbar.org/groups/science_technology/events/ on 2026-11-02; the page could not be opened, so this is unconfirmed."
             }
           ],
           "conflicts": {},
           "notes": [
-            "New record from Perplexity only. IP practice meeting rather than IP technology; keep or drop on review."
+            "From a single research source only. IP practice meeting rather than IP technology; borderline for scope."
           ],
           "baseline_record_id": null
         }
@@ -8759,10 +8753,10 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Venue and public registration link not verified from the official PDF/site.",
-        "Evidence level in 2026-11-02 research: secondary_only.",
-        "Baseline also cited an ACC PDF (acc.com/sites/default/files/2026-09/LOC27-SaG.pdf) that was not reopened.",
-        "Venue claim from a listing site only; venue left null.",
-        "Perplexity reports acc.com shows a 2027 save-the-date for 18–20 Apr; consistent with secondary sources but still not opened by us.",
+        "2026-11-02 research: secondary sources only.",
+        "Earlier research also cited an ACC PDF (acc.com/sites/default/files/2026-09/LOC27-SaG.pdf) that was not reopened.",
+        "Venue claim from a listing site only; venue not recorded.",
+        "Secondary research reports acc.com shows a 2027 save-the-date for 18–20 Apr; consistent with secondary sources but the page was not opened.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -8930,7 +8924,7 @@
             },
             {
               "url": "https://www.acc.com/legalopscon",
-              "publisher": "Perplexity research (supplied)",
+              "publisher": "Supplied secondary research",
               "edition_supported": "2027",
               "date_opened": null,
               "supports": [
@@ -8938,14 +8932,14 @@
                 "Chicago",
                 "save-the-date status"
               ],
-              "note": "Perplexity reported opening https://www.acc.com/legalopscon on 2026-11-02; our own fetch returned HTTP 403, so this is unconfirmed by us."
+              "note": "Secondary research reported https://www.acc.com/legalopscon on 2026-11-02; the page could not be opened, so this is unconfirmed."
             }
           ],
           "conflicts": {},
           "notes": [
-            "Baseline also cited an ACC PDF (acc.com/sites/default/files/2026-09/LOC27-SaG.pdf) that was not reopened.",
-            "Venue claim from a listing site only; venue left null.",
-            "Perplexity reports acc.com shows a 2027 save-the-date for 18–20 Apr; consistent with secondary sources but still not opened by us."
+            "Earlier research also cited an ACC PDF (acc.com/sites/default/files/2026-09/LOC27-SaG.pdf) that was not reopened.",
+            "Venue claim from a listing site only; venue not recorded.",
+            "Secondary research reports acc.com shows a 2027 save-the-date for 18–20 Apr; consistent with secondary sources but the page was not opened."
           ],
           "baseline_record_id": "acc-legal-operations-conference-2027"
         }
@@ -8997,7 +8991,7 @@
       "notes": [
         "Venue and registration link not verified.",
         "Earlier research (2026-10-10) said organizer: Legal Technology Hub (LTH).",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -9154,7 +9148,7 @@
       "notes": [
         "Venue and registration link not verified.",
         "Earlier research (2026-10-10) said organizer: Legal Technology Hub (LTH).",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -9302,9 +9296,9 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "New record, surfaced by Perplexity and confirmed on ILTA's page.",
-        "2026-11-02 research: new_record_added (from Perplexity, verified on ILTA page) (None to 2027-04-25 to 2027-04-27, Orlando). iltanet.org events2027; aceds.org",
+        "2026-11-02 research: checked on the organizer site.",
+        "Confirmed on ILTA's page.",
+        "2026-11-02 research: new record added (verified on ILTA page) (none to 2027-04-25 to 2027-04-27, Orlando). iltanet.org events2027; aceds.org",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -9368,7 +9362,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "New record, surfaced by Perplexity and confirmed on ILTA's page."
+            "Confirmed on ILTA's page."
           ],
           "baseline_record_id": null
         }
@@ -9430,8 +9424,8 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Earlier research (2026-10-10) said venue: Hyatt Regency Sydney.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "Organizer entity not named in the fetched extract.",
+        "2026-11-02 research: checked on the organizer site.",
+        "Organizer entity not named in the checked extract.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -9593,7 +9587,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "Organizer entity not named in the fetched extract."
+            "Organizer entity not named in the checked extract."
           ],
           "baseline_record_id": "legal-innovation-tech-fest-australia-2027"
         }
@@ -9634,7 +9628,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -9693,17 +9687,18 @@
       "id": "legal-geek-north-america-2027",
       "name": "Legal Geek North America 2027",
       "aliases": [
-        "Legal Geek North America 2027"
+        "Legal Geek North America 2027",
+        "Legal Geek Growth Los Angeles 2027"
       ],
       "edition_year": 2027,
       "start_date": "2027-05-05",
       "end_date": "2027-05-05",
-      "city": null,
-      "country": null,
-      "venue": null,
+      "city": "Los Angeles",
+      "country": "United States",
+      "venue": "Hudson Loft, 1200 S Hope St, Los Angeles",
       "attendance_format": "in-person",
       "organizer": "Legal Geek",
-      "official_website": "https://www.legalgeek.co/",
+      "official_website": "https://www.legalgeek.co/north-america/",
       "registration_url": null,
       "categories": [
         "dedicated legaltech",
@@ -9732,14 +9727,16 @@
         "https://www.legalgeek.co/"
       ],
       "last_verified": null,
-      "research_as_of": "2026-11-02",
+      "research_as_of": "2026-12-22",
       "notes": [
         "Events index says coming soon, but specific North America page says 2027 news coming soon; edition mention not a confirmed date or city.",
-        "Earlier research (2026-10-10) said official_website: https://www.legalgeek.co/events/.",
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
+        "Earlier research (2026-10-10) said official website: https://www.legalgeek.co/events/.",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
         "City and country are not stated for 2027; 2026 was held in Chicago.",
-        "2026-11-02 research: date_added (dates pending to 2027-05-05 (city not stated)). legalgeek.co homepage",
-        "Not rechecked in the 2026-12-22 research."
+        "2026-11-02 research: date added (dates pending to 2027-05-05 (city not stated)). legalgeek.co homepage",
+        "Earlier research (2026-11-02) said official website: https://www.legalgeek.co/.",
+        "2026-12-22 research: checked on the organizer site.",
+        "The organizer page (opened 22 Dec 2026) lists Legal Geek Growth Los Angeles on Wednesday 5 May 2027 at Hudson Loft, Los Angeles, for small and mid-sized US law firms."
       ],
       "conflicts": {
         "timing": [
@@ -9748,8 +9745,8 @@
           "dates pending"
         ]
       },
-      "input_record_count": 2,
-      "input_file_count": 2,
+      "input_record_count": 3,
+      "input_file_count": 3,
       "claims": [
         {
           "identity": "legal geek north america 2027",
@@ -9874,6 +9871,38 @@
             "City and country are not stated for 2027; 2026 was held in Chicago."
           ],
           "baseline_record_id": "legal-geek-north-america-2027"
+        },
+        {
+          "input_file": "legal-events-2026-12-22.json",
+          "input_section": "upcoming_events",
+          "input_index": 32,
+          "id": "legal-geek-north-america-2027",
+          "baseline_record_id": "legal-geek-north-america-2027",
+          "name": "Legal Geek North America 2027",
+          "aliases": [
+            "Legal Geek Growth Los Angeles 2027"
+          ],
+          "edition_year": 2027,
+          "start_date": "2027-05-05",
+          "end_date": "2027-05-05",
+          "city": "Los Angeles",
+          "country": "United States",
+          "venue": "Hudson Loft, 1200 S Hope St, Los Angeles",
+          "attendance_format": null,
+          "organizer": "Legal Geek",
+          "official_website": "https://www.legalgeek.co/north-america/",
+          "registration_url": null,
+          "evidence_status": "organizer_supported",
+          "sources": [
+            {
+              "url": "https://www.legalgeek.co/north-america/",
+              "publisher": "Legal Geek (official site)",
+              "date_opened": "2026-12-22"
+            }
+          ],
+          "notes": [
+            "The organizer page (opened 22 Dec 2026) lists Legal Geek Growth Los Angeles on Wednesday 5 May 2027 at Hudson Loft, Los Angeles, for small and mid-sized US law firms."
+          ]
         }
       ]
     },
@@ -9913,9 +9942,9 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: secondary_only.",
-        "New record. Organizer site not opened; organizer name inferred from the listing's link. Gaylord National Harbor is in National Harbor, Maryland; the calendar labels it Washington, DC.",
-        "2026-11-02 research: new_record_added (secondary only) (None to 2027-05-05 to 2027-05-07). aceds.org live-events calendar",
+        "2026-11-02 research: secondary sources only.",
+        "Organizer site not opened; organizer name inferred from the listing's link. Gaylord National Harbor is in National Harbor, Maryland; the calendar labels it Washington, DC.",
+        "2026-11-02 research: new record added (secondary only) (none to 2027-05-05 to 2027-05-07). aceds.org live-events calendar",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -9967,7 +9996,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "New record. Organizer site not opened; organizer name inferred from the listing's link. Gaylord National Harbor is in National Harbor, Maryland; the calendar labels it Washington, DC."
+            "Organizer site not opened; organizer name inferred from the listing's link. Gaylord National Harbor is in National Harbor, Maryland; the calendar labels it Washington, DC."
           ],
           "baseline_record_id": null
         }
@@ -10007,7 +10036,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -10095,8 +10124,8 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: secondary_only.",
-        "New record from Perplexity only. Technology-law event, borderline for scope.",
+        "2026-11-02 research: secondary sources only.",
+        "From a single research source only. Technology-law event, borderline for scope.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -10136,7 +10165,7 @@
           "sources": [
             {
               "url": "https://www.americanbar.org/groups/science_technology/events/",
-              "publisher": "Perplexity research (supplied)",
+              "publisher": "Supplied secondary research",
               "edition_supported": "2027",
               "date_opened": null,
               "supports": [
@@ -10144,12 +10173,12 @@
                 "dates",
                 "city"
               ],
-              "note": "Perplexity reported opening https://www.americanbar.org/groups/science_technology/events/ on 2026-11-02; our own fetch returned HTTP 403, so this is unconfirmed by us."
+              "note": "Secondary research reported https://www.americanbar.org/groups/science_technology/events/ on 2026-11-02; the page could not be opened, so this is unconfirmed."
             }
           ],
           "conflicts": {},
           "notes": [
-            "New record from Perplexity only. Technology-law event, borderline for scope."
+            "From a single research source only. Technology-law event, borderline for scope."
           ],
           "baseline_record_id": null
         }
@@ -10220,15 +10249,15 @@
       "research_as_of": "2026-12-22",
       "notes": [
         "Public registration scheduled to open Nov 2, 2026.",
-        "Earlier research (2026-10-10) said start_date: 2027-05-10.",
-        "Earlier research (2026-10-10) said end_date: 2027-05-13.",
+        "Earlier research (2026-10-10) said start date: 2027-05-10.",
+        "Earlier research (2026-10-10) said end date: 2027-05-13.",
         "Earlier research (2026-10-10) said venue: ARIA Resort & Casino.",
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
         "Dates withheld: the organizer page states no 2027 dates and its menu weekdays don't match 2027.",
-        "2026-11-02 research: dates_withdrawn_to_null (conflict) (2027-05-10 to 2027-05-13 to null). globalinstitute.cloc.org states no 2027 dates; menu weekdays don't fit 2027",
-        "2026-11-02 research: supporting_source_added (None to CLOC 2026 announcement cited by DeepSeek (2027 Las Vegas)). not reopened",
+        "2026-11-02 research: dates withdrawn (conflict) (2027-05-10 to 2027-05-13 to none). globalinstitute.cloc.org states no 2027 dates; menu weekdays don't fit 2027",
+        "2026-11-02 research: supporting source added (none to CLOC 2026 announcement cited in secondary research (2027 Las Vegas)). not reopened",
         "Earlier research (2026-11-02) said venue: ARIA.",
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {
@@ -10463,23 +10492,23 @@
             },
             {
               "url": "https://www.legaltechevents.com/",
-              "publisher": "LegalTech Events (aggregator, via Perplexity)",
+              "publisher": "LegalTech Events (aggregator)",
               "edition_supported": "2027",
               "date_opened": null,
               "supports": [
                 "May 10–13, Las Vegas"
               ],
-              "note": "Cited by Perplexity; not opened by us. Adds no organizer evidence."
+              "note": "Cited in secondary research; not opened. Adds no organizer evidence."
             },
             {
               "url": "https://cloc.org/newsdesk/cloc-announces-2026-global-institute-registration-open-debuts-its-chicago-theme-stronger-by-design/",
-              "publisher": "CLOC (via DeepSeek)",
+              "publisher": "CLOC",
               "edition_supported": "2026 announcement referencing 2027",
               "date_opened": null,
               "supports": [
                 "2027 return to Las Vegas (city only)"
               ],
-              "note": "DeepSeek reports opening this on 2025-11-30; not reopened by us. Consistent with globalinstitute.cloc.org."
+              "note": "Secondary research reports this page on 2025-11-30; not reopened. Consistent with globalinstitute.cloc.org."
             }
           ],
           "conflicts": {
@@ -10580,7 +10609,7 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Earlier research (2026-10-10) said venue: BMW Welt Munich.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -10727,8 +10756,8 @@
       "notes": [
         "Homepage says May 12-13; embedded agenda has May 13-14. Reconfirm date.",
         "Earlier research (2026-10-10) said organizer: AB2L.",
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
-        "2026-11-02 research: conflict_added (None to header 12–13 May vs schedule 13–14 May). ab2l-lex.com.br",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
+        "2026-11-02 research: conflict added (none to header 12–13 May vs schedule 13–14 May). ab2l-lex.com.br",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -10898,8 +10927,8 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
-        "New record. City comes from the ITechLaw search excerpt; events page names only the venue.",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
+        "City comes from the ITechLaw search excerpt; events page names only the venue.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -10970,7 +10999,7 @@
             ]
           },
           "notes": [
-            "New record. City comes from the ITechLaw search excerpt; events page names only the venue."
+            "City comes from the ITechLaw search excerpt; events page names only the venue."
           ],
           "baseline_record_id": null
         }
@@ -11033,7 +11062,7 @@
       "notes": [
         "Registration link not verified.",
         "Conflicting organizer pages: home says May 12-13, /aboutus says April 7-8; treat dates as provisional.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -11298,7 +11327,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -11388,8 +11417,8 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: secondary_only.",
-        "New record from Perplexity only. Broader in-house leadership event, not legaltech.",
+        "2026-11-02 research: secondary sources only.",
+        "From a single research source only. Broader in-house leadership event, not legaltech.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -11428,7 +11457,7 @@
           "sources": [
             {
               "url": "https://www.acc.com/education-events/conferences",
-              "publisher": "Perplexity research (supplied)",
+              "publisher": "Supplied secondary research",
               "edition_supported": "2027",
               "date_opened": null,
               "supports": [
@@ -11436,12 +11465,12 @@
                 "dates",
                 "city"
               ],
-              "note": "Perplexity reported opening https://www.acc.com/education-events/conferences on 2026-11-02; our own fetch returned HTTP 403, so this is unconfirmed by us."
+              "note": "Secondary research reported https://www.acc.com/education-events/conferences on 2026-11-02; the page could not be opened, so this is unconfirmed."
             }
           ],
           "conflicts": {},
           "notes": [
-            "New record from Perplexity only. Broader in-house leadership event, not legaltech."
+            "From a single research source only. Broader in-house leadership event, not legaltech."
           ],
           "baseline_record_id": null
         }
@@ -11484,8 +11513,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
-        "New record.",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -11544,9 +11572,7 @@
               "CONF2876 (register link)"
             ]
           },
-          "notes": [
-            "New record."
-          ],
+          "notes": [],
           "baseline_record_id": null
         }
       ],
@@ -11585,7 +11611,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -11683,7 +11709,7 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Venue not verified.",
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -11845,7 +11871,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -11948,7 +11974,7 @@
       "last_verified": null,
       "research_as_of": "2026-11-02",
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Homepage also contains a stale 'Growth (June 2026)' line.",
         "Not rechecked in the 2026-12-22 research."
       ],
@@ -12116,173 +12142,6 @@
       ]
     },
     {
-      "id": "legal-tech-conference-2027-law-society-of-scotland",
-      "name": "Legal Tech Conference 2027 (Law Society of Scotland)",
-      "aliases": [
-        "Legal Tech Conference 2027 (Law Society of Scotland)"
-      ],
-      "edition_year": 2027,
-      "start_date": "2027-06-11",
-      "end_date": "2027-06-11",
-      "city": "Glasgow",
-      "country": "United Kingdom",
-      "venue": "Hilton Glasgow",
-      "attendance_format": "in-person",
-      "organizer": "Law Society of Scotland",
-      "official_website": "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/",
-      "registration_url": null,
-      "categories": [
-        "Legal Technology",
-        "bar_association"
-      ],
-      "topics": [
-        "legal technology developments",
-        "impact on daily work",
-        "legal technology"
-      ],
-      "audience": [
-        "Legal practitioners, in-house, large and small firms",
-        "solicitors"
-      ],
-      "review_status": "supplied_unverified",
-      "schedule_status": "dated",
-      "reported_statuses": [
-        "Announced",
-        "unverified"
-      ],
-      "source_urls": [
-        "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/"
-      ],
-      "last_verified": null,
-      "research_as_of": "2026-11-02",
-      "notes": [
-        "Full programme TBA",
-        "Evidence level in 2026-11-02 research: unverified_baseline_claim_not_rechecked.",
-        "DeepSeek also reports 11 June 2027 at Hilton Glasgow (source opened 'unknown'). The organizer page still returns 403 for us, and searches find only the 2026 edition (5 Jun 2026, Hilton Glasgow), so dates stay withheld. DeepSeek wrongly treated 11 Jun 2027 as outside the coverage window.",
-        "Not rechecked in the 2026-12-22 research."
-      ],
-      "conflicts": {
-        "dates": [
-          "2027-06-11"
-        ],
-        "venue": [
-          "Hilton Glasgow"
-        ]
-      },
-      "input_record_count": 2,
-      "input_file_count": 2,
-      "claims": [
-        {
-          "identity": "legal tech conference 2027 law society of scotland",
-          "name": "Legal Tech Conference 2027 (Law Society of Scotland)",
-          "edition_year": 2027,
-          "start_date": "2027-06-11",
-          "end_date": "2027-06-11",
-          "city": "Glasgow",
-          "country": "United Kingdom",
-          "venue": "Hilton Glasgow",
-          "attendance_format": "in-person",
-          "organizer": "Law Society of Scotland",
-          "category": "Legal Technology",
-          "topics": [
-            "legal technology developments",
-            "impact on daily work"
-          ],
-          "audience": [
-            "Legal practitioners, in-house, large and small firms"
-          ],
-          "official_website": "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/",
-          "registration_url": null,
-          "reported_status": "Announced",
-          "sources": [
-            "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/"
-          ],
-          "reported_last_verified": "2026-10-10",
-          "notes": [
-            "Full programme TBA"
-          ],
-          "input_file": "deepseek_json_20261010_3c267f.json",
-          "input_section": "confirmed_events_2027",
-          "input_index": 3,
-          "raw": {
-            "event_name": "Legal Tech Conference 2027 (Law Society of Scotland)",
-            "edition_year": 2027,
-            "start_date": "2027-06-11",
-            "end_date": "2027-06-11",
-            "city": "Glasgow",
-            "country": "UK",
-            "venue": "Hilton Glasgow",
-            "format": "In-person only",
-            "organizer": "Law Society of Scotland",
-            "category": "Legal Technology",
-            "main_topics": [
-              "legal technology developments",
-              "impact on daily work"
-            ],
-            "intended_audience": "Legal practitioners, in-house, large and small firms",
-            "website": "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/",
-            "status": "Announced",
-            "sources": [
-              "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/"
-            ],
-            "last_verified": "2026-10-10",
-            "unresolved": "Full programme TBA"
-          }
-        },
-        {
-          "input_file": "legal-events-2026-11-02.json",
-          "input_section": "upcoming_events",
-          "input_index": 81,
-          "id": "law-society-of-scotland-legal-tech-conference-2027",
-          "name": "Legal Tech Conference 2027 (Law Society of Scotland)",
-          "aliases": [],
-          "edition_year": 2027,
-          "category": "bar_association",
-          "start_date": null,
-          "end_date": null,
-          "city": "Glasgow",
-          "country": "United Kingdom",
-          "venue": null,
-          "attendance_format": null,
-          "organizer": "Law Society of Scotland",
-          "official_website": "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/",
-          "registration_url": null,
-          "schedule_status": "unverified",
-          "registration_status": null,
-          "topics": [
-            "legal technology"
-          ],
-          "audience": [
-            "solicitors"
-          ],
-          "evidence_status": "unverified_baseline_claim_not_rechecked",
-          "sources": [
-            {
-              "url": "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/",
-              "publisher": "Law Society of Scotland",
-              "edition_supported": "2027",
-              "date_opened": "2026-11-02",
-              "supports": [
-                "not supported: HTTP 403 on 2026-11-02"
-              ]
-            }
-          ],
-          "conflicts": {
-            "dates": {
-              "baseline_unverified": "2027-06-11"
-            },
-            "venue": {
-              "deepseek_claim_unverified": "Hilton Glasgow"
-            }
-          },
-          "notes": [
-            "DeepSeek also reports 11 June 2027 at Hilton Glasgow (source opened 'unknown'). The organizer page still returns 403 for us, and searches find only the 2026 edition (5 Jun 2026, Hilton Glasgow), so dates stay withheld. DeepSeek wrongly treated 11 Jun 2027 as outside the coverage window."
-          ],
-          "baseline_record_id": "legal-tech-conference-2027-law-society-of-scotland"
-        }
-      ]
-    },
-    {
       "id": "legaltechtalk-europe-2027",
       "name": "LegalTechTalk Europe 2027",
       "aliases": [
@@ -12335,7 +12194,7 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "The site labels the action “pre-register”; general ticket sales may not yet be open.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -12552,7 +12411,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -12642,7 +12501,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -12742,9 +12601,9 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Earlier research (2026-10-10) said organizer: Liquid Legal Institute.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "5 Jul appears as Workshop Day and 6 Jul as Conference Day; city and format not stated.",
-        "2026-11-02 research: venue_confirmed_TBA; organizer added (country unresolved to venue to be announced; Liquid Legal Institute). liquid-legal-summit.com",
+        "2026-11-02 research: venue confirmed TBA; organizer added (country unresolved to venue to be announced; Liquid Legal Institute). liquid-legal-summit.com",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -12877,7 +12736,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -12975,7 +12834,7 @@
       "last_verified": null,
       "research_as_of": "2026-11-02",
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -13109,8 +12968,8 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: secondary_only.",
-        "New record. AALL's own page was not retrieved.",
+        "2026-11-02 research: secondary sources only.",
+        "AALL's own page was not retrieved.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -13162,7 +13021,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "New record. AALL's own page was not retrieved."
+            "AALL's own page was not retrieved."
           ],
           "baseline_record_id": null
         }
@@ -13205,7 +13064,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -13301,9 +13160,9 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: secondary_only.",
+        "2026-11-02 research: secondary sources only.",
         "Promoted from recurring lead; still needs direct organizer confirmation.",
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -13439,7 +13298,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -13557,12 +13416,12 @@
       "research_as_of": "2026-12-22",
       "notes": [
         "Dates/venue are corroborated by two industry calendars rather than a directly retrieved ILTA 2027 event page; confirm with ILTA.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Organizer also lists 2028: 6–10 Aug, Orlando World Center (outside coverage).",
-        "2026-11-02 research: third_party_conflict_noted (None to Orlando 22–26 Aug claim rejected in favour of organizer). iltacon.org",
+        "2026-11-02 research: third party conflict noted (none to Orlando 22–26 Aug claim rejected in favour of organizer). iltacon.org",
         "Earlier research (2026-11-02) said organizer: International Legal Technology Association (ILTA).",
-        "Earlier research (2026-11-02) said official_website: https://www.iltacon.org/.",
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "Earlier research (2026-11-02) said official website: https://www.iltacon.org/.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {
@@ -13580,7 +13439,7 @@
           "https://mitratech.com/blog/best-legal-ops-conferences-a-comparison-guide/"
         ],
         "third_party_dates": [
-          "Perplexity, citing legaltechevents.com (not opened by us)",
+          "Secondary research, citing legaltechevents.com (not opened)",
           "2027-08-22/2027-08-26, Orlando",
           "organizer page (iltacon.org) retained: 8–12 Aug 2027, Nashville; ILTA lists Orlando for 2028"
         ]
@@ -13800,7 +13659,7 @@
           ],
           "conflicts": {
             "third_party_dates": {
-              "reported_by": "Perplexity, citing legaltechevents.com (not opened by us)",
+              "reported_by": "Secondary research, citing legaltechevents.com (not opened)",
               "claim": "2027-08-22/2027-08-26, Orlando",
               "resolution": "organizer page (iltacon.org) retained: 8–12 Aug 2027, Nashville; ILTA lists Orlando for 2028"
             }
@@ -13900,7 +13759,7 @@
       "notes": [
         "Programme TBA",
         "Earlier research (2026-10-10) said organizer: The Law Association (TLANZ).",
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
         "Prices: early bird to 29 Jul 2027 NZD 540 members / 675 non-members + GST; full 595 / 750 + GST.",
         "Not rechecked in the 2026-12-22 research."
       ],
@@ -14064,7 +13923,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -14165,7 +14024,7 @@
       "notes": [
         "Listed as “SAVE THE DATE”; venue and registration not announced.",
         "Earlier research (2026-10-10) said organizer: Legal Technology Hub (LTH).",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -14311,7 +14170,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -14401,7 +14260,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -14503,8 +14362,8 @@
         "Registration link not verified.",
         "Earlier research (2026-10-10) said venue: Sands Expo & Convention Centre.",
         "Earlier research (2026-10-10) said organizer: ALM / Law.com.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "Partnership with SAL from baseline/secondary reporting; not restated on the fetched page.",
+        "2026-11-02 research: checked on the organizer site.",
+        "Partnership with SAL from earlier research/secondary reporting; not restated on the checked page.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -14612,7 +14471,7 @@
           ],
           "conflicts": {},
           "notes": [
-            "Partnership with SAL from baseline/secondary reporting; not restated on the fetched page."
+            "Partnership with SAL from earlier research/secondary reporting; not restated on the checked page."
           ],
           "baseline_record_id": "legalweek-asia-2027"
         }
@@ -14659,10 +14518,10 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Promoted from recurring lead.",
-        "Earlier research (2026-11-02) said official_website: https://cliocon.com/.",
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "Earlier research (2026-11-02) said official website: https://cliocon.com/.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -14797,7 +14656,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -14886,8 +14745,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "New record.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -14934,9 +14792,7 @@
             }
           ],
           "conflicts": {},
-          "notes": [
-            "New record."
-          ],
+          "notes": [],
           "baseline_record_id": null
         }
       ],
@@ -14979,7 +14835,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Promoted from recurring lead.",
         "Not rechecked in the 2026-12-22 research."
       ],
@@ -15073,7 +14929,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -15163,7 +15019,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -15250,7 +15106,7 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-12-22 research: organizer_supported.",
+        "2026-12-22 research: checked on the organizer site.",
         "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
       ],
       "conflicts": {},
@@ -15351,8 +15207,8 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Edition and city confirmed; conference dates and venue not established by checked edition page. Separate meeting-room booking calendar refers to Nov 15-18, not proof of conference date.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
-        "2026-11-02 research: dates_added (dates pending to 2027-11-14 to 2027-11-19). ibanet.org CONF2667",
+        "2026-11-02 research: checked on the organizer site.",
+        "2026-11-02 research: dates added (dates pending to 2027-11-14 to 2027-11-19). ibanet.org CONF2667",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -15533,7 +15389,7 @@
       "notes": [
         "Registration link not verified.",
         "Pre-registration or enquiry available; general registration status not independently established.",
-        "Evidence level in 2026-11-02 research: organizer_supported.",
+        "2026-11-02 research: checked on the organizer site.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {},
@@ -15748,10 +15604,10 @@
       "last_verified": null,
       "research_as_of": "2026-11-02",
       "notes": [
-        "Earlier research (2026-10-10) said start_date: 2026-12-08.",
-        "Earlier research (2026-10-10) said end_date: 2026-12-09.",
-        "Evidence level in 2026-11-02 research: unverified_baseline_claim_not_rechecked.",
-        "Baseline relied on an aggregator; no organizer page found. Dates withheld.",
+        "Earlier research (2026-10-10) said start date: 2026-12-08.",
+        "Earlier research (2026-10-10) said end date: 2026-12-09.",
+        "2026-11-02 research: carried over from earlier research, not rechecked.",
+        "Earlier research relied on an aggregator; no organizer page found. Dates withheld.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -15836,7 +15692,7 @@
               "edition_supported": "2026",
               "date_opened": null,
               "supports": [
-                "baseline claim only; not reopened"
+                "earlier research claim only; not reopened"
               ]
             }
           ],
@@ -15846,7 +15702,7 @@
             }
           },
           "notes": [
-            "Baseline relied on an aggregator; no organizer page found. Dates withheld."
+            "Earlier research relied on an aggregator; no organizer page found. Dates withheld."
           ],
           "baseline_record_id": "bgls-ai-conference-2026"
         }
@@ -15891,9 +15747,9 @@
       "last_verified": null,
       "research_as_of": "2026-11-02",
       "notes": [
-        "Earlier research (2026-10-10) said start_date: 2027-02-22.",
-        "Earlier research (2026-10-10) said end_date: 2027-02-23.",
-        "Evidence level in 2026-11-02 research: unverified_baseline_claim_not_rechecked.",
+        "Earlier research (2026-10-10) said start date: 2027-02-22.",
+        "Earlier research (2026-10-10) said end date: 2027-02-23.",
+        "2026-11-02 research: carried over from earlier research, not rechecked.",
         "No organizer page identified. Dates withheld.",
         "Not rechecked in the 2026-12-22 research."
       ],
@@ -15979,7 +15835,7 @@
               "edition_supported": "2027",
               "date_opened": null,
               "supports": [
-                "baseline claim only; not reopened"
+                "earlier research claim only; not reopened"
               ]
             }
           ],
@@ -16033,8 +15889,8 @@
       ],
       "last_verified": null,
       "notes": [
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
-        "New record, surfaced by DeepSeek. Vendor event; digital-forensics focus makes it borderline for scope.",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
+        "Vendor event; digital-forensics focus makes it borderline for scope.",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -16059,7 +15915,7 @@
             }
           },
           "notes": [
-            "New record, surfaced by DeepSeek. Vendor event; digital-forensics focus makes it borderline for scope."
+            "Vendor event; digital-forensics focus makes it borderline for scope."
           ],
           "baseline_record_id": null,
           "id": "exterro-xchange-munich-2026",
@@ -16103,146 +15959,6 @@
       "research_as_of": "2026-11-02"
     },
     {
-      "id": "international-conference-on-emerging-technologies-internet-law-and-legal-innovation-icetilli-2027",
-      "name": "International Conference on Emerging Technologies, Internet Law, and Legal Innovation (ICETILLI 2027)",
-      "aliases": [
-        "International Conference on Emerging Technologies, Internet Law, and Legal Innovation (ICETILLI 2027)"
-      ],
-      "edition_year": 2027,
-      "start_date": null,
-      "end_date": null,
-      "city": "Seville",
-      "country": "Spain",
-      "venue": null,
-      "attendance_format": "in-person",
-      "organizer": "ConferenceLaw",
-      "official_website": "https://internationalconferencealerts.com/event-icetilli-seville-es-202701-101692068",
-      "registration_url": null,
-      "categories": [
-        "Dedicated Legaltech / Innovation",
-        "academic_aggregator_listing"
-      ],
-      "topics": [
-        "Internet law, emerging technologies, legal innovation"
-      ],
-      "audience": [
-        "Academic and practicing legal professionals"
-      ],
-      "review_status": "supplied_unverified",
-      "schedule_status": "dates_pending",
-      "reported_statuses": [
-        "Announced",
-        "unverified"
-      ],
-      "source_urls": [
-        "https://internationalconferencealerts.com/event-icetilli-seville-es-202701-101692068"
-      ],
-      "last_verified": null,
-      "research_as_of": "2026-11-02",
-      "notes": [
-        "Earlier research (2026-10-10) said start_date: 2027-01-22.",
-        "Earlier research (2026-10-10) said end_date: 2027-01-23.",
-        "Evidence level in 2026-11-02 research: unverified_baseline_claim_not_rechecked.",
-        "Aggregator-only listing typical of low-assurance academic conference networks. Dates withheld; consider excluding.",
-        "Not rechecked in the 2026-12-22 research."
-      ],
-      "conflicts": {
-        "dates": [
-          "2027-01-22/2027-01-23"
-        ]
-      },
-      "input_record_count": 2,
-      "input_file_count": 2,
-      "claims": [
-        {
-          "identity": "international conference on emerging technologies internet law and legal innovation icetilli 2027",
-          "name": "International Conference on Emerging Technologies, Internet Law, and Legal Innovation (ICETILLI 2027)",
-          "edition_year": 2027,
-          "start_date": "2027-01-22",
-          "end_date": "2027-01-23",
-          "city": "Seville",
-          "country": "Spain",
-          "venue": null,
-          "attendance_format": "in-person",
-          "organizer": "ConferenceLaw",
-          "category": "Dedicated Legaltech / Innovation",
-          "topics": [
-            "Internet law, emerging technologies, legal innovation"
-          ],
-          "audience": [
-            "Academic and practicing legal professionals"
-          ],
-          "official_website": "https://internationalconferencealerts.com/event-icetilli-seville-es-202701-101692068",
-          "registration_url": null,
-          "reported_status": "Announced",
-          "sources": [
-            "https://internationalconferencealerts.com/event-icetilli-seville-es-202701-101692068"
-          ],
-          "reported_last_verified": "2026-10-10",
-          "notes": [],
-          "input_file": "legaltech_conferences_2026_2027.json",
-          "input_section": "2027",
-          "input_index": 0,
-          "raw": {
-            "name": "International Conference on Emerging Technologies, Internet Law, and Legal Innovation (ICETILLI 2027)",
-            "dates": "2027-01-22 to 2027-01-23",
-            "location": "Seville, Spain (In-person)",
-            "organizer": "ConferenceLaw",
-            "category": "Dedicated Legaltech / Innovation",
-            "topics": "Internet law, emerging technologies, legal innovation",
-            "audience": "Academic and practicing legal professionals",
-            "url": "https://internationalconferencealerts.com/event-icetilli-seville-es-202701-101692068",
-            "status": "Announced",
-            "verified_date": "2026-10-10"
-          }
-        },
-        {
-          "input_file": "legal-events-2026-11-02.json",
-          "input_section": "upcoming_events",
-          "input_index": 75,
-          "id": "icetilli-2027",
-          "name": "International Conference on Emerging Technologies, Internet Law, and Legal Innovation (ICETILLI 2027)",
-          "aliases": [],
-          "edition_year": 2027,
-          "category": "academic_aggregator_listing",
-          "start_date": null,
-          "end_date": null,
-          "city": "Seville",
-          "country": "Spain",
-          "venue": null,
-          "attendance_format": null,
-          "organizer": null,
-          "official_website": null,
-          "registration_url": null,
-          "schedule_status": "unverified",
-          "registration_status": null,
-          "topics": [],
-          "audience": [],
-          "evidence_status": "unverified_baseline_claim_not_rechecked",
-          "sources": [
-            {
-              "url": "https://internationalconferencealerts.com/event-icetilli-seville-es-202701-101692068",
-              "publisher": "internationalconferencealerts.com (aggregator)",
-              "edition_supported": "2027",
-              "date_opened": null,
-              "supports": [
-                "baseline claim only; not reopened"
-              ]
-            }
-          ],
-          "conflicts": {
-            "dates": {
-              "baseline_unverified": "2027-01-22/2027-01-23"
-            }
-          },
-          "notes": [
-            "Aggregator-only listing typical of low-assurance academic conference networks. Dates withheld; consider excluding."
-          ],
-          "baseline_record_id": "international-conference-on-emerging-technologies-internet-law-and-legal-innovation-icetilli-2027"
-        }
-      ]
-    },
-    {
       "id": "lawfest-2027",
       "name": "LawFest 2027",
       "aliases": [
@@ -16283,9 +15999,9 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Date and city sourced from a vendor events page; official LawFest page and venue not directly verified.",
-        "Earlier research (2026-10-10) said start_date: 2027-02-25.",
-        "Earlier research (2026-10-10) said end_date: 2027-02-26.",
-        "Evidence level in 2026-11-02 research: unverified_baseline_claim_not_rechecked.",
+        "Earlier research (2026-10-10) said start date: 2027-02-25.",
+        "Earlier research (2026-10-10) said end date: 2027-02-26.",
+        "2026-11-02 research: carried over from earlier research, not rechecked.",
         "Organizer site unreachable (ECONNREFUSED). Dates withheld pending recheck.",
         "Not rechecked in the 2026-12-22 research."
       ],
@@ -16452,11 +16168,11 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "The site references both November and a Thursday, 7 May schedule; exact 2027 dates and venue are unresolved.",
-        "Earlier research (2026-10-10) said start_date: 2027-05-07.",
-        "Earlier research (2026-10-10) said end_date: 2027-05-07.",
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
+        "Earlier research (2026-10-10) said start date: 2027-05-07.",
+        "Earlier research (2026-10-10) said end date: 2027-05-07.",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
         "Dates withheld because the page mixes 2026 and 2027 content.",
-        "2026-11-02 research: date_withdrawn_to_null (conflict) (2027-05-07 to null). legalinnovation.ch mixes 2026 and 2027 content",
+        "2026-11-02 research: date withdrawn (conflict) (2027-05-07 to none). legalinnovation.ch mixes 2026 and 2027 content",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -16674,9 +16390,9 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Organizer explicitly says dates to be confirmed; limited livestream and on-demand.",
-        "Earlier research (2026-10-10) said attendance_format: hybrid.",
-        "Evidence level in 2026-11-02 research: organizer_supported_with_conflicts.",
-        "2026-11-02 research: status_clarified (dates pending to registrations open, dates to be confirmed). legalinnovationsummit.co.za",
+        "Earlier research (2026-10-10) said format: hybrid.",
+        "2026-11-02 research: checked on the organizer site, with conflicts noted.",
+        "2026-11-02 research: status clarified (dates pending to registrations open, dates to be confirmed). legalinnovationsummit.co.za",
         "Not rechecked in the 2026-12-22 research."
       ],
       "conflicts": {
@@ -16848,10 +16564,10 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Venue and registration link not verified.",
-        "Earlier research (2026-10-10) said start_date: 2027-06-08.",
-        "Earlier research (2026-10-10) said end_date: 2027-06-09.",
+        "Earlier research (2026-10-10) said start date: 2027-06-08.",
+        "Earlier research (2026-10-10) said end date: 2027-06-09.",
         "Earlier research (2026-10-10) said city: Cologne (Köln).",
-        "Evidence level in 2026-11-02 research: unverified_baseline_claim_not_rechecked.",
+        "2026-11-02 research: carried over from earlier research, not rechecked.",
         "Dates withheld pending recheck.",
         "Not rechecked in the 2026-12-22 research."
       ],
@@ -17010,10 +16726,10 @@
       "research_as_of": "2026-11-02",
       "notes": [
         "Programme TBA",
-        "Earlier research (2026-10-10) said start_date: 2027-04-08.",
-        "Earlier research (2026-10-10) said end_date: 2027-04-08.",
+        "Earlier research (2026-10-10) said start date: 2027-04-08.",
+        "Earlier research (2026-10-10) said end date: 2027-04-08.",
         "Earlier research (2026-10-10) said organizer: Swedish Bar Association (Advokatsamfundet).",
-        "Evidence level in 2026-11-02 research: unverified_baseline_claim_not_rechecked.",
+        "2026-11-02 research: carried over from earlier research, not rechecked.",
         "Article URL indicates a 2027 return was announced, but its contents could not be read. Dates withheld.",
         "Not rechecked in the 2026-12-22 research."
       ],
@@ -17131,6 +16847,175 @@
             "Article URL indicates a 2027 return was announced, but its contents could not be read. Dates withheld."
           ],
           "baseline_record_id": "legal-tech-ai-2027-advokatsamfundet"
+        }
+      ]
+    },
+    {
+      "id": "legal-tech-conference-2027-law-society-of-scotland",
+      "name": "Legal Tech Conference 2027 (Law Society of Scotland)",
+      "aliases": [
+        "Legal Tech Conference 2027 (Law Society of Scotland)"
+      ],
+      "edition_year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "venue": "Hilton Glasgow",
+      "attendance_format": "in-person",
+      "organizer": "Law Society of Scotland",
+      "official_website": "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/",
+      "registration_url": null,
+      "categories": [
+        "Legal Technology",
+        "bar_association"
+      ],
+      "topics": [
+        "legal technology developments",
+        "impact on daily work",
+        "legal technology"
+      ],
+      "audience": [
+        "Legal practitioners, in-house, large and small firms",
+        "solicitors"
+      ],
+      "review_status": "supplied_unverified",
+      "schedule_status": "dates_pending",
+      "reported_statuses": [
+        "Announced",
+        "unverified"
+      ],
+      "source_urls": [
+        "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/"
+      ],
+      "last_verified": null,
+      "research_as_of": "2026-11-02",
+      "notes": [
+        "Full programme TBA",
+        "Earlier research (2026-10-10) said start date: 2027-06-11.",
+        "Earlier research (2026-10-10) said end date: 2027-06-11.",
+        "2026-11-02 research: carried over from earlier research, not rechecked.",
+        "Other research also reports 11 June 2027 at Hilton Glasgow (source opened 'unknown'). The organizer page could not be opened, and searches find only the 2026 edition (5 Jun 2026, Hilton Glasgow), so no 2027 date is given.",
+        "Not rechecked in the 2026-12-22 research."
+      ],
+      "conflicts": {
+        "dates": [
+          "2027-06-11"
+        ],
+        "venue": [
+          "Hilton Glasgow"
+        ]
+      },
+      "input_record_count": 2,
+      "input_file_count": 2,
+      "claims": [
+        {
+          "identity": "legal tech conference 2027 law society of scotland",
+          "name": "Legal Tech Conference 2027 (Law Society of Scotland)",
+          "edition_year": 2027,
+          "start_date": "2027-06-11",
+          "end_date": "2027-06-11",
+          "city": "Glasgow",
+          "country": "United Kingdom",
+          "venue": "Hilton Glasgow",
+          "attendance_format": "in-person",
+          "organizer": "Law Society of Scotland",
+          "category": "Legal Technology",
+          "topics": [
+            "legal technology developments",
+            "impact on daily work"
+          ],
+          "audience": [
+            "Legal practitioners, in-house, large and small firms"
+          ],
+          "official_website": "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/",
+          "registration_url": null,
+          "reported_status": "Announced",
+          "sources": [
+            "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/"
+          ],
+          "reported_last_verified": "2026-10-10",
+          "notes": [
+            "Full programme TBA"
+          ],
+          "input_file": "deepseek_json_20261010_3c267f.json",
+          "input_section": "confirmed_events_2027",
+          "input_index": 3,
+          "raw": {
+            "event_name": "Legal Tech Conference 2027 (Law Society of Scotland)",
+            "edition_year": 2027,
+            "start_date": "2027-06-11",
+            "end_date": "2027-06-11",
+            "city": "Glasgow",
+            "country": "UK",
+            "venue": "Hilton Glasgow",
+            "format": "In-person only",
+            "organizer": "Law Society of Scotland",
+            "category": "Legal Technology",
+            "main_topics": [
+              "legal technology developments",
+              "impact on daily work"
+            ],
+            "intended_audience": "Legal practitioners, in-house, large and small firms",
+            "website": "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/",
+            "status": "Announced",
+            "sources": [
+              "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/"
+            ],
+            "last_verified": "2026-10-10",
+            "unresolved": "Full programme TBA"
+          }
+        },
+        {
+          "input_file": "legal-events-2026-11-02.json",
+          "input_section": "upcoming_events",
+          "input_index": 81,
+          "id": "law-society-of-scotland-legal-tech-conference-2027",
+          "name": "Legal Tech Conference 2027 (Law Society of Scotland)",
+          "aliases": [],
+          "edition_year": 2027,
+          "category": "bar_association",
+          "start_date": null,
+          "end_date": null,
+          "city": "Glasgow",
+          "country": "United Kingdom",
+          "venue": null,
+          "attendance_format": null,
+          "organizer": "Law Society of Scotland",
+          "official_website": "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/",
+          "registration_url": null,
+          "schedule_status": "unverified",
+          "registration_status": null,
+          "topics": [
+            "legal technology"
+          ],
+          "audience": [
+            "solicitors"
+          ],
+          "evidence_status": "unverified_baseline_claim_not_rechecked",
+          "sources": [
+            {
+              "url": "https://www.lawscot.org.uk/members/cpd-training/flagship-conferences/legal-tech-conference/",
+              "publisher": "Law Society of Scotland",
+              "edition_supported": "2027",
+              "date_opened": "2026-11-02",
+              "supports": [
+                "not supported: HTTP 403 on 2026-11-02"
+              ]
+            }
+          ],
+          "conflicts": {
+            "dates": {
+              "baseline_unverified": "2027-06-11"
+            },
+            "venue": {
+              "deepseek_claim_unverified": "Hilton Glasgow"
+            }
+          },
+          "notes": [
+            "Other research also reports 11 June 2027 at Hilton Glasgow (source opened 'unknown'). The organizer page could not be opened, and searches find only the 2026 edition (5 Jun 2026, Hilton Glasgow), so no 2027 date is given."
+          ],
+          "baseline_record_id": "legal-tech-conference-2027-law-society-of-scotland"
         }
       ]
     }
@@ -18073,7 +17958,7 @@
       "input_file": "legal-events-2026-11-02.json"
     },
     {
-      "reason": "on hold: ILTA conferences listing (opened 2026-11-02) says 'Event is On Hold'. Not in baseline; small-format event, recorded for awareness only.",
+      "reason": "on hold: ILTA conferences listing (opened 2026-11-02) says 'Event is On Hold'. Not in earlier research; small-format event, recorded for awareness only.",
       "record": {
         "baseline_record_id": null,
         "name": "ILTA IG Day Dec 2026",
@@ -18082,12 +17967,12 @@
         "city": null,
         "country": null,
         "status": "on hold",
-        "evidence": "ILTA conferences listing (opened 2026-11-02) says 'Event is On Hold'. Not in baseline; small-format event, recorded for awareness only."
+        "evidence": "ILTA conferences listing (opened 2026-11-02) says 'Event is On Hold'. Not in earlier research; small-format event, recorded for awareness only."
       },
       "input_file": "legal-events-2026-11-02.json"
     },
     {
-      "reason": "past: Exterro page (opened 2026-11-02) still shows 21–23 Sep 2026; DeepSeek listed it as upcoming in error. Recorded for awareness.",
+      "reason": "past: Exterro page (opened 2026-11-02) still shows 21–23 Sep 2026; earlier research listed it as upcoming in error. Recorded for awareness.",
       "record": {
         "baseline_record_id": null,
         "name": "Exterro XChange Global 2026",
@@ -18096,9 +17981,154 @@
         "city": "Nashville",
         "country": "United States",
         "status": "past",
-        "evidence": "Exterro page (opened 2026-11-02) still shows 21–23 Sep 2026; DeepSeek listed it as upcoming in error. Recorded for awareness."
+        "evidence": "Exterro page (opened 2026-11-02) still shows 21–23 Sep 2026; earlier research listed it as upcoming in error. Recorded for awareness."
       },
       "input_file": "legal-events-2026-11-02.json"
+    },
+    {
+      "reason": "Listed only by academic conference aggregator sites, with no organizer page or dates found; such listings are often low-assurance.",
+      "record": {
+        "id": "international-conference-on-emerging-technologies-internet-law-and-legal-innovation-icetilli-2027",
+        "name": "International Conference on Emerging Technologies, Internet Law, and Legal Innovation (ICETILLI 2027)",
+        "aliases": [
+          "International Conference on Emerging Technologies, Internet Law, and Legal Innovation (ICETILLI 2027)"
+        ],
+        "edition_year": 2027,
+        "start_date": null,
+        "end_date": null,
+        "city": "Seville",
+        "country": "Spain",
+        "venue": null,
+        "attendance_format": "in-person",
+        "organizer": "ConferenceLaw",
+        "official_website": "https://internationalconferencealerts.com/event-icetilli-seville-es-202701-101692068",
+        "registration_url": null,
+        "categories": [
+          "Dedicated Legaltech / Innovation",
+          "academic_aggregator_listing"
+        ],
+        "topics": [
+          "Internet law, emerging technologies, legal innovation"
+        ],
+        "audience": [
+          "Academic and practicing legal professionals"
+        ],
+        "review_status": "supplied_unverified",
+        "schedule_status": "dates_pending",
+        "reported_statuses": [
+          "Announced",
+          "unverified"
+        ],
+        "source_urls": [
+          "https://internationalconferencealerts.com/event-icetilli-seville-es-202701-101692068"
+        ],
+        "last_verified": null,
+        "research_as_of": "2026-11-02",
+        "notes": [
+          "Earlier research (2026-10-10) said start date: 2027-01-22.",
+          "Earlier research (2026-10-10) said end date: 2027-01-23.",
+          "2026-11-02 research: carried over from earlier research, not rechecked.",
+          "Listed only by academic conference aggregators, with no organizer page found. No dates given.",
+          "Not rechecked in the 2026-12-22 research.",
+          "Excluded in the 2026-12-22 research: Listed only by academic conference aggregator sites, with no organizer page or dates found; such listings are often low-assurance."
+        ],
+        "conflicts": {
+          "dates": [
+            "2027-01-22/2027-01-23"
+          ]
+        },
+        "input_record_count": 2,
+        "input_file_count": 2,
+        "claims": [
+          {
+            "identity": "international conference on emerging technologies internet law and legal innovation icetilli 2027",
+            "name": "International Conference on Emerging Technologies, Internet Law, and Legal Innovation (ICETILLI 2027)",
+            "edition_year": 2027,
+            "start_date": "2027-01-22",
+            "end_date": "2027-01-23",
+            "city": "Seville",
+            "country": "Spain",
+            "venue": null,
+            "attendance_format": "in-person",
+            "organizer": "ConferenceLaw",
+            "category": "Dedicated Legaltech / Innovation",
+            "topics": [
+              "Internet law, emerging technologies, legal innovation"
+            ],
+            "audience": [
+              "Academic and practicing legal professionals"
+            ],
+            "official_website": "https://internationalconferencealerts.com/event-icetilli-seville-es-202701-101692068",
+            "registration_url": null,
+            "reported_status": "Announced",
+            "sources": [
+              "https://internationalconferencealerts.com/event-icetilli-seville-es-202701-101692068"
+            ],
+            "reported_last_verified": "2026-10-10",
+            "notes": [],
+            "input_file": "legaltech_conferences_2026_2027.json",
+            "input_section": "2027",
+            "input_index": 0,
+            "raw": {
+              "name": "International Conference on Emerging Technologies, Internet Law, and Legal Innovation (ICETILLI 2027)",
+              "dates": "2027-01-22 to 2027-01-23",
+              "location": "Seville, Spain (In-person)",
+              "organizer": "ConferenceLaw",
+              "category": "Dedicated Legaltech / Innovation",
+              "topics": "Internet law, emerging technologies, legal innovation",
+              "audience": "Academic and practicing legal professionals",
+              "url": "https://internationalconferencealerts.com/event-icetilli-seville-es-202701-101692068",
+              "status": "Announced",
+              "verified_date": "2026-10-10"
+            }
+          },
+          {
+            "input_file": "legal-events-2026-11-02.json",
+            "input_section": "upcoming_events",
+            "input_index": 75,
+            "id": "icetilli-2027",
+            "name": "International Conference on Emerging Technologies, Internet Law, and Legal Innovation (ICETILLI 2027)",
+            "aliases": [],
+            "edition_year": 2027,
+            "category": "academic_aggregator_listing",
+            "start_date": null,
+            "end_date": null,
+            "city": "Seville",
+            "country": "Spain",
+            "venue": null,
+            "attendance_format": null,
+            "organizer": null,
+            "official_website": null,
+            "registration_url": null,
+            "schedule_status": "unverified",
+            "registration_status": null,
+            "topics": [],
+            "audience": [],
+            "evidence_status": "unverified_baseline_claim_not_rechecked",
+            "sources": [
+              {
+                "url": "https://internationalconferencealerts.com/event-icetilli-seville-es-202701-101692068",
+                "publisher": "internationalconferencealerts.com (aggregator)",
+                "edition_supported": "2027",
+                "date_opened": null,
+                "supports": [
+                  "earlier research claim only; not reopened"
+                ]
+              }
+            ],
+            "conflicts": {
+              "dates": {
+                "baseline_unverified": "2027-01-22/2027-01-23"
+              }
+            },
+            "notes": [
+              "Listed only by academic conference aggregators, with no organizer page found. No dates given."
+            ],
+            "baseline_record_id": "international-conference-on-emerging-technologies-internet-law-and-legal-innovation-icetilli-2027"
+          }
+        ]
+      },
+      "input_file": "legal-events-2026-12-22.json"
     }
   ],
   "recurring_leads": [
@@ -18529,12 +18559,12 @@
       "claims": [
         {
           "name": "Legal Tech Show London",
-          "organizer": "CloserStill Media (per baseline)",
+          "organizer": "CloserStill Media (per earlier research)",
           "edition_sought": "2027 (or late-2026 if applicable)",
           "start_date": null,
           "end_date": null,
           "last_known_edition": null,
-          "lead_status": "not rechecked in this pass; carried from baseline",
+          "lead_status": "not rechecked in this pass; carried from earlier research",
           "sources": [],
           "notes": [],
           "input_file": "legal-events-2026-11-02.json"
@@ -18551,7 +18581,7 @@
           "start_date": null,
           "end_date": null,
           "last_known_edition": null,
-          "lead_status": "not rechecked in this pass; carried from baseline",
+          "lead_status": "not rechecked in this pass; carried from earlier research",
           "sources": [],
           "notes": [],
           "input_file": "legal-events-2026-11-02.json"
@@ -18568,7 +18598,7 @@
           "start_date": null,
           "end_date": null,
           "last_known_edition": null,
-          "lead_status": "not rechecked in this pass; carried from baseline",
+          "lead_status": "not rechecked in this pass; carried from earlier research",
           "sources": [],
           "notes": [],
           "input_file": "legal-events-2026-11-02.json"
@@ -18585,7 +18615,7 @@
           "start_date": null,
           "end_date": null,
           "last_known_edition": null,
-          "lead_status": "not rechecked in this pass; carried from baseline",
+          "lead_status": "not rechecked in this pass; carried from earlier research",
           "sources": [
             {
               "url": "https://www.lexmundi.com/events/2026/03/2026-lex-mundi-asia-pacific-regional-conference/",
@@ -18613,7 +18643,7 @@
           "start_date": null,
           "end_date": null,
           "last_known_edition": null,
-          "lead_status": "not rechecked in this pass; carried from baseline",
+          "lead_status": "not rechecked in this pass; carried from earlier research",
           "sources": [],
           "notes": [],
           "input_file": "legal-events-2026-11-02.json"
@@ -18644,7 +18674,7 @@
             }
           ],
           "notes": [
-            "Replaces baseline lead 'Australian Legal Technology Association (ALTA) Events'."
+            "Replaces earlier research lead 'Australian Legal Technology Association (ALTA) Events'."
           ],
           "input_file": "legal-events-2026-11-02.json"
         }
@@ -18660,7 +18690,7 @@
           "start_date": null,
           "end_date": null,
           "last_known_edition": null,
-          "lead_status": "not rechecked in this pass; carried from baseline",
+          "lead_status": "not rechecked in this pass; carried from earlier research",
           "sources": [],
           "notes": [],
           "input_file": "legal-events-2026-11-02.json"
@@ -19049,17 +19079,17 @@
           "sources": [
             {
               "url": "https://www.legaltechnologist.co.uk/post/futurelaw-2026-discounted-tickets",
-              "publisher": "The Legal Technologist (via DeepSeek)",
+              "publisher": "The Legal Technologist",
               "edition_supported": "2026",
               "date_opened": null,
               "supports": [
                 "2026 dates, city"
               ],
-              "note": "Cited by DeepSeek; not reopened by us."
+              "note": "Cited in secondary research; not opened."
             }
           ],
           "notes": [
-            "Added from DeepSeek. Distinct from Stanford CodeX FutureLaw."
+            "Added from secondary research. Distinct from Stanford CodeX FutureLaw."
           ],
           "input_file": "legal-events-2026-11-02.json"
         }

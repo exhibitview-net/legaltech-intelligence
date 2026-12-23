@@ -3,6 +3,7 @@ Evidence remains report-derived; running this does not perform fresh web verific
 """
 from pathlib import Path
 import json, re, hashlib, unicodedata
+from public_notes import clean, clean_list
 ROOT=Path(__file__).resolve().parents[1]
 reports=json.loads((ROOT/'data/extracted-reports.json').read_text())
 months='January February March April May June July August September October November December'.split()
@@ -83,7 +84,7 @@ for report in reports:
         if company=='Sirion':buyer='Haveli Investments'
         mid=slug(company)+'-'+event_date+'-'+slug(kind)
         milestone={'date':event_date,'kind':event_kind,'date_precision':'qualified' if len(date_candidates)>1 or 'reported' in timing or '–' in timing else 'day','date_label':timing,'alternative_dates':date_candidates[1:],'amount':a,'amount_eligible_for_subtotal':eligible,'review_status':review,'evidence_level':verification,'source_report':report['file'],'notes':notes}
-        entries.append({'id':mid,'company_id':slug(company),'company_name':company,'company_aliases': ['Silex'] if company=='Ex Nunc Intelligence' else ['beglaubigt.de'] if company=='Openlaw' else ['ILS'] if company=='Intelligent Legal Solutions' else [],'website':website,'product':product,'category':category(product),'type':kind,'announcement_date':event_date,'buyer':buyer,'investors':fields.get('Investors'),'round':(re.search(r'Series [A-Z](?:-\d)?|pre-seed|seed|strategic',details,re.I) or [None])[0],'milestones':[milestone],'review_status':review,'scope':'core','sources':source_links,'report_evidence':[{'report':report['file'],'section':section,'paragraph_start':i,'paragraph_end':end,'title':title,'paragraphs':body}],'notes':[]})
+        entries.append({'id':mid,'company_id':slug(company),'company_name':company,'company_aliases': ['Silex'] if company=='Ex Nunc Intelligence' else ['beglaubigt.de'] if company=='Openlaw' else ['ILS'] if company=='Intelligent Legal Solutions' else [],'website':website,'product':product,'category':category(product),'type':kind,'announcement_date':event_date,'buyer':buyer,'investors':fields.get('Investors'),'round':'Growth' if re.search(r'\bgrowth round\b',details,re.I) else (re.search(r'\bSeries [A-Z](?:-\d)?\b|(?i:pre-seed|seed|strategic)',details) or [None])[0],'milestones':[milestone],'review_status':review,'scope':'core','sources':source_links,'report_evidence':[{'report':report['file'],'section':section,'paragraph_start':i,'paragraph_end':end,'title':title,'paragraphs':body}],'notes':[]})
 
 # Merge the specific round extensions and closing milestones; never merge by company alone.
 merge_specs=[('Legora','funding','2026-03-10',['2026-04-30']),('Wordsmith AI','funding','2026-06-03',['2026-08-05']),('Doctrine','acquisition','2026-04-28',['2026-09-03']),('Sirion','majority_investment','2026-01-08',['2026-02-23']),('Fearn','funding','2026-06-10',['2026-09-23'])]
@@ -113,7 +114,25 @@ for x in entries:
     if x['company_name']=='eDOCS':
         x['announcement_date']=None;x['notes'].append('January 12 completion is established; original agreement date is unknown.')
     if x['company_name']=='Orbital':x['milestones'][0]['notes']+=' January 23 earliest post is supplied/unverified; January 26 formal investor release checked in report.'
-    if x['company_name']=='Rasa Legal':x['milestones'][0]['date']='2026-05-18';x['announcement_date']='2026-05-18'
+    if x['company_name']=='Rasa Legal':
+        # The release dateline is May 18; the web page is dated May 19. Keep the ID in step with the date.
+        x['milestones'][0].update(date='2026-05-18',alternative_dates=['2026-05-19']);x['announcement_date']='2026-05-18';x['id']='rasa-legal-2026-05-18-funding'
+    # Primary sources found on 22 Dec 2026 for records whose only link was a running funding timeline,
+    # and for the Etain modules record, which had no link at all.
+    extra={'Concorda':[('Concorda - Litigation tech startup Concorda announces $3.8M seed round','https://www.concordahq.com/blog/concorda-seed-round'),
+                       ('Legaltech News - Litigation tech startup Concorda announces $3.8M seed round','https://www.law.com/legaltechnews/2026/09/08/litigation-tech-startup-concorda-announces-38m-seed-round-/')],
+           'Magnar':[('Gunderson Dettmer - Chile-based Magnar announces $8 million Series A','https://catalyze.gunder.com/en/news-insights/client-news/chile-based-magnar-announces-dollar8-million-series-a'),
+                     ('LatamList - Magnar raises $8M Series A','https://latamlist.com/magnar-raises-8m-series-a/')],
+           'Etain HighQ modules':[('LegalTechTalk - Thomson Reuters buys Etain\'s HighQ add-on modules','https://www.legaltech-talk.com/thomson-reuters-buys-etains-highq-add-on-modules/')]}
+    extra_note={'Concorda':'Company announcement (8 Sep 2026) and Legaltech News coverage added on 22 Dec 2026.',
+                'Magnar':'Adviser announcement and LatamList coverage added on 22 Dec 2026. Gunderson and Legaltech News date the announcement 8 Sep 2026, one day before the date recorded here.',
+                'Etain HighQ modules':'LegalTechTalk coverage dated 1 Apr 2026 added on 22 Dec 2026; it confirms Thomson Reuters bought the modules.'}
+    if x['company_name'] in extra:
+        x['sources']+=[{'label':l,'url':u,'report':report_file} for l,u in extra[x['company_name']] for report_file in [x['report_evidence'][0]['report']]]
+        x['notes'].append(extra_note[x['company_name']])
+    if x['company_name']=='Lexbase':
+        # Septeo's 3 Sep release describes the acquisition as finalized, so it closed by that date.
+        x['milestones'].append({**x['milestones'][0],'kind':'completion','date_precision':'qualified','date_label':'Completed by September 3 (release describes the acquisition as finalized)','alternative_dates':[],'amount':None,'amount_eligible_for_subtotal':False,'notes':'Septeo\'s September 3 release describes the acquisition as finalized; the exact closing day is not stated.'})
     if x['company_name']=='WordRake':
         x['milestones'].append({**x['milestones'][0],'date':'2026-02-12','kind':'completion','date_label':'February 12 reported asset-purchase completion','amount':None,'amount_eligible_for_subtotal':False,'notes':'Report distinguishes February 11 announcement coverage from February 12 completed asset purchase.'})
     x['sources']=list({(s['url'],s['report']):s for s in x['sources']}.values())
@@ -142,6 +161,10 @@ if 'intelligent-legal-solutions' in candidates:
     c=candidates.pop('intelligent-legal-solutions');base=next(x for x in entries if x['company_name']=='Intelligent Legal Solutions');base['report_evidence']+=c['report_evidence'];base['sources']+=c['sources'];base['notes'].append('Supplied June US$1M reference does not establish separate financing; retained as evidence for review.')
 
 transactions=sorted(entries+list(candidates.values()),key=lambda x:(x['announcement_date'] or '9999',x['id']))
+# Reader-facing notes: rewrite working chatter from the monthly reports (report_evidence keeps the original text).
+for x in transactions:
+    x['notes']=clean_list(x['notes']);x['product']=clean(x['product'])
+    for m in x['milestones']:m['notes']=clean(m['notes'])
 assert len({x['id'] for x in transactions})==len(transactions)
 dataset={'schema_version':1,'dataset_version':'2026-10-10.2','coverage':{'start':'2026-01-01','end':'2026-09-30','exhaustive':False,'verification_basis':'Selected web checks described in monthly reports; no new source-page verification during import.'},'reports':[{'file':r['file'],'sha256':r['sha256']} for r in reports],'reconciliations':reconciliations,'transactions':transactions}
 (ROOT/'data/transactions.json').write_text(json.dumps(dataset,ensure_ascii=False,indent=2)+'\n')

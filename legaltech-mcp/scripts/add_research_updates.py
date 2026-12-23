@@ -13,6 +13,8 @@ Update file shape:
 """
 from pathlib import Path
 import json, hashlib, sys
+from public_notes import check
+from labels import round_label, check_categories
 ROOT=Path(__file__).resolve().parents[1]
 path=ROOT/'data/transactions.json'
 data=json.loads(path.read_text())
@@ -48,5 +50,14 @@ for f in updates:
     if u.get('dataset_version'): data['dataset_version']=u['dataset_version']
 data['coverage']['verification_basis']='Selected web checks described in monthly reports (Jan-Sep 2026) and in the JSON research updates listed under reports; no new source-page verification during import.'
 data['transactions'].sort(key=lambda t:(t['announcement_date'] or '9999',t['id']))
+for t in data['transactions']:t['round']=round_label(t['round'])
+check_categories(data['transactions'])
+# Fail the build if working notes (internal IDs, tool names, schema limits) would reach readers.
+where,texts=[],[]
+for t in data['transactions']:
+    for k in ('product','investors','buyer','round'):where.append(f"{t['id']}.{k}");texts.append(t[k])
+    for n in t['notes']:where.append(f"{t['id']}.notes");texts.append(n)
+    for m in t['milestones']:where.append(f"{t['id']}.{m['date']}.{m['kind']}");texts.append(m['notes'])
+check(where,texts)
 path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps({'updates':[f.name for f in updates],'transactions':len(data['transactions']),'coverage':data['coverage']['end'],'dataset_version':data['dataset_version']}))

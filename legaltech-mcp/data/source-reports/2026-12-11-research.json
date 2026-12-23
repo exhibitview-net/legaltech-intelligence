@@ -32,6 +32,10 @@
     {
       "name": "Juritas (EUR 1.4M pre-seed, Nov 2026)",
       "reason": "Rejected on 2026-12-11 after a hand check of the source. Codex had also cited swedishtechnews.com and the LegalTech Fund December Funds Flow."
+    },
+    {
+      "name": "Knool (Convoi Ventures investment, Dec 2026)",
+      "reason": "Only a PitchBook search snippet; no company, investor or press source for the round could be found (checked 22 Dec 2026)."
     }
   ],
   "transactions": [
@@ -79,45 +83,9 @@
       ],
       "notes": [
         "Adjacent scope: legaltech buyer, non-legal target (acqui-hire for Harvey's context layer).",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ],
       "report_evidence": []
-    },
-    {
-      "id": "knool-2026-12-01-funding",
-      "company_id": "knool",
-      "company_name": "Knool",
-      "company_aliases": [],
-      "website": null,
-      "product": "AI litigation workspace.",
-      "category": "litigation_and_discovery",
-      "type": "funding",
-      "announcement_date": "2026-12-01",
-      "buyer": null,
-      "investors": "Convoi Ventures (per PitchBook snippet).",
-      "round": null,
-      "milestones": [
-        {
-          "date": "2026-12-01",
-          "kind": "announcement",
-          "date_precision": "day",
-          "date_label": "2026-12-01",
-          "alternative_dates": [],
-          "amount": null,
-          "amount_eligible_for_subtotal": false,
-          "review_status": "pending",
-          "evidence_level": "supplied",
-          "source_report": "2026-12-11-research.json",
-          "notes": "Tracker snippet only; no opened source."
-        }
-      ],
-      "review_status": "pending",
-      "scope": "borderline",
-      "sources": [],
-      "report_evidence": [],
-      "notes": [
-        "Tracker snippet only; no opened source."
-      ]
     },
     {
       "id": "factum-ia-2026-10-22-funding",
@@ -144,7 +112,7 @@
           "review_status": "reviewed",
           "evidence_level": "report_primary",
           "source_report": "2026-12-11-research.json",
-          "notes": "Strategic 30% minority stake recorded as funding (the schema has no minority-stake type). Terms undisclosed."
+          "notes": "Strategic 30% minority stake recorded as funding (there is no separate minority-stake type). Terms undisclosed."
         }
       ],
       "review_status": "reviewed",
@@ -158,8 +126,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Strategic 30% minority stake recorded as funding (the schema has no minority-stake type). Terms undisclosed.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Strategic 30% minority stake recorded as funding (there is no separate minority-stake type). Terms undisclosed.",
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -202,7 +170,7 @@
       "report_evidence": [],
       "notes": [
         "Borderline: procurement software. Docusign release seen in search results only; not opened.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -335,8 +303,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate lawconnect-finchly-unresolved.",
-        "Resolves the earlier undated lead lawconnect-finchly-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -480,8 +447,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate avvoka-unresolved. The issuer dates its release March 9. Later reporting dates were not used.",
-        "Resolves the earlier undated lead avvoka-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports. The issuer dates its release March 9. Later reporting dates were not used.",
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -527,8 +494,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate pointone-unresolved.",
-        "Resolves the earlier undated lead pointone-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -570,8 +536,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate epiq-litlingo-unresolved.",
-        "Resolves the earlier undated lead epiq-litlingo-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -659,8 +624,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline buyer candidate alt-legal-unresolved.",
-        "Resolves the earlier undated lead alt-legal-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -797,7 +761,7 @@
       "notes": [
         "Issuer release confirms the $3.2 million round. Counsel labels it pre-seed in November coverage. Both sources identify the same investors and amount.",
         "Some coverage dates this 2026-11-12; 2026-06-01 is the earliest public announcement found.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -843,8 +807,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Trade coverage calls it seed. Resolves baseline candidate bayshore-unresolved.",
-        "Resolves the earlier undated lead bayshore-unresolved from the monthly reports."
+        "Trade coverage calls it seed. Replaces an undated lead from the monthly reports.",
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -886,8 +850,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate legora-acquires-cadastral-unresolved. Included for its commercial real estate legal workflows.",
-        "Resolves the earlier undated lead legora-acquires-cadastral-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports. Included for its commercial real estate legal workflows.",
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -1013,8 +977,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "June 10 local coverage predates roundup dates in June and July. Resolves baseline candidate inspira-unresolved.",
-        "Resolves the earlier undated lead inspira-unresolved from the monthly reports."
+        "June 10 local coverage predates roundup dates in June and July. Replaces an undated lead from the monthly reports.",
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -1063,8 +1027,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "The buyer confirms an asset and talent acquisition. The first available dated report is June 15, with June 16 also reported. Resolves baseline candidate summize-innolaw-group-unresolved.",
-        "Resolves the earlier undated lead summize-innolaw-group-unresolved from the monthly reports."
+        "The buyer confirms an asset and talent acquisition. The first available dated report is June 15, with June 16 also reported. Replaces an undated lead from the monthly reports.",
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -1110,8 +1074,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate kalipso-unresolved.",
-        "Resolves the earlier undated lead kalipso-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -1199,7 +1162,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Issuer later confirmed a July Series B of KRW 16.5 billion. KRW is outside the MCP currency enum. Exact first public day is provisional."
+        "Issuer later confirmed a July Series B of KRW 16.5 billion. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. Exact first public day is provisional."
       ]
     },
     {
@@ -1241,7 +1204,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Explicit scope exception requested for this confirmed acquisition. Benchmark’s original product was built for investment teams."
+        "Included as an exception to the usual scope because it is a confirmed acquisition by a legaltech company. Benchmark’s original product was built for investment teams."
       ]
     },
     {
@@ -1338,8 +1301,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate copysight-unresolved.",
-        "Resolves the earlier undated lead copysight-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -1497,6 +1459,19 @@
           "evidence_level": "report_primary",
           "source_report": "2026-12-11-research.json",
           "notes": ""
+        },
+        {
+          "date": "2026-09-07",
+          "kind": "completion",
+          "date_precision": "day",
+          "date_label": "2026-09-07",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "PSA reported the acquisition as completed in its 7 Sep 2026 release; no separate closing date was given."
         }
       ],
       "sources": [
@@ -1592,7 +1567,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Explicit scope exception requested for this confirmed acquisition. The original security product is general-purpose."
+        "Included as an exception to the usual scope because it is a confirmed acquisition by a legaltech company. The original security product is general-purpose."
       ]
     },
     {
@@ -1688,7 +1663,7 @@
       "notes": [
         "The €3 million figure is valuation. The incremental pre-seed amount was undisclosed.",
         "Some coverage dates this 2026-10-02; 2026-09-10 is the earliest public announcement found.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -1730,8 +1705,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Trade coverage gives US$10.4 million. Original denomination and incremental amount remain unconfirmed. Resolves baseline candidate resolutiion-unresolved.",
-        "Resolves the earlier undated lead resolutiion-unresolved from the monthly reports."
+        "Trade coverage gives US$10.4 million. Original denomination and incremental amount remain unconfirmed. Replaces an undated lead from the monthly reports.",
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -1824,8 +1799,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate litem-unresolved. The Form D discloses September 9 first sale and US$6,173,982 sold, combining new cash with conversion of outstanding debt and convertible securities. It does not separate the incremental proceeds or identify investors.",
-        "Resolves the earlier undated lead litem-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports. The Form D discloses September 9 first sale and US$6,173,982 sold, combining new cash with conversion of outstanding debt and convertible securities. It does not separate the incremental proceeds or identify investors.",
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -1977,7 +1952,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "SEK 40 million in an equity issuance, outside the MCP currency enum.",
+        "SEK 40 million in an equity issuance. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL.",
         "Some coverage dates this 2026-10-05; 2026-09-30 is the earliest public announcement found."
       ]
     },
@@ -2376,9 +2351,9 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves unnamed-legal-services-venture-unresolved in the October file. The founder disclosed the round publicly to Axios on October 6. The October 7 release and October 8 specialist coverage describe the same financing. The proposed $100 million Series A was a target.",
+        "Same deal as the unnamed legal services venture in the October research. The founder disclosed the round publicly to Axios on October 6. The October 7 release and October 8 specialist coverage describe the same financing. The proposed $100 million Series A was a target.",
         "Some coverage dates this 2026-10-08; 2026-10-06 is the earliest public announcement found.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -2481,7 +2456,7 @@
       "report_evidence": [],
       "notes": [
         "Company and trade evidence supports the $4.6 million seed. Scope remains pending because the main offering is financial-services regulatory compliance.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -2535,7 +2510,7 @@
       "report_evidence": [],
       "notes": [
         "Investor confirms the €2 million seed. The exact first-public date needs a readable dated announcement.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -2568,6 +2543,19 @@
           "evidence_level": "report_primary",
           "source_report": "2026-12-11-research.json",
           "notes": "Price undisclosed. Octagon records announcement and completion on 14 Oct. Founder Lionel Bloch joins Lineal."
+        },
+        {
+          "date": "2026-10-14",
+          "kind": "completion",
+          "date_precision": "day",
+          "date_label": "2026-10-14",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Octagon, the adviser, records announcement and completion on 14 Oct 2026."
         }
       ],
       "sources": [
@@ -2642,7 +2630,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves the earlier undated lead chariot-claims-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -2712,7 +2700,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Beringer confirmed the carve-out closed December 10. The October ID had an underscore in its suffix. The retained stake and October-file classification are preserved."
+        "Beringer confirmed the carve-out closed December 10. The retained stake and October classification are preserved."
       ]
     },
     {
@@ -2885,7 +2873,7 @@
       "report_evidence": [],
       "notes": [
         "Trade coverage calls it pre-seed. An issuer stage statement was not found.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -3166,7 +3154,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -3381,7 +3369,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -3438,7 +3426,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "SEK 7,000,000, outside the MCP currency enum. Some coverage calls the first external round seed. An issuer stage label was not found."
+        "SEK 7,000,000. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. Some coverage calls the first external round seed. An issuer stage label was not found."
       ]
     },
     {
@@ -3539,7 +3527,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -3651,7 +3639,7 @@
       "report_evidence": [],
       "notes": [
         "Both parties confirm the strategic growth investment. The incremental amount was undisclosed and the terms did not establish a control acquisition.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -3703,7 +3691,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -3751,7 +3739,7 @@
       "report_evidence": [],
       "notes": [
         "Some coverage dates this 2026-11-14; 2026-11-13 is the earliest public announcement found.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -4058,7 +4046,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -4105,7 +4093,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Sansan disclosed JPY 7.124 billion for shares and rights, or about JPY 7.134 billion with expenses. JPY is outside the MCP enum. December 11 was the planned close. Completion was not verified."
+        "Sansan disclosed JPY 7.124 billion for shares and rights, or about JPY 7.134 billion with expenses. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. December 11 was the planned close. Completion was not verified."
       ]
     },
     {
@@ -4383,7 +4371,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Enterprise value NOK 350 million, outside the MCP enum. DIBkunnskap is an intragroup transfer. The acquisition loan is separate from venture financing."
+        "Enterprise value NOK 350 million. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. DIBkunnskap is an intragroup transfer. The acquisition loan is separate from venture financing."
       ]
     },
     {
@@ -4446,14 +4434,16 @@
       "report_evidence": [],
       "notes": [
         "The parties did not disclose a price in the opened sources.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
       "id": "mntsq-2026-12-02-funding",
       "company_id": "mntsq",
       "company_name": "MNTSQ",
-      "company_aliases": [],
+      "company_aliases": [
+        "マンツク"
+      ],
       "website": "https://mntsq.co.jp/",
       "product": "Japanese contract lifecycle management and legal workflow software.",
       "category": "contracts",
@@ -4488,7 +4478,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "JPY 1.12 billion in combined equity and debt, without component amounts. JPY is outside the MCP enum. One record for the combined financing."
+        "JPY 1.12 billion in combined equity and debt, without component amounts. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. One record for the combined financing."
       ]
     },
     {
@@ -4590,7 +4580,7 @@
       "report_evidence": [],
       "notes": [
         "Both parties confirm the strategic investment. The amount is undisclosed. The releases do not establish whether it is part of the September offering.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     }
   ],

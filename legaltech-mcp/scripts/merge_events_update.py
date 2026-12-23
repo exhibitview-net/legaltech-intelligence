@@ -5,9 +5,14 @@ live list (rechecked records keyed by baseline_record_id, new records, past/canc
 log). This keeps every earlier claim, applies the newer values, and writes what changed into notes,
 so nothing from the older research is silently lost. Still supplied research, not ExhibitView verification.
 
+An update can also drop an existing event: an "exclusions" entry with a baseline_record_id moves that
+event, with all its claims, into "excluded" with the given reason. Notes are rewritten into reader-facing
+wording by public_notes.py, and the merge fails if working chatter would reach readers.
+
 Usage: python3 scripts/merge_events_update.py <update.json> <dataset_version>
 """
 import json, pathlib, re, sys, hashlib, shutil, collections, copy
+from public_notes import clean, clean_list, check
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / 'data'
@@ -34,7 +39,7 @@ for c in upd.get('changes_to_existing_records', []):
     if c.get('record'): changes[c['record']].append(c)
 withdrawn = {r for r, cs in changes.items() if any(re.search('withdrawn|withheld', c.get('change', '')) for c in cs)}
 # A record whose own notes say its dates are withheld must not keep older dates either.
-withdrawn |= {u.get('baseline_record_id') or u['id'] for u in upd['upcoming_events'] if any(re.search('dates? withheld', n, re.I) for n in (u.get('notes') or []))}
+withdrawn |= {u.get('baseline_record_id') or u['id'] for u in upd['upcoming_events'] if any(re.search(r'dates? (?:\w+ )?withheld', n, re.I) for n in (u.get('notes') or []))}
 
 by_id = {e['id']: e for e in live['events']}
 events, touched = [], set()
@@ -81,13 +86,20 @@ for e in live['events']:
     p = past.get(e['id'])
     e['notes'].append(f'{asof} research: marked {p.get("status")}. {p.get("evidence", "")}'.strip() if p else f'Not rechecked in the {asof} research.')
     events.append(e)
+# Existing events the update drops (e.g. aggregator-only listings) move to "excluded" with their claims.
+drop = {x['baseline_record_id']: x for x in upd.get('exclusions', []) if x.get('baseline_record_id')}
+dropped = [e for e in events if e['id'] in drop]
+assert len(dropped) == len(drop), f'unknown exclusion ids: {set(drop) - {e["id"] for e in dropped}}'
+for e in dropped: e['notes'].append(f'Excluded in the {asof} research: {drop[e["id"]]["reason"]}')
+events = [e for e in events if e['id'] not in drop]
 ids = [e['id'] for e in events]
 assert len(ids) == len(set(ids)), 'duplicate ids'
 events.sort(key=lambda e: (e['start_date'] or '9999', e['id']))
 
 shutil.copyfile(src, OUT / 'event-source-reports' / src.name)
 inputs = live['inputs'] + [{'file': src.name, 'sha256': hashlib.sha256(raw).hexdigest(), 'metadata': {'research_as_of': asof}, 'coverage': None}]
-excluded = live['excluded'] + [{'reason': x.get('reason'), 'record': x, 'input_file': src.name} for x in upd.get('exclusions', [])] \
+excluded = live['excluded'] + [{'reason': x.get('reason'), 'record': x, 'input_file': src.name} for x in upd.get('exclusions', []) if not x.get('baseline_record_id')] \
+    + [{'reason': drop[e['id']]['reason'], 'record': e, 'input_file': src.name} for e in dropped] \
     + [{'reason': f'{p.get("status")}: {p.get("evidence")}', 'record': p, 'input_file': src.name} for p in upd.get('past_or_cancelled_updates', []) if p.get('name') and not p.get('baseline_record_id')]
 leads = live['recurring_leads'] + [{'name': r['name'], 'claims': [{**r, 'input_file': src.name}]} for r in upd.get('recurring_leads', [])]
 summary = {'rechecked_or_new_in_update': len(touched) + sum(1 for e in events if e['research_as_of'] == asof and e['id'] not in by_id),
@@ -97,6 +109,22 @@ summary = {'rechecked_or_new_in_update': len(touched) + sum(1 for e in events if
            'events_with_field_conflicts': sum(bool(e['conflicts']) for e in events), 'excluded_records': len(excluded), 'recurring_leads': len(leads),
            'by_year': dict(collections.Counter(str(e['edition_year']) for e in events))}
 methodology = live['methodology'] + f' Updated {asof}: a later research pass rechecked most records against organizer pages and added new ones; each event notes its evidence level and what changed. That pass is still supplied research, not ExhibitView verification.'
+# Reader-facing wording for every note the tools show (event notes, claim notes, exclusion reasons).
+TEXT_KEYS = {'notes', 'note', 'evidence', 'publisher', 'reported_by', 'lead_status', 'supports', 'reason', 'change', 'organizer'}
+def tidy(o, seen):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k in TEXT_KEYS and isinstance(v, str): o[k] = clean(v); seen.append((k, o[k]))
+            elif k in TEXT_KEYS and isinstance(v, list) and all(isinstance(x, str) for x in v): o[k] = clean_list(v); seen += [(k, x) for x in o[k]]
+            else: tidy(v, seen)
+    elif isinstance(o, list):
+        for v in o: tidy(v, seen)
+seen = []
+tidy(events, seen); tidy(excluded, seen); tidy(leads, seen)
+for e in events:
+    e['conflicts'] = {k: [clean(x) for x in v] for k, v in e['conflicts'].items()}
+    seen += [('conflicts', x) for v in e['conflicts'].values() for x in v if not x.startswith('http')]
+check([k for k, _ in seen], [t for _, t in seen])
 dataset = {**live, 'dataset_version': version, 'coverage_start': live['coverage_start'], 'methodology': methodology, 'summary': summary,
            'inputs': inputs, 'events': events, 'excluded': excluded, 'recurring_leads': leads}
 (OUT / 'events.json').write_text(json.dumps(dataset, ensure_ascii=False, indent=2) + '\n')

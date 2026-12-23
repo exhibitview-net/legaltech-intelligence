@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "dataset_version": "2026-12-22.2",
+  "dataset_version": "2026-12-22.3",
   "coverage": {
     "start": "2026-01-01",
     "end": "2026-12-22",
@@ -46,11 +46,11 @@
     },
     {
       "file": "2026-12-11-research.json",
-      "sha256": "01e358385beba272576b66df9b0f46a109447c061f7908c363a5c4473f91a144"
+      "sha256": "2165c87486b177d642be98b1f4b523c93c33a2d58abc68658089cc2d8b5d07bf"
     },
     {
       "file": "2026-12-22-research.json",
-      "sha256": "2aa389dd2fbe2e1c732e6ecbae6e509d49cbba75b42e6281de06377c785d8e32"
+      "sha256": "37737dce61da524c3d5128aea99e39495ee88cbc8ccdcb6c341d71488774c7d4"
     }
   ],
   "reconciliations": [
@@ -265,7 +265,7 @@
       "announcement_date": "2026-01-08",
       "buyer": null,
       "investors": "Co-led by NewSchool and Seeder Fund; Belgian angels.",
-      "round": "pre-seed",
+      "round": "Pre-seed",
       "milestones": [
         {
           "date": "2026-01-08",
@@ -554,7 +554,7 @@
       "announcement_date": "2026-01-13",
       "buyer": null,
       "investors": "Led by Sequoia Capital; supplied research names more than 20 general counsel/legal industry experts without a complete individual list.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-01-13",
@@ -650,7 +650,7 @@
       "announcement_date": "2026-01-14",
       "buyer": null,
       "investors": "Led by Bling Capital; NVP Capital and strategic litigation/legaltech angels.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-01-14",
@@ -833,7 +833,7 @@
       "announcement_date": "2026-01-21",
       "buyer": null,
       "investors": "Led by Lakestar; Concept Ventures, The LegalTech Fund and unnamed legal-industry angels.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-01-21",
@@ -1061,7 +1061,7 @@
       "announcement_date": "2026-01-26",
       "buyer": null,
       "investors": "Qualcomm Ventures. Other extension investors not independently confirmed.",
-      "round": "strategic",
+      "round": "Strategic",
       "milestones": [
         {
           "date": "2026-01-26",
@@ -1246,7 +1246,7 @@
       "announcement_date": "2026-01-27",
       "buyer": null,
       "investors": "Seed led by Work-Bench; earlier pre-seed led by Emerge. Supplied company coverage also names Fresh Fund; full stage-specific allocation not established.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-01-27",
@@ -1509,7 +1509,7 @@
       "announcement_date": "2026-02-01",
       "buyer": null,
       "investors": "Led by Spicehaus Partners through Spicehaus Swiss Venture Fund II; other investors not disclosed.",
-      "round": "pre-seed",
+      "round": "Pre-seed",
       "milestones": [
         {
           "date": "2026-02-01",
@@ -1613,7 +1613,7 @@
           "review_status": "reviewed",
           "evidence_level": "report_primary",
           "source_report": "February.rtf",
-          "notes": "Official February 1 company announcement was checked during March consolidation. Cumulative US$3M is not automatically new February capital; this is a funding disclosure."
+          "notes": "Official February 1 company announcement was checked for the March report. Cumulative US$3M is not automatically new February capital; this is a funding disclosure."
         }
       ],
       "review_status": "reviewed",
@@ -2213,7 +2213,7 @@
       "announcement_date": "2026-02-18",
       "buyer": null,
       "investors": "Rampersand, Co Ventures and Aussie Angels. Founder posts differ on whether Rampersand alone led or co-led with Co Ventures.",
-      "round": "pre-seed",
+      "round": "Pre-seed",
       "milestones": [
         {
           "date": "2026-02-18",
@@ -2318,7 +2318,7 @@
       "announcement_date": "2026-02-25",
       "buyer": null,
       "investors": "Run Ventures, Royal Street Ventures, Switch and Brian Liu. Supplied research labels Run/Royal Street co-leads; retrieved company text does not explicitly establish lead allocation.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-02-25",
@@ -2401,7 +2401,7 @@
       "announcement_date": "2026-02-26",
       "buyer": null,
       "investors": "Aquiline Capital Partners led the later round. The LegalTech Fund, Breakwater Ventures, Live Oak Bank and Context Ventures participated; Context led earlier seed.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-02-26",
@@ -2589,8 +2589,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate lawconnect-finchly-unresolved.",
-        "Resolves the earlier undated lead lawconnect-finchly-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -3054,8 +3053,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate avvoka-unresolved. The issuer dates its release March 9. Later reporting dates were not used.",
-        "Resolves the earlier undated lead avvoka-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports. The issuer dates its release March 9. Later reporting dates were not used.",
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -3072,7 +3071,7 @@
       "announcement_date": "2026-03-09",
       "buyer": null,
       "investors": "Led by Chicago Ventures; other investors not disclosed.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-03-09",
@@ -3204,7 +3203,7 @@
       "announcement_date": "2026-03-09",
       "buyer": null,
       "investors": "Led by OIF Ventures; Sydney Angels and Empress Capital.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-03-09",
@@ -3625,7 +3624,7 @@
       "announcement_date": "2026-03-17",
       "buyer": null,
       "investors": "The LegalTech Fund, Alliance VC, unnamed law firms and other participants. Lead investor not established.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-03-17",
@@ -3743,8 +3742,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate pointone-unresolved.",
-        "Resolves the earlier undated lead pointone-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -3786,8 +3784,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate epiq-litlingo-unresolved.",
-        "Resolves the earlier undated lead epiq-litlingo-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -3802,7 +3799,7 @@
       "announcement_date": "2026-03-25",
       "buyer": null,
       "investors": "Co-led by GIC and Sequoia; Andreessen Horowitz, Coatue, Conviction Partners, Elad Gil, Evantic and Kleiner Perkins.",
-      "round": "series s",
+      "round": "Growth",
       "milestones": [
         {
           "date": "2026-03-25",
@@ -3898,7 +3895,7 @@
       "announcement_date": "2026-03-26",
       "buyer": null,
       "investors": "Led by Backed VC; Breega and angels. Supplied research also names Notion Capital, not independently corroborated here.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-03-26",
@@ -4255,12 +4252,18 @@
           "review_status": "pending",
           "evidence_level": "supplied",
           "source_report": "April.rtf",
-          "notes": "Retained from supplied detailed research. Original first-party post and exact April 1 announcement were not independently retrieved in this consolidation. No direct event URL was supplied. Kept outside the company acquisition count."
+          "notes": "Retained from supplied detailed research. Original first-party post and exact April 1 announcement were not independently retrieved for this report. No direct event URL was supplied. Kept outside the company acquisition count."
         }
       ],
       "review_status": "pending",
       "scope": "core",
-      "sources": [],
+      "sources": [
+        {
+          "label": "LegalTechTalk - Thomson Reuters buys Etain's HighQ add-on modules",
+          "url": "https://www.legaltech-talk.com/thomson-reuters-buys-etains-highq-add-on-modules/",
+          "report": "April.rtf"
+        }
+      ],
       "report_evidence": [
         {
           "report": "April.rtf",
@@ -4296,7 +4299,9 @@
           ]
         }
       ],
-      "notes": []
+      "notes": [
+        "LegalTechTalk coverage dated 1 Apr 2026 added on 22 Dec 2026; it confirms Thomson Reuters bought the modules."
+      ]
     },
     {
       "id": "patlytics-2026-04-08-funding",
@@ -4408,7 +4413,7 @@
       "announcement_date": "2026-04-14",
       "buyer": null,
       "investors": "Jawed Karim through Y Ventures, Moonfire Ventures, Zeno Ventures and Combination VC; supplied later coverage also names Orange Collective and YC alumni/angels. Lead investor not established.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-04-14",
@@ -4577,8 +4582,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline buyer candidate alt-legal-unresolved.",
-        "Resolves the earlier undated lead alt-legal-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -5172,7 +5176,7 @@
       "announcement_date": "2026-05-05",
       "buyer": null,
       "investors": "Info Edge Ventures, Flourish Ventures, Antler and 8i Ventures. Lead investor not conclusively established here.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-05-05",
@@ -5433,7 +5437,7 @@
       "announcement_date": "2026-05-05",
       "buyer": null,
       "investors": "Y Combinator, 20VC, Urban Innovation Fund, Inception and founders/angel investors. Lead investor not established.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-05-05",
@@ -5685,7 +5689,7 @@
       "announcement_date": "2026-05-18",
       "buyer": null,
       "investors": "Led by Motive Partners; WENVEST Capital, xdeck and SIVentures. Supplied research also names angels Christoph Cordes and Ralph Müller.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-05-18",
@@ -5761,7 +5765,7 @@
       "notes": []
     },
     {
-      "id": "rasa-legal-2026-05-19-funding",
+      "id": "rasa-legal-2026-05-18-funding",
       "company_id": "rasa-legal",
       "company_name": "Rasa Legal",
       "company_aliases": [],
@@ -5772,7 +5776,7 @@
       "announcement_date": "2026-05-18",
       "buyer": null,
       "investors": "NextLadder Ventures. Other investors in this specific participation not disclosed.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-05-18",
@@ -5780,7 +5784,7 @@
           "date_precision": "qualified",
           "date_label": "May 19 page date / May 18 release date",
           "alternative_dates": [
-            "2026-05-18"
+            "2026-05-19"
           ],
           "amount": {
             "value": 1000000.0,
@@ -5948,7 +5952,7 @@
       "announcement_date": "2026-05-19",
       "buyer": null,
       "investors": "Led by Andreessen Horowitz (a16z); Y Combinator and individual founders/operators associated with Sana, Legora, OpenAI, Lovable and Listen Labs.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-05-19",
@@ -5965,7 +5969,7 @@
           "review_status": "reviewed",
           "evidence_level": "report_primary",
           "source_report": "May.rtf",
-          "notes": "Live company page identifies May 19 funding announcement; contemporaneous May 19 reporting was checked during June consolidation. Later June counsel confirmation is the same round. Individual investors’ employers are not automatically institutional investors. Current website backer lists are not treated as a full contemporaneous round list."
+          "notes": "Live company page identifies May 19 funding announcement; contemporaneous May 19 reporting was checked for the June report. Later June counsel confirmation is the same round. Individual investors’ employers are not automatically institutional investors. Current website backer lists are not treated as a full contemporaneous round list."
         }
       ],
       "review_status": "reviewed",
@@ -6131,7 +6135,7 @@
       "announcement_date": "2026-05-28",
       "buyer": null,
       "investors": "Y Combinator and seed/angel investors. Supplied research names Symphony Ventures, Twenty Two Ventures, ACQ Ventures, Amino Capital, Eight Capital, Scale Asia Ventures and Progressive Ventures; full list not independently rechecked.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-05-28",
@@ -6256,7 +6260,7 @@
       "notes": [
         "Issuer release confirms the $3.2 million round. Counsel labels it pre-seed in November coverage. Both sources identify the same investors and amount.",
         "Some coverage dates this 2026-11-12; 2026-06-01 is the earliest public announcement found.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -6302,8 +6306,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Trade coverage calls it seed. Resolves baseline candidate bayshore-unresolved.",
-        "Resolves the earlier undated lead bayshore-unresolved from the monthly reports."
+        "Trade coverage calls it seed. Replaces an undated lead from the monthly reports.",
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -6345,8 +6349,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate legora-acquires-cadastral-unresolved. Included for its commercial real estate legal workflows.",
-        "Resolves the earlier undated lead legora-acquires-cadastral-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports. Included for its commercial real estate legal workflows.",
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -6617,7 +6621,7 @@
       "announcement_date": "2026-06-09",
       "buyer": null,
       "investors": "Led by Scalefund and Golden Egg Check; ML6 and Belgian, UK and international angels.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-06-09",
@@ -6871,7 +6875,7 @@
       "announcement_date": "2026-06-10",
       "buyer": null,
       "investors": "Led by Kindred Ventures; a16z Speedrun, Designer Fund and Essence VC.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-06-10",
@@ -7054,8 +7058,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "June 10 local coverage predates roundup dates in June and July. Resolves baseline candidate inspira-unresolved.",
-        "Resolves the earlier undated lead inspira-unresolved from the monthly reports."
+        "June 10 local coverage predates roundup dates in June and July. Replaces an undated lead from the monthly reports.",
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -7148,7 +7152,7 @@
       "announcement_date": "2026-06-11",
       "buyer": null,
       "investors": "Rel Labs, Relativity’s investment arm. Other investors not independently established here.",
-      "round": "pre-seed",
+      "round": "Pre-seed",
       "milestones": [
         {
           "date": "2026-06-11",
@@ -7339,8 +7343,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "The buyer confirms an asset and talent acquisition. The first available dated report is June 15, with June 16 also reported. Resolves baseline candidate summize-innolaw-group-unresolved.",
-        "Resolves the earlier undated lead summize-innolaw-group-unresolved from the monthly reports."
+        "The buyer confirms an asset and talent acquisition. The first available dated report is June 15, with June 16 also reported. Replaces an undated lead from the monthly reports.",
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -7451,7 +7455,7 @@
       "announcement_date": "2026-06-18",
       "buyer": null,
       "investors": "Led by Revo Capital; Treeo VC, BridgeX Ventures, Alchemist Accelerator, Gokul Rajaram, John E. Hall Jr., Keith Kitani and unnamed angels, according to supplied research.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-06-18",
@@ -7761,8 +7765,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate kalipso-unresolved.",
-        "Resolves the earlier undated lead kalipso-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -7946,7 +7949,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Issuer later confirmed a July Series B of KRW 16.5 billion. KRW is outside the MCP currency enum. Exact first public day is provisional."
+        "Issuer later confirmed a July Series B of KRW 16.5 billion. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. Exact first public day is provisional."
       ]
     },
     {
@@ -7988,7 +7991,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Explicit scope exception requested for this confirmed acquisition. Benchmark’s original product was built for investment teams."
+        "Included as an exception to the usual scope because it is a confirmed acquisition by a legaltech company. Benchmark’s original product was built for investment teams."
       ]
     },
     {
@@ -8054,7 +8057,7 @@
       "announcement_date": "2026-07-21",
       "buyer": null,
       "investors": "Ronson Shamoun, Joe Samo, Brad Jowell, Cooper Collins and other strategic angels participated in the seed round; lead investor not disclosed.",
-      "round": "pre-seed",
+      "round": "Pre-seed",
       "milestones": [
         {
           "date": "2026-07-21",
@@ -8158,7 +8161,7 @@
           "review_status": "reviewed",
           "evidence_level": "report_primary",
           "source_report": "July.rtf",
-          "notes": "July 22 investor announcement checked during the August consolidation. It names Quona as lead, resolving the supplied co-lead claim. July 23 and August coverage are the same round, not separate events. Database US$15.68M estimate is not substituted for the investor’s US$15M announcement."
+          "notes": "July 22 investor announcement checked for the August report. It names Quona as lead, resolving the supplied co-lead claim. July 23 and August coverage are the same round, not separate events. Database US$15.68M estimate is not substituted for the investor’s US$15M announcement."
         }
       ],
       "review_status": "reviewed",
@@ -8237,7 +8240,7 @@
       "announcement_date": "2026-07-28",
       "buyer": null,
       "investors": "Growth Equity at Goldman Sachs Alternatives and J.P. Morgan’s Growth Equity Partners.",
-      "round": "strategic",
+      "round": "Strategic",
       "milestones": [
         {
           "date": "2026-07-28",
@@ -8351,8 +8354,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate copysight-unresolved.",
-        "Resolves the earlier undated lead copysight-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -8559,7 +8561,7 @@
       "announcement_date": "2026-07-30",
       "buyer": null,
       "investors": "Led by Base10 Partners; Y Combinator and angel investors including Chris Smoak.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-07-30",
@@ -8646,7 +8648,7 @@
       "announcement_date": "2026-08-03",
       "buyer": null,
       "investors": "A consortium of Indian family offices and strategic angel investors; individual names not disclosed.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-08-03",
@@ -8738,7 +8740,7 @@
       "announcement_date": "2026-08-04",
       "buyer": null,
       "investors": "Led by Omega Ventures; Two Ravens and unnamed angel investors.",
-      "round": "pre-seed",
+      "round": "Pre-seed",
       "milestones": [
         {
           "date": "2026-08-04",
@@ -9249,7 +9251,7 @@
       "announcement_date": "2026-08-25",
       "buyer": null,
       "investors": "Led by Newfund Capital; Triple Impact Capital, Remarkable Ventures and C2 Ventures.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-08-25",
@@ -9611,6 +9613,19 @@
           "evidence_level": "report_primary",
           "source_report": "September.rtf",
           "notes": "Official September 3 release checked live; explicitly describes the acquisition as finalized."
+        },
+        {
+          "date": "2026-09-03",
+          "kind": "completion",
+          "date_precision": "qualified",
+          "date_label": "Completed by September 3 (release describes the acquisition as finalized)",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "September.rtf",
+          "notes": "Septeo's September 3 release describes the acquisition as finalized; the exact closing day is not stated."
         }
       ],
       "review_status": "reviewed",
@@ -9687,6 +9702,19 @@
           "evidence_level": "report_primary",
           "source_report": "2026-12-11-research.json",
           "notes": ""
+        },
+        {
+          "date": "2026-09-07",
+          "kind": "completion",
+          "date_precision": "day",
+          "date_label": "2026-09-07",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "PSA reported the acquisition as completed in its 7 Sep 2026 release; no separate closing date was given."
         }
       ],
       "sources": [
@@ -9713,7 +9741,7 @@
       "announcement_date": "2026-09-08",
       "buyer": null,
       "investors": "Led by Sazze Partners; Amino Ventures, Gaingels, G2C Ventures, Alumni Ventures, Service Provider Capital and a16z Speedrun.",
-      "round": "seed",
+      "round": "Seed",
       "milestones": [
         {
           "date": "2026-09-08",
@@ -9739,6 +9767,16 @@
         {
           "label": "The Fashion Law — funding timeline",
           "url": "https://www.thefashionlaw.com/a-running-timeline-of-legal-tech-funding-and-ma-tfl/",
+          "report": "September.rtf"
+        },
+        {
+          "label": "Concorda - Litigation tech startup Concorda announces $3.8M seed round",
+          "url": "https://www.concordahq.com/blog/concorda-seed-round",
+          "report": "September.rtf"
+        },
+        {
+          "label": "Legaltech News - Litigation tech startup Concorda announces $3.8M seed round",
+          "url": "https://www.law.com/legaltechnews/2026/09/08/litigation-tech-startup-concorda-announces-38m-seed-round-/",
           "report": "September.rtf"
         }
       ],
@@ -9782,7 +9820,9 @@
           ]
         }
       ],
-      "notes": []
+      "notes": [
+        "Company announcement (8 Sep 2026) and Legaltech News coverage added on 22 Dec 2026."
+      ]
     },
     {
       "id": "praven-intelekt-2026-09-08-acquisition",
@@ -9896,7 +9936,7 @@
           "review_status": "pending",
           "evidence_level": "supplied",
           "source_report": "September.rtf",
-          "notes": "Retained from supplied company/adviser coverage. Original company page could not be retrieved in this consolidation. Separate closing date not established."
+          "notes": "Retained from supplied company/adviser coverage. Original company page could not be retrieved for this report. Separate closing date not established."
         }
       ],
       "review_status": "pending",
@@ -10035,7 +10075,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Explicit scope exception requested for this confirmed acquisition. The original security product is general-purpose."
+        "Included as an exception to the usual scope because it is a confirmed acquisition by a legaltech company. The original security product is general-purpose."
       ]
     },
     {
@@ -10190,6 +10230,16 @@
           "label": "The Fashion Law — funding timeline",
           "url": "https://www.thefashionlaw.com/a-running-timeline-of-legal-tech-funding-and-ma-tfl/",
           "report": "September.rtf"
+        },
+        {
+          "label": "Gunderson Dettmer - Chile-based Magnar announces $8 million Series A",
+          "url": "https://catalyze.gunder.com/en/news-insights/client-news/chile-based-magnar-announces-dollar8-million-series-a",
+          "report": "September.rtf"
+        },
+        {
+          "label": "LatamList - Magnar raises $8M Series A",
+          "url": "https://latamlist.com/magnar-raises-8m-series-a/",
+          "report": "September.rtf"
         }
       ],
       "report_evidence": [
@@ -10236,7 +10286,9 @@
           ]
         }
       ],
-      "notes": []
+      "notes": [
+        "Adviser announcement and LatamList coverage added on 22 Dec 2026. Gunderson and Legaltech News date the announcement 8 Sep 2026, one day before the date recorded here."
+      ]
     },
     {
       "id": "bitimchi-ai-2026-09-10-funding-disclosure",
@@ -10331,7 +10383,7 @@
       "notes": [
         "The €3 million figure is valuation. The incremental pre-seed amount was undisclosed.",
         "Some coverage dates this 2026-10-02; 2026-09-10 is the earliest public announcement found.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -10346,7 +10398,7 @@
       "announcement_date": "2026-09-10",
       "buyer": null,
       "investors": "Point Nine.",
-      "round": "pre-seed",
+      "round": "Pre-seed",
       "milestones": [
         {
           "date": "2026-09-10",
@@ -10433,7 +10485,7 @@
       "announcement_date": "2026-09-10",
       "buyer": null,
       "investors": "Insha Venture Capital Investment Fund (Insha GSYF).",
-      "round": "pre-seed",
+      "round": "Pre-seed",
       "milestones": [
         {
           "date": "2026-09-10",
@@ -10547,8 +10599,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Trade coverage gives US$10.4 million. Original denomination and incremental amount remain unconfirmed. Resolves baseline candidate resolutiion-unresolved.",
-        "Resolves the earlier undated lead resolutiion-unresolved from the monthly reports."
+        "Trade coverage gives US$10.4 million. Original denomination and incremental amount remain unconfirmed. Replaces an undated lead from the monthly reports.",
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -10715,8 +10767,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves baseline candidate litem-unresolved. The Form D discloses September 9 first sale and US$6,173,982 sold, combining new cash with conversion of outstanding debt and convertible securities. It does not separate the incremental proceeds or identify investors.",
-        "Resolves the earlier undated lead litem-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports. The Form D discloses September 9 first sale and US$6,173,982 sold, combining new cash with conversion of outstanding debt and convertible securities. It does not separate the incremental proceeds or identify investors.",
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -10748,7 +10800,7 @@
           "review_status": "pending",
           "evidence_level": "supplied",
           "source_report": "September.rtf",
-          "notes": "Retained from supplied research. Primary announcement date and company website were not independently verified in this consolidation."
+          "notes": "Retained from supplied research. Primary announcement date and company website were not independently verified for this report."
         }
       ],
       "review_status": "pending",
@@ -10823,7 +10875,7 @@
       "announcement_date": "2026-09-16",
       "buyer": null,
       "investors": "Co-led by United Ventures and Italian Founders Fund; Alecla7, Vento, Vesper Holding and Ithaca Investments.",
-      "round": "pre-seed",
+      "round": "Pre-seed",
       "milestones": [
         {
           "date": "2026-09-16",
@@ -11308,7 +11360,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "SEK 40 million in an equity issuance, outside the MCP currency enum.",
+        "SEK 40 million in an equity issuance. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL.",
         "Some coverage dates this 2026-10-05; 2026-09-30 is the earliest public announcement found."
       ]
     },
@@ -11799,9 +11851,9 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves unnamed-legal-services-venture-unresolved in the October file. The founder disclosed the round publicly to Axios on October 6. The October 7 release and October 8 specialist coverage describe the same financing. The proposed $100 million Series A was a target.",
+        "Same deal as the unnamed legal services venture in the October research. The founder disclosed the round publicly to Axios on October 6. The October 7 release and October 8 specialist coverage describe the same financing. The proposed $100 million Series A was a target.",
         "Some coverage dates this 2026-10-08; 2026-10-06 is the earliest public announcement found.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -11860,7 +11912,7 @@
       "announcement_date": "2026-10-12",
       "buyer": null,
       "investors": "Co-led by Array Ventures and Female Founders Fund. Northwestern Mutual Future Ventures, The Council and angels.",
-      "round": "seed",
+      "round": "Seed",
       "review_status": "reviewed",
       "scope": "core",
       "milestones": [
@@ -11904,7 +11956,7 @@
       "report_evidence": [],
       "notes": [
         "Company and trade evidence supports the $4.6 million seed. Scope remains pending because the main offering is financial-services regulatory compliance.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -11958,7 +12010,7 @@
       "report_evidence": [],
       "notes": [
         "Investor confirms the €2 million seed. The exact first-public date needs a readable dated announcement.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -11991,6 +12043,19 @@
           "evidence_level": "report_primary",
           "source_report": "2026-12-11-research.json",
           "notes": "Price undisclosed. Octagon records announcement and completion on 14 Oct. Founder Lionel Bloch joins Lineal."
+        },
+        {
+          "date": "2026-10-14",
+          "kind": "completion",
+          "date_precision": "day",
+          "date_label": "2026-10-14",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-11-research.json",
+          "notes": "Octagon, the adviser, records announcement and completion on 14 Oct 2026."
         }
       ],
       "sources": [
@@ -12065,7 +12130,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Resolves the earlier undated lead chariot-claims-unresolved from the monthly reports."
+        "Replaces an undated lead from the monthly reports."
       ]
     },
     {
@@ -12135,7 +12200,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Beringer confirmed the carve-out closed December 10. The October ID had an underscore in its suffix. The retained stake and October-file classification are preserved."
+        "Beringer confirmed the carve-out closed December 10. The retained stake and October classification are preserved."
       ]
     },
     {
@@ -12308,7 +12373,7 @@
       "report_evidence": [],
       "notes": [
         "Trade coverage calls it pre-seed. An issuer stage statement was not found.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -12463,7 +12528,7 @@
           "review_status": "reviewed",
           "evidence_level": "report_primary",
           "source_report": "2026-12-11-research.json",
-          "notes": "Strategic 30% minority stake recorded as funding (the schema has no minority-stake type). Terms undisclosed."
+          "notes": "Strategic 30% minority stake recorded as funding (there is no separate minority-stake type). Terms undisclosed."
         }
       ],
       "review_status": "reviewed",
@@ -12477,8 +12542,8 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Strategic 30% minority stake recorded as funding (the schema has no minority-stake type). Terms undisclosed.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Strategic 30% minority stake recorded as funding (there is no separate minority-stake type). Terms undisclosed.",
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -12632,7 +12697,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -12679,7 +12744,7 @@
       ],
       "notes": [
         "Adjacent scope: legaltech buyer, non-legal target (acqui-hire for Harvey's context layer).",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ],
       "report_evidence": []
     },
@@ -12881,7 +12946,7 @@
       "report_evidence": [],
       "notes": [
         "Borderline: procurement software. Docusign release seen in search results only; not opened.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -12938,7 +13003,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -12995,7 +13060,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "SEK 7,000,000, outside the MCP currency enum. Some coverage calls the first external round seed. An issuer stage label was not found."
+        "SEK 7,000,000. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. Some coverage calls the first external round seed. An issuer stage label was not found."
       ]
     },
     {
@@ -13096,7 +13161,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -13208,7 +13273,7 @@
       "report_evidence": [],
       "notes": [
         "Both parties confirm the strategic growth investment. The incremental amount was undisclosed and the terms did not establish a control acquisition.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -13260,7 +13325,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -13308,7 +13373,7 @@
       "report_evidence": [],
       "notes": [
         "Some coverage dates this 2026-11-14; 2026-11-13 is the earliest public announcement found.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -13568,7 +13633,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -13615,7 +13680,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Sansan disclosed JPY 7.124 billion for shares and rights, or about JPY 7.134 billion with expenses. JPY is outside the MCP enum. December 11 was the planned close. Completion was not verified."
+        "Sansan disclosed JPY 7.124 billion for shares and rights, or about JPY 7.134 billion with expenses. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. December 11 was the planned close. Completion was not verified."
       ]
     },
     {
@@ -13893,43 +13958,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Enterprise value NOK 350 million, outside the MCP enum. DIBkunnskap is an intragroup transfer. The acquisition loan is separate from venture financing."
-      ]
-    },
-    {
-      "id": "knool-2026-12-01-funding",
-      "company_id": "knool",
-      "company_name": "Knool",
-      "company_aliases": [],
-      "website": null,
-      "product": "AI litigation workspace.",
-      "category": "litigation_and_discovery",
-      "type": "funding",
-      "announcement_date": "2026-12-01",
-      "buyer": null,
-      "investors": "Convoi Ventures (per PitchBook snippet).",
-      "round": null,
-      "milestones": [
-        {
-          "date": "2026-12-01",
-          "kind": "announcement",
-          "date_precision": "day",
-          "date_label": "2026-12-01",
-          "alternative_dates": [],
-          "amount": null,
-          "amount_eligible_for_subtotal": false,
-          "review_status": "pending",
-          "evidence_level": "supplied",
-          "source_report": "2026-12-11-research.json",
-          "notes": "Tracker snippet only; no opened source."
-        }
-      ],
-      "review_status": "pending",
-      "scope": "borderline",
-      "sources": [],
-      "report_evidence": [],
-      "notes": [
-        "Tracker snippet only; no opened source."
+        "Enterprise value NOK 350 million. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. DIBkunnskap is an intragroup transfer. The acquisition loan is separate from venture financing."
       ]
     },
     {
@@ -13992,7 +14021,7 @@
       "report_evidence": [],
       "notes": [
         "The parties did not disclose a price in the opened sources.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -14042,7 +14071,9 @@
       "id": "mntsq-2026-12-02-funding",
       "company_id": "mntsq",
       "company_name": "MNTSQ",
-      "company_aliases": [],
+      "company_aliases": [
+        "マンツク"
+      ],
       "website": "https://mntsq.co.jp/",
       "product": "Japanese contract lifecycle management and legal workflow software.",
       "category": "contracts",
@@ -14077,7 +14108,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "JPY 1.12 billion in combined equity and debt, without component amounts. JPY is outside the MCP enum. One record for the combined financing."
+        "JPY 1.12 billion in combined equity and debt, without component amounts. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. One record for the combined financing."
       ]
     },
     {
@@ -14179,7 +14210,7 @@
       "report_evidence": [],
       "notes": [
         "Both parties confirm the strategic investment. The amount is undisclosed. The releases do not establish whether it is part of the September offering.",
-        "Confirmed by hand on 2026-12-11 (source opened and checked)."
+        "Source opened and checked on 11 Dec 2026."
       ]
     },
     {
@@ -14207,7 +14238,7 @@
           "review_status": "pending",
           "evidence_level": "supplied",
           "source_report": "2026-12-22-research.json",
-          "notes": "Coconala takes a 70% stake; about JPY 495M, part paid in shares (JPY is not a stored currency). Legal Tech Circle reports about USD 3M. Pending: only a secondary summary of the TDnet filing was opened. Found via Legal Tech Circle (legaltechcircle.com market signals)."
+          "notes": "Coconala takes a 70% stake; about JPY 495M, part paid in shares. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. Legal Tech Circle reports about USD 3M. Pending: only a secondary summary of the TDnet filing was opened. Found via Legal Tech Circle (legaltechcircle.com market signals)."
         }
       ],
       "review_status": "pending",
@@ -14226,7 +14257,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "Coconala takes a 70% stake; about JPY 495M, part paid in shares (JPY is not a stored currency). Legal Tech Circle reports about USD 3M.",
+        "Coconala takes a 70% stake; about JPY 495M, part paid in shares. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. Legal Tech Circle reports about USD 3M.",
         "Pending: only a secondary summary of the TDnet filing was opened.",
         "Found via Legal Tech Circle (legaltechcircle.com market signals)."
       ]
@@ -14258,7 +14289,20 @@
           "review_status": "pending",
           "evidence_level": "supplied",
           "source_report": "2026-12-22-research.json",
-          "notes": "USD 52.5M cash, signed and closed 14 Dec 2026. Borderline: the buyer is legaltech but Nav itself is small-business credit, not legal work. Kept so LegalZoom questions find it; not core legaltech."
+          "notes": "USD 52.5M cash, signed and closed 14 Dec 2026. Borderline: the buyer is legaltech but Nav itself is small-business credit, not legal work. Listed so the record of LegalZoom acquisitions is complete; not core legaltech."
+        },
+        {
+          "date": "2026-12-14",
+          "kind": "completion",
+          "date_precision": "day",
+          "date_label": "2026-12-14",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "pending",
+          "evidence_level": "supplied",
+          "source_report": "2026-12-22-research.json",
+          "notes": "LegalZoom announced the acquisition as closed on 14 Dec 2026 (USD 52.5M cash)."
         }
       ],
       "review_status": "pending",
@@ -14278,7 +14322,7 @@
       "report_evidence": [],
       "notes": [
         "USD 52.5M cash, signed and closed 14 Dec 2026.",
-        "Borderline: the buyer is legaltech but Nav itself is small-business credit, not legal work. Kept so LegalZoom questions find it; not core legaltech."
+        "Borderline: the buyer is legaltech but Nav itself is small-business credit, not legal work. Listed so the record of LegalZoom acquisitions is complete; not core legaltech."
       ]
     },
     {
@@ -14288,7 +14332,7 @@
       "company_aliases": [],
       "website": "https://www.joinajax.com",
       "product": "AI timekeeping and firm-intelligence platform that drafts attorney time entries as they work.",
-      "category": "practice_management",
+      "category": "legal_operations",
       "type": "funding",
       "announcement_date": "2026-12-15",
       "buyer": null,
@@ -14446,7 +14490,7 @@
       "company_aliases": [],
       "website": "https://www.goparachute.ai",
       "product": "AI workflow platform for law firms of 1 to 200 lawyers: drafting, contract review, research, meeting notes.",
-      "category": "practice_management",
+      "category": "legal_operations",
       "type": "funding",
       "announcement_date": "2026-12-16",
       "buyer": null,
@@ -14570,6 +14614,19 @@
           "evidence_level": "report_primary",
           "source_report": "2026-12-22-research.json",
           "notes": "Signed and completed on 18 Dec 2026. EUR 20M upfront plus up to EUR 10M deferred on performance targets (EUR 30M total). Rotterdam; 34 staff join Wolters Kluwer; expected ARR over EUR 3M by year-end 2026."
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "completion",
+          "date_precision": "day",
+          "date_label": "2026-12-18",
+          "alternative_dates": [],
+          "amount": null,
+          "amount_eligible_for_subtotal": false,
+          "review_status": "reviewed",
+          "evidence_level": "report_primary",
+          "source_report": "2026-12-22-research.json",
+          "notes": "Wolters Kluwer announced the acquisition as signed and completed on 18 Dec 2026."
         }
       ],
       "review_status": "reviewed",
@@ -14609,7 +14666,7 @@
       "company_aliases": [],
       "website": null,
       "product": "AI that scans texts, emails and messages for patterns of coercive control and produces an evidence report.",
-      "category": "litigation",
+      "category": "litigation_and_discovery",
       "type": "funding",
       "announcement_date": "2026-12-22",
       "buyer": null,
@@ -14627,7 +14684,7 @@
           "review_status": "pending",
           "evidence_level": "supplied",
           "source_report": "2026-12-22-research.json",
-          "notes": "NZD 820k (NZD is not a stored currency). Pending: NBR original is paywalled; date from Dealroom only."
+          "notes": "NZD 820k. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. Pending: NBR original is paywalled; date from Dealroom only."
         }
       ],
       "review_status": "pending",
@@ -14646,7 +14703,7 @@
       ],
       "report_evidence": [],
       "notes": [
-        "NZD 820k (NZD is not a stored currency). Pending: NBR original is paywalled; date from Dealroom only."
+        "NZD 820k. No amount is recorded because amounts are only stored in USD, EUR, GBP, AUD or BRL. Pending: NBR original is paywalled; date from Dealroom only."
       ]
     },
     {
@@ -15013,7 +15070,7 @@
       "company_name": "Harbor acquires iTrain",
       "company_aliases": [],
       "website": null,
-      "product": "UK legal technology training, adoption, change management and AI-enablement services. Buyer: Harbor. Value not disclosed; reported as acquired, separate closing date unverified. Supplied buyer release could not be substantively read in this consolidation. Retained separately as a legal-sector services acquisition because the supplied description does not establish a core legal software product.",
+      "product": "UK legal technology training, adoption, change management and AI-enablement services. Buyer: Harbor. Value not disclosed; reported as acquired, separate closing date unverified. Supplied buyer release could not be substantively read for this report. Retained separately as a legal-sector services acquisition because the supplied description does not establish a core legal software product.",
       "category": "unclassified",
       "type": "unresolved",
       "announcement_date": null,
@@ -15218,7 +15275,7 @@
       "company_name": "Rel Labs / Patlytics investment",
       "company_aliases": [],
       "website": null,
-      "product": "Supplied material reports February investor participation with no separate amount or dated original event source. Patlytics’ US$40M Series B is confirmed April 8 in April consolidation. Do not count the entire April round as February money or assume a distinct round.",
+      "product": "Supplied material reports February investor participation with no separate amount or dated original event source. Patlytics’ US$40M Series B is confirmed April 8 in the April report. Do not count the entire April round as February money or assume a distinct round.",
       "category": "unclassified",
       "type": "unresolved",
       "announcement_date": null,

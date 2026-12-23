@@ -12,10 +12,11 @@ export type Dataset=z.infer<typeof datasetSchema>;
 export type Milestone=z.infer<typeof milestoneSchema>;
 
 export const filterSchema=z.object({
-  query:z.string().max(200).optional().describe('Company, buyer, investor, product, or category keywords.'),
-  company:z.string().max(200).optional(),
+  query:z.string().max(200).optional().describe('Keywords or a short question, for example "AI contract review startups acquired". Every meaningful word must match; deal words (acquired, raised, contracts, IP, e-discovery) filter by type or category. Close spellings are used only when nothing matches exactly.'),
+  company:z.string().max(200).optional().describe('Company name, domain or URL (harvey.ai, https://www.legora.com/).'),
   type:transactionSchema.shape.type.optional(),
-  category:z.string().max(100).optional(),
+  category:z.string().max(100).optional().describe('Case-insensitive; aliases accepted (ediscovery, IP, legal ops). Unknown values return valid_categories.'),
+  round:z.string().max(60).optional().describe('Funding round label, case-insensitive: pre-seed, seed, Series A to Series E, growth, strategic. "Series A" includes "Series A-1".'),
   start_date:dateSchema.optional(),end_date:dateSchema.optional(),
   date_basis:z.enum(['announcement','activity','completion']).default('announcement').describe('Announcement = original transaction date. Activity = announcements/extensions; completion = closing milestones. Later coverage is never new activity.'),
   include_pending:z.boolean().default(false).describe('Include unresolved, borderline, and supplied-only records. They remain explicitly labelled.'),

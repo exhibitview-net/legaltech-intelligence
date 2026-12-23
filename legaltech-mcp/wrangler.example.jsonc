@@ -18,7 +18,7 @@
   // whose free daily request quota is shared with other Workers on the account. 60 MCP calls a minute per IP is far
   // above what one assistant session needs; 5 sign-ups a minute per IP stops form spam.
   "ratelimits": [
-    { "name": "MCP_LIMITER", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } },
+    { "name": "MCP_LIMITER", "namespace_id": "1001", "simple": { "limit": 600, "period": 60 } },
     { "name": "SIGNUP_LIMITER", "namespace_id": "1002", "simple": { "limit": 5, "period": 60 } }
   ],
   // Turnstile secret for the sign-up bot check: `npx wrangler secret put TURNSTILE_SECRET` (widget "ExhibitView MCP sign-up").

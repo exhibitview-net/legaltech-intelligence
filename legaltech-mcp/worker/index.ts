@@ -39,13 +39,16 @@ export default {
     const cors:Record<string,string>=origin?{'access-control-allow-origin':origin,vary:'Origin','access-control-expose-headers':'Mcp-Session-Id, Retry-After'}:{};
     if(request.method==='OPTIONS')return new Response(null,{status:204,headers:{...cors,'access-control-allow-methods':'POST, GET, DELETE, OPTIONS','access-control-allow-headers':'Content-Type, Accept, Authorization, MCP-Protocol-Version, Mcp-Session-Id, Last-Event-ID','access-control-max-age':'600'}});
     if(!['POST','GET','DELETE'].includes(request.method))return json(405,{error:'Method not allowed'},{allow:'POST, GET, DELETE',...cors});
-    // Per-isolate limit, like the old per-instance one: not global, but stops a single noisy caller.
+    // Limits are per IP and generous on purpose: Claude.ai and ChatGPT users reach us from shared platform addresses,
+    // and one question can take 10+ calls. The data is static, so the limit only stops runaway loops, not normal use.
+    // Per-isolate limit: not global, but stops a single noisy caller.
     const ip=request.headers.get('cf-connecting-ip')||'unknown',now=Date.now();
     for(const [k,v] of rates)if(now-v.time>60000)rates.delete(k);
     const rate=rates.get(ip)||{time:now,count:0};rate.count++;rates.set(ip,rate);
-    if(rate.count>Number(env.PUBLIC_RATE_LIMIT||120))return json(429,{error:'Rate limit exceeded'},{'retry-after':'60',...cors});
+    const limited=(retry:number)=>json(429,{error:`Rate limit exceeded. Retry in ${retry} seconds.`},{'retry-after':String(retry),...cors});
+    if(rate.count>Number(env.PUBLIC_RATE_LIMIT||600))return limited(Math.max(1,Math.ceil((rate.time+60000-now)/1000)));
     // Rate Limiting binding (free): shared across isolates in a Cloudflare location, so a caller can't dodge it by hitting new isolates.
-    if(env.MCP_LIMITER&&!(await env.MCP_LIMITER.limit({key:ip})).success)return json(429,{error:'Rate limit exceeded'},{'retry-after':'60',...cors});
+    if(env.MCP_LIMITER&&!(await env.MCP_LIMITER.limit({key:ip})).success)return limited(60);
     if(Number(request.headers.get('content-length')||0)>65536)return json(413,{error:'Request too large'},cors);
     let body:unknown;
     if(request.method==='POST'){

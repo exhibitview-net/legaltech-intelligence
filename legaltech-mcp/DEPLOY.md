@@ -30,7 +30,7 @@ Events research is merged with `scripts/merge_events_update.py <update.json> <da
 
 ## Limits
 
-A per-IP rate limit runs at the edge (20 requests per 10 seconds on the MCP and sign-up paths), plus two Workers rate-limit bindings in the Worker (60 MCP calls and 5 sign-ups per minute per IP) and an in-memory per-isolate limit.
+A per-IP rate limit runs at the edge on the sign-up path only (20 requests per 10 seconds). In the Worker, two rate-limit bindings allow 600 MCP requests and 5 sign-ups per minute per IP, plus an in-memory per-isolate limit of 600 per minute. MCP limits are generous on purpose: Claude.ai and ChatGPT users share platform IP addresses, and one question can take 10 or more calls. A 429 response gives a real Retry-After time.
 
 ## Rollback
 
