@@ -3,16 +3,16 @@ import assert from 'node:assert/strict';
 import {searchEvents,getEvent,loadEvents} from '../src/events.ts';
 const as_of='2026-10-10';
 test('Import retains all supplied event records as unique editions, merged claims or explicit exclusions',()=>{
- const d=loadEvents();assert.equal(d.inputs.length,5);assert.equal(d.events.length,89);assert.equal(d.events.reduce((n,e)=>n+e.claims.length,0)+d.excluded.length,200);assert.equal(new Set(d.events.map(e=>e.id)).size,89);
+ const d=loadEvents();assert.equal(d.inputs.length,6);assert.equal(d.events.length,114);assert.equal(d.events.reduce((n,e)=>n+e.claims.length,0)+d.excluded.length,232);assert.equal(new Set(d.events.map(e=>e.id)).size,114);
 });
 test('Three overlapping Legalweek records become one event with all original claims',()=>{
- const r=searchEvents({as_of,query:'Legalweek New York'});assert.equal(r.total_matches,1);const e=getEvent(r.events[0].id).event;assert.equal(e.claims.length,4);assert.equal(e.start_date,'2027-03-01');assert.equal(e.review_status,'supplied_unverified');assert.equal(e.last_verified,null);
+ const r=searchEvents({as_of,query:'Legalweek New York'});assert.equal(r.total_matches,1);const e=getEvent(r.events[0].id).event;assert.equal(e.claims.length,5);assert.equal(e.start_date,'2027-03-01');assert.equal(e.review_status,'supplied_unverified');assert.equal(e.last_verified,null);
 });
 test('Previously ended events, a course and AI research tracks never appear in upcoming results',()=>{
- const d=loadEvents();assert.equal(d.excluded.length,27);const r=searchEvents({as_of,include_dates_pending:true,limit:100});assert.equal(r.total_matches,89);assert(!r.events.some(e=>/Masterclass|ACIIDS|East Coast/.test(e.name)));
+ const d=loadEvents();assert.equal(d.excluded.length,27);const r=searchEvents({as_of,include_dates_pending:true,limit:100});assert.equal(r.total_matches,114);assert(!r.events.some(e=>/Masterclass|ACIIDS|East Coast/.test(e.name)));
 });
 test('Unknown dates remain opt-in and do not match explicit date ranges',()=>{
- assert.equal(searchEvents({as_of}).total_matches,79);assert.equal(searchEvents({as_of,include_dates_pending:true,limit:100}).total_matches,89);
+ assert.equal(searchEvents({as_of}).total_matches,105);assert.equal(searchEvents({as_of,include_dates_pending:true,limit:100}).total_matches,114);
  assert(searchEvents({as_of,include_dates_pending:true,start_date:'2027-01-01',limit:100}).events.every(e=>e.start_date));
 });
 // 2 Nov 2026 research: the organizer page gave no 2027 date, so the date was withdrawn and the earlier claim kept as a conflict.
@@ -38,4 +38,10 @@ test('Word-by-word search finds named events and says when undated matches are h
 });
 test('Records whose research withheld dates carry no dates, with the earlier dates kept in notes',()=>{
  for(const id of ['corporate-counsel-compliance-exchange-usa-2027','lawfest-2027','legal-operations-konferenz-2027']){const e=getEvent(id).event;assert.equal(e.start_date,null);assert.equal(e.schedule_status,'dates_pending');assert(e.notes.some(n=>n.startsWith('Earlier research')));}
+});
+// 22 Dec 2026: the 32 events on ExhibitView's legal conferences hub were merged in; 25 were new, mostly trial lawyer events.
+test('Hub events are searchable with their organizer-checked dates',()=>{
+ const r=searchEvents({as_of,query:'AAJ Winter'});assert.equal(r.total_matches,1);assert.equal(r.events[0].start_date,'2027-02-26');
+ assert.equal(getEvent('cloc-global-institute-2027').event.start_date,'2027-05-10');
+ assert(searchEvents({as_of,query:'trial lawyers',limit:100}).total_matches>=5);
 });

@@ -1,0 +1,1294 @@
+{
+  "research_as_of": "2026-12-22",
+  "upcoming_events": [
+    {
+      "id": "dri-product-liability-conference-2027",
+      "baseline_record_id": null,
+      "name": "DRI Product Liability Conference 2027",
+      "aliases": [
+        "DRI Product Liability Conference"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-01-20",
+      "end_date": "2027-01-22",
+      "city": "Atlanta",
+      "country": "United States",
+      "venue": "Grand Hyatt Atlanta in Buckhead",
+      "attendance_format": "in-person",
+      "organizer": "DRI",
+      "official_website": "https://www.dri.org/education-cle/seminars/2027/product-liability",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.dri.org/education-cle/seminars/2027/product-liability",
+          "publisher": "DRI (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "trial-lawyers-summit-2027",
+      "baseline_record_id": null,
+      "name": "Trial Lawyers Summit 2027",
+      "aliases": [
+        "Trial Lawyers Summit"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-27",
+      "city": "Miami Beach",
+      "country": "United States",
+      "venue": "Loews Miami Beach",
+      "attendance_format": "in-person",
+      "organizer": "The National Trial Lawyers",
+      "official_website": "https://ntlsummit.com/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://ntlsummit.com/",
+          "publisher": "The National Trial Lawyers (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "southern-trial-lawyers-mardi-gras-conference-2027",
+      "baseline_record_id": null,
+      "name": "Southern Trial Lawyers Mardi Gras Conference 2027",
+      "aliases": [
+        "Southern Trial Lawyers Mardi Gras Conference"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-01-27",
+      "end_date": "2027-01-31",
+      "city": "New Orleans",
+      "country": "United States",
+      "venue": "The Ritz-Carlton",
+      "attendance_format": "in-person",
+      "organizer": "Southern Trial Lawyers Association",
+      "official_website": "https://mms.southerntriallawyers.com/members/evr/reg_main.php?orgcode=SOTL&evid=54046295",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://mms.southerntriallawyers.com/members/evr/reg_main.php?orgcode=SOTL&evid=54046295",
+          "publisher": "Southern Trial Lawyers Association (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "tlu-ai-conference-2027",
+      "baseline_record_id": null,
+      "name": "TLU AI Conference 2027",
+      "aliases": [
+        "TLU AI Conference"
+      ],
+      "edition_year": 2027,
+      "category": "dedicated_legaltech",
+      "start_date": "2027-02-17",
+      "end_date": "2027-02-19",
+      "city": "Huntington Beach",
+      "country": "United States",
+      "venue": "Pasea Hotel",
+      "attendance_format": "in-person",
+      "organizer": "Trial Lawyers University",
+      "official_website": "https://ai.triallawyersuniversity.com/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://ai.triallawyersuniversity.com/",
+          "publisher": "Trial Lawyers University (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "aaj-winter-convention-2027",
+      "baseline_record_id": null,
+      "name": "AAJ Winter Convention 2027",
+      "aliases": [
+        "AAJ Winter Convention"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-02-26",
+      "end_date": "2027-03-02",
+      "city": "New Orleans",
+      "country": "United States",
+      "venue": "Marriott New Orleans",
+      "attendance_format": "in-person",
+      "organizer": "American Association for Justice",
+      "official_website": "https://www.justice.org/winter",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.justice.org/winter",
+          "publisher": "American Association for Justice (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "legalweek-new-york-2027",
+      "baseline_record_id": "legalweek-new-york-2027",
+      "name": "Legalweek 2027",
+      "aliases": [
+        "Legalweek"
+      ],
+      "edition_year": 2027,
+      "category": "dedicated_legaltech",
+      "start_date": "2027-03-01",
+      "end_date": "2027-03-03",
+      "city": "New York",
+      "country": "United States",
+      "venue": "North Javits",
+      "attendance_format": "in-person",
+      "organizer": "ALM",
+      "official_website": "https://www.event.law.com/legalweek",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.event.law.com/legalweek",
+          "publisher": "ALM (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "aba-techshow-2027",
+      "baseline_record_id": "aba-techshow-2027",
+      "name": "ABA TECHSHOW 2027",
+      "aliases": [
+        "ABA TECHSHOW"
+      ],
+      "edition_year": 2027,
+      "category": "dedicated_legaltech",
+      "start_date": "2027-03-03",
+      "end_date": "2027-03-06",
+      "city": "Chicago",
+      "country": "United States",
+      "venue": "McCormick Place",
+      "attendance_format": "in-person",
+      "organizer": "American Bar Association",
+      "official_website": "https://www.techshow.com/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.techshow.com/",
+          "publisher": "American Bar Association (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "nacdl-midwinter-meeting-2027",
+      "baseline_record_id": null,
+      "name": "NACDL Midwinter Meeting 2027",
+      "aliases": [
+        "NACDL Midwinter Meeting"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-03-03",
+      "end_date": "2027-03-06",
+      "city": "Austin",
+      "country": "United States",
+      "venue": "Hyatt Regency Austin",
+      "attendance_format": "in-person",
+      "organizer": "National Association of Criminal Defense Lawyers",
+      "official_website": "https://www.nacdl.org/Event/2027-Midwinter-Meeting-Seminar",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.nacdl.org/Event/2027-Midwinter-Meeting-Seminar",
+          "publisher": "National Association of Criminal Defense Lawyers (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "lma-annual-conference-2027",
+      "baseline_record_id": null,
+      "name": "LMA Annual Conference 2027",
+      "aliases": [
+        "LMA Annual Conference"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-03-22",
+      "end_date": "2027-03-24",
+      "city": "Seattle",
+      "country": "United States",
+      "venue": "Seattle Convention Center",
+      "attendance_format": "in-person",
+      "organizer": "Legal Marketing Association",
+      "official_website": "https://conference.legalmarketing.org/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://conference.legalmarketing.org/",
+          "publisher": "Legal Marketing Association (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "ilta-evolve-2027",
+      "baseline_record_id": "ilta-evolve-2027",
+      "name": "ILTA EVOLVE 2027",
+      "aliases": [
+        "ILTA EVOLVE"
+      ],
+      "edition_year": 2027,
+      "category": "dedicated_legaltech",
+      "start_date": "2027-04-05",
+      "end_date": "2027-04-07",
+      "city": "Savannah",
+      "country": "United States",
+      "venue": "The Westin Savannah Harbor",
+      "attendance_format": "in-person",
+      "organizer": "International Legal Technology Association",
+      "official_website": "https://www.iltanet.org/live-events/evolve",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.iltanet.org/live-events/evolve",
+          "publisher": "International Legal Technology Association (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "mass-torts-made-perfect-spring-2027",
+      "baseline_record_id": null,
+      "name": "Mass Torts Made Perfect (Spring) 2027",
+      "aliases": [
+        "Mass Torts Made Perfect (Spring)"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-04-06",
+      "end_date": "2027-04-08",
+      "city": "Las Vegas",
+      "country": "United States",
+      "venue": "Wynn Las Vegas",
+      "attendance_format": "in-person",
+      "organizer": "Mass Torts Made Perfect",
+      "official_website": "https://mtmp.com/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://mtmp.com/",
+          "publisher": "Mass Torts Made Perfect (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "aba-litigation-section-annual-conference-2027",
+      "baseline_record_id": null,
+      "name": "ABA Litigation Section Annual Conference 2027",
+      "aliases": [
+        "ABA Litigation Section Annual Conference"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-05-05",
+      "end_date": "2027-05-07",
+      "city": "Frisco",
+      "country": "United States",
+      "venue": "Omni Frisco Hotel at The Star",
+      "attendance_format": "in-person",
+      "organizer": "American Bar Association",
+      "official_website": "https://events.americanbar.org/event/6c6260e2-90a5-404c-8d75-3136dae68105/summary",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://events.americanbar.org/event/6c6260e2-90a5-404c-8d75-3136dae68105/summary",
+          "publisher": "American Bar Association (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "legal-tech-ai-conference-and-expo-2027",
+      "baseline_record_id": null,
+      "name": "Legal Tech + AI Conference and Expo 2027",
+      "aliases": [
+        "Legal Tech + AI Conference and Expo"
+      ],
+      "edition_year": 2027,
+      "category": "dedicated_legaltech",
+      "start_date": "2027-05-06",
+      "end_date": "2027-05-08",
+      "city": "San Francisco",
+      "country": "United States",
+      "venue": "San Francisco Marriott Marquis",
+      "attendance_format": "in-person",
+      "organizer": null,
+      "official_website": "https://legaltechandaitools.com/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://legaltechandaitools.com/",
+          "publisher": "Legal Tech + AI Conference and Expo (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "cloc-global-institute-2027",
+      "baseline_record_id": "cloc-global-institute-2027",
+      "name": "CLOC Global Institute 2027",
+      "aliases": [
+        "CLOC Global Institute"
+      ],
+      "edition_year": 2027,
+      "category": "dedicated_legaltech",
+      "start_date": "2027-05-10",
+      "end_date": "2027-05-13",
+      "city": "Las Vegas",
+      "country": "United States",
+      "venue": "ARIA Resort & Casino",
+      "attendance_format": "in-person",
+      "organizer": "CLOC",
+      "official_website": "https://globalinstitute.cloc.org/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://globalinstitute.cloc.org/",
+          "publisher": "CLOC (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "midwest-trial-lawyers-summit-2027",
+      "baseline_record_id": null,
+      "name": "Midwest Trial Lawyers Summit 2027",
+      "aliases": [
+        "Midwest Trial Lawyers Summit"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-05-14",
+      "end_date": "2027-05-15",
+      "city": "Detroit",
+      "country": "United States",
+      "venue": "The Westin Book Cadillac",
+      "attendance_format": "in-person",
+      "organizer": null,
+      "official_website": "https://www.mtlsummit.com/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.mtlsummit.com/",
+          "publisher": "Midwest Trial Lawyers Summit (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "nacdl-spring-ai-in-law-tech-seminar-2027",
+      "baseline_record_id": null,
+      "name": "NACDL Spring AI in Law Tech Seminar 2027",
+      "aliases": [
+        "NACDL Spring AI in Law Tech Seminar"
+      ],
+      "edition_year": 2027,
+      "category": "dedicated_legaltech",
+      "start_date": "2027-05-26",
+      "end_date": "2027-05-28",
+      "city": "Philadelphia",
+      "country": "United States",
+      "venue": "W Philadelphia",
+      "attendance_format": "in-person",
+      "organizer": "National Association of Criminal Defense Lawyers",
+      "official_website": "https://www.nacdl.org/Event/2027-Spring-AI-Tech-Conference",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.nacdl.org/Event/2027-Spring-AI-Tech-Conference",
+          "publisher": "National Association of Criminal Defense Lawyers (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "tlu-live-huntington-beach-2027",
+      "baseline_record_id": null,
+      "name": "TLU Live Huntington Beach 2027",
+      "aliases": [
+        "TLU Live Huntington Beach"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-06-02",
+      "end_date": "2027-06-05",
+      "city": "Huntington Beach",
+      "country": "United States",
+      "venue": "Pasea Hotel & Spa",
+      "attendance_format": "in-person",
+      "organizer": "Trial Lawyers University",
+      "official_website": "https://tlubeach.com/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://tlubeach.com/",
+          "publisher": "Trial Lawyers University (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "lanier-trial-academy-11-0-2027",
+      "baseline_record_id": null,
+      "name": "Lanier Trial Academy 11.0 2027",
+      "aliases": [
+        "Lanier Trial Academy 11.0"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-06-21",
+      "end_date": "2027-06-24",
+      "city": "Houston",
+      "country": "United States",
+      "venue": "Marriott Marquis Houston",
+      "attendance_format": "in-person",
+      "organizer": null,
+      "official_website": "https://laniertrialacademy.com/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://laniertrialacademy.com/",
+          "publisher": "Lanier Trial Academy 11.0 (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "nacdl-national-voir-dire-college-2027",
+      "baseline_record_id": null,
+      "name": "NACDL National Voir Dire College 2027",
+      "aliases": [
+        "NACDL National Voir Dire College"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-06-24",
+      "end_date": "2027-06-26",
+      "city": "New York",
+      "country": "United States",
+      "venue": "Legal Aid Training and Advocacy Center",
+      "attendance_format": "in-person",
+      "organizer": "National Association of Criminal Defense Lawyers",
+      "official_website": "https://www.nacdl.org/Event/2027-National-Voir-Dire-College",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.nacdl.org/Event/2027-National-Voir-Dire-College",
+          "publisher": "National Association of Criminal Defense Lawyers (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "aaj-annual-convention-2027",
+      "baseline_record_id": null,
+      "name": "AAJ Annual Convention 2027",
+      "aliases": [
+        "AAJ Annual Convention"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-07-09",
+      "end_date": "2027-07-13",
+      "city": "Washington",
+      "country": "United States",
+      "venue": "Walter E. Washington Convention Center",
+      "attendance_format": "in-person",
+      "organizer": "American Association for Justice",
+      "official_website": "https://www.justice.org/annual",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.justice.org/annual",
+          "publisher": "American Association for Justice (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "nala-conference-expo-2027",
+      "baseline_record_id": null,
+      "name": "NALA Conference & Expo 2027",
+      "aliases": [
+        "NALA Conference & Expo"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-07-22",
+      "end_date": "2027-07-24",
+      "city": "Indian Wells",
+      "country": "United States",
+      "venue": "Grand Hyatt Indian Wells",
+      "attendance_format": "in-person",
+      "organizer": "NALA",
+      "official_website": "https://nala.org/nala-conference-expo/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://nala.org/nala-conference-expo/",
+          "publisher": "NALA (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "nacdl-annual-meeting-2027",
+      "baseline_record_id": null,
+      "name": "NACDL Annual Meeting 2027",
+      "aliases": [
+        "NACDL Annual Meeting"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-07-28",
+      "end_date": "2027-07-31",
+      "city": "Denver",
+      "country": "United States",
+      "venue": "Hilton Denver City Center",
+      "attendance_format": "in-person",
+      "organizer": "National Association of Criminal Defense Lawyers",
+      "official_website": "https://www.nacdl.org/Event/2027-Albert-J-Krieger-Annual-Meeting-of-NACDL",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.nacdl.org/Event/2027-Albert-J-Krieger-Annual-Meeting-of-NACDL",
+          "publisher": "National Association of Criminal Defense Lawyers (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "aba-annual-meeting-2027",
+      "baseline_record_id": "aba-annual-meeting-2027",
+      "name": "ABA Annual Meeting 2027",
+      "aliases": [
+        "ABA Annual Meeting"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-07-28",
+      "end_date": "2027-08-03",
+      "city": "Chicago",
+      "country": "United States",
+      "venue": "Chicago, IL",
+      "attendance_format": "in-person",
+      "organizer": "American Bar Association",
+      "official_website": "https://www.americanbar.org/groups/departments_offices/meetings_travel_dept/annual-meeting/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.americanbar.org/groups/departments_offices/meetings_travel_dept/annual-meeting/",
+          "publisher": "American Bar Association (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "iltacon-2027",
+      "baseline_record_id": "iltacon-2027",
+      "name": "ILTACON 2027",
+      "aliases": [
+        "ILTACON"
+      ],
+      "edition_year": 2027,
+      "category": "dedicated_legaltech",
+      "start_date": "2027-08-08",
+      "end_date": "2027-08-12",
+      "city": "Nashville",
+      "country": "United States",
+      "venue": "Gaylord Opryland",
+      "attendance_format": "in-person",
+      "organizer": "International Legal Technology Association",
+      "official_website": "https://iltacon.org/home",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://iltacon.org/home",
+          "publisher": "International Legal Technology Association (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "caala-vegas-2027",
+      "baseline_record_id": null,
+      "name": "CAALA Vegas 2027",
+      "aliases": [
+        "CAALA Vegas"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-09-02",
+      "end_date": "2027-09-05",
+      "city": "Las Vegas",
+      "country": "United States",
+      "venue": "Las Vegas, NV",
+      "attendance_format": "in-person",
+      "organizer": "Consumer Attorneys Association of Los Angeles",
+      "official_website": "https://www.caala.org/?pg=signatureevents",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.caala.org/?pg=signatureevents",
+          "publisher": "Consumer Attorneys Association of Los Angeles (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "nfpa-annual-convention-2027",
+      "baseline_record_id": null,
+      "name": "NFPA Annual Convention 2027",
+      "aliases": [
+        "NFPA Annual Convention"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-09-23",
+      "end_date": "2027-09-25",
+      "city": "St. Louis",
+      "country": "United States",
+      "venue": "Marriott St. Louis Grand",
+      "attendance_format": "in-person",
+      "organizer": "National Federation of Paralegal Associations",
+      "official_website": "https://www.paralegals.org/page/2027-annual-convention",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.paralegals.org/page/2027-annual-convention",
+          "publisher": "National Federation of Paralegal Associations (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "nals-national-legal-education-conference-2027",
+      "baseline_record_id": null,
+      "name": "NALS National Legal Education Conference 2027",
+      "aliases": [
+        "NALS National Legal Education Conference"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-09-27",
+      "end_date": "2027-09-29",
+      "city": "St. Louis",
+      "country": "United States",
+      "venue": "Hilton Frontenac",
+      "attendance_format": "in-person",
+      "organizer": "NALS",
+      "official_website": "https://www.nals.org/2026conference",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.nals.org/2026conference",
+          "publisher": "NALS (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "cliocon-2027",
+      "baseline_record_id": "cliocon-2027",
+      "name": "ClioCon (Clio Cloud Conference) 2027",
+      "aliases": [
+        "ClioCon (Clio Cloud Conference)"
+      ],
+      "edition_year": 2027,
+      "category": "dedicated_legaltech",
+      "start_date": "2027-10-07",
+      "end_date": "2027-10-08",
+      "city": "Seattle",
+      "country": "United States",
+      "venue": "Seattle Convention Center",
+      "attendance_format": "in-person",
+      "organizer": "Clio",
+      "official_website": "https://cliocon.com/register/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://cliocon.com/register/",
+          "publisher": "Clio (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "dri-annual-meeting-2027",
+      "baseline_record_id": null,
+      "name": "DRI Annual Meeting 2027",
+      "aliases": [
+        "DRI Annual Meeting"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-10-13",
+      "end_date": "2027-10-15",
+      "city": "Las Vegas",
+      "country": "United States",
+      "venue": "Las Vegas, NV",
+      "attendance_format": "in-person",
+      "organizer": "DRI",
+      "official_website": "https://www.dri.org/education-cle/annualmeeting",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.dri.org/education-cle/annualmeeting",
+          "publisher": "DRI (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "acc-annual-meeting-2027",
+      "baseline_record_id": null,
+      "name": "ACC Annual Meeting 2027",
+      "aliases": [
+        "ACC Annual Meeting"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-10-17",
+      "end_date": "2027-10-20",
+      "city": "Minneapolis",
+      "country": "United States",
+      "venue": "Minneapolis, MN",
+      "attendance_format": "in-person",
+      "organizer": "Association of Corporate Counsel",
+      "official_website": "https://www.acc.com/annualmeeting",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.acc.com/annualmeeting",
+          "publisher": "Association of Corporate Counsel (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "mass-torts-made-perfect-fall-2027",
+      "baseline_record_id": null,
+      "name": "Mass Torts Made Perfect (Fall) 2027",
+      "aliases": [
+        "Mass Torts Made Perfect (Fall)"
+      ],
+      "edition_year": 2027,
+      "category": "broader_legal_industry",
+      "start_date": "2027-10-19",
+      "end_date": "2027-10-21",
+      "city": "Las Vegas",
+      "country": "United States",
+      "venue": "Bellagio",
+      "attendance_format": "in-person",
+      "organizer": "Mass Torts Made Perfect",
+      "official_website": "https://mtmp.com/future-dates/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [
+        "trial lawyers",
+        "litigators"
+      ],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://mtmp.com/future-dates/",
+          "publisher": "Mass Torts Made Perfect (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    },
+    {
+      "id": "relativity-fest-relfest-chicago-2027",
+      "baseline_record_id": null,
+      "name": "Relativity Fest (RelFest Chicago) 2027",
+      "aliases": [
+        "Relativity Fest (RelFest Chicago)"
+      ],
+      "edition_year": 2027,
+      "category": "dedicated_legaltech",
+      "start_date": "2027-10-19",
+      "end_date": "2027-10-21",
+      "city": "Chicago",
+      "country": "United States",
+      "venue": "Hyatt Regency Chicago",
+      "attendance_format": "in-person",
+      "organizer": "Relativity",
+      "official_website": "https://www.relativity.com/relfest/chicago/",
+      "registration_url": null,
+      "schedule_status": "scheduled",
+      "topics": [],
+      "audience": [],
+      "evidence_status": "organizer_supported",
+      "sources": [
+        {
+          "url": "https://www.relativity.com/relfest/chicago/",
+          "publisher": "Relativity (official site)",
+          "date_opened": "2026-12-22"
+        },
+        {
+          "url": "https://exhibitview.net/legal-conferences/",
+          "publisher": "ExhibitView legal conferences 2027 hub",
+          "date_opened": "2026-12-22"
+        }
+      ],
+      "notes": [
+        "Dates, city and venue checked against the organizer site for ExhibitView's legal conferences hub (Nov to Dec 2026)."
+      ]
+    }
+  ],
+  "recurring_leads": [],
+  "past_or_cancelled_updates": [],
+  "changes_to_existing_records": [],
+  "exclusions": [],
+  "coverage_notes": [
+    "Source: the 32 events on exhibitview.net/legal-conferences/ (trial lawyer, litigation and legal tech events, 2027)."
+  ]
+}
