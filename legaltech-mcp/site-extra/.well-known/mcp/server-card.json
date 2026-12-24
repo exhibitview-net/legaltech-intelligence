@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
-  "name": "net.exhibitview/legaltech-intelligence",
+  "name": "io.github.exhibitview-net/legaltech-intelligence",
   "version": "0.3.0",
   "title": "ExhibitView Legaltech Intelligence",
   "description": "Read-only research on legaltech funding, acquisitions and upcoming legal tech events.",
