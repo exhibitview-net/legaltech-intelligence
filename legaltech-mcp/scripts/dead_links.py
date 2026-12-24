@@ -22,6 +22,8 @@ DEAD = {
     'https://rigatv.com/en/technology/irish-legaltech-startup-estatemin-raises-e1-million-for-us-expansion/': [
         ('Irish Times - Legal technology start-up Estatemin raises EUR 1m in pre-seed funding', 'https://www.irishtimes.com/business/2026/10/21/legal-technology-start-up-estatemin-raises-1m-in-pre-seed-funding/')],
     'https://wisevoter.com/world/us/2026/12/02/manifest-law-acquires-diraimondo-schroeder-immigration': [],
+    # 404 in a browser on 24 Dec 2026; Zeno keeps the Wolters Kluwer release and EU-Startups.
+    'https://www.globenewswire.com/news-release/2026/12/18/3424341/0/en/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno.html': [],
     'https://www.getwalter.com/': [
         ('BetaKit - Walter acquired by Legora', 'https://betakit.com/walter-acquired-by-legora-as-legaltech-sector-consolidation-intensifies/'),
         ('LegalTech.ca - Vancouver legal AI startup Walter acquired by Legora', 'https://legaltech.ca/2026/03/11/vancouver-legal-ai-startup-walter-acquired-by-legora/')],

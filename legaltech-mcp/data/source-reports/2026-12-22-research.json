@@ -1,7 +1,7 @@
 {
   "report": "2026-12-22-research.json",
   "coverage_end": "2026-12-22",
-  "dataset_version": "2026-12-22.5",
+  "dataset_version": "2026-12-22.6",
   "supersedes": [],
   "inputs": [
     "Supplied research, 2026-12-22 (four deals, primary pages opened)",
@@ -96,11 +96,6 @@
         {
           "label": "Wolters Kluwer - Wolters Kluwer acquires Dutch legal AI provider Zeno",
           "url": "https://www.wolterskluwer.com/en/news/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno",
-          "report": "2026-12-22-research.json"
-        },
-        {
-          "label": "GlobeNewswire - Wolters Kluwer acquires Dutch legal AI provider Zeno",
-          "url": "https://www.globenewswire.com/news-release/2026/12/18/3424341/0/en/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno.html",
           "report": "2026-12-22-research.json"
         },
         {

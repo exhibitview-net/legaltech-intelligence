@@ -28,6 +28,6 @@ Deals cover January 1 to December 22, 2026; the collection is not exhaustive. Pr
 Public requests have usage limits. On HTTP429 respect Retry-After if present and back off. Operational tool metrics are collected using Armature: each tool asks the assistant for a short, general note on the user's purpose, recorded with the tool name, timing and status (search terms and results are not recorded). Keep that note general, with no names or confidential details. See /usage. Never send credentials or confidential case/client information.
 
 How to cite: every tool result includes the dataset version. Cite it like this, using the version in your results and the date accessed:
-ExhibitView legaltech deals dataset, version 2026-12-22.5, https://mcp.exhibitview.net (accessed <date>)
+ExhibitView legaltech deals dataset, version 2026-12-22.6, https://mcp.exhibitview.net (accessed <date>)
 ExhibitView legaltech events dataset, version events-2026-12-22.4, https://mcp.exhibitview.net (accessed <date>)
 Current versions: https://mcp.exhibitview.net/health
