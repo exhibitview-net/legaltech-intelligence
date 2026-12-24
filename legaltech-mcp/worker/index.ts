@@ -18,8 +18,8 @@ const store:Store={metadata,all:()=>sorted.map(t=>structuredClone(t)),get:(id:st
 const events=parseEvents(eventsJson);
 const reports=reportsJson as Report[];
 
-type Env=SubscribeEnv&{ASSETS:{fetch:(r:Request)=>Promise<Response>};MCP_ALLOWED_ORIGINS?:string;PUBLIC_RATE_LIMIT?:string;MCP_PAUSED?:string;MCP_LIMITER?:{limit:(o:{key:string})=>Promise<{success:boolean}>}};
-const defaultOrigins=['https://chatgpt.com','https://claude.ai','https://vscode.dev','https://github.dev'];
+type Env=SubscribeEnv&{ASSETS:{fetch:(r:Request)=>Promise<Response>};MCP_ALLOWED_ORIGINS?:string;PUBLIC_RATE_LIMIT?:string;MCP_PAUSED?:string;OPENAI_APPS_CHALLENGE?:string;MCP_LIMITER?:{limit:(o:{key:string})=>Promise<{success:boolean}>}};
+const defaultOrigins=['https://chatgpt.com','https://platform.openai.com','https://claude.ai','https://vscode.dev','https://github.dev'];
 const rates=new Map<string,{time:number,count:number}>();
 const json=(status:number,body:unknown,headers:Record<string,string>={})=>new Response(JSON.stringify(body),{status,headers:{'content-type':'application/json','cache-control':'no-store',...headers}});
 
@@ -31,6 +31,9 @@ export default {
     if(path==='/health'&&request.method==='GET')return json(200,{status:env.MCP_PAUSED==='true'?'paused':'ok',dataset_version:metadata.dataset_version,events_version:events.dataset_version});
     if(path==='/service'&&request.method==='GET')return json(200,{service:'ExhibitView Legaltech Deals MCP',endpoint:'/public/mcp',access:'public-read-only',coverage:metadata.coverage});
     if(path==='/subscribe')return handleSubscribe(request,env,ctx);
+    // ChatGPT app directory domain check: OpenAI asks for its token as plain text at this path. Set the token with
+    // `npx wrangler secret put OPENAI_APPS_CHALLENGE` (see DEPLOY.md); without it the path is a plain 404.
+    if(path==='/.well-known/openai-apps-challenge'&&request.method==='GET')return env.OPENAI_APPS_CHALLENGE?new Response(env.OPENAI_APPS_CHALLENGE.trim(),{headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store'}}):new Response('Not found',{status:404,headers:{'content-type':'text/plain; charset=utf-8'}});
     // /mcp was the old token endpoint; it now serves the same public read-only tools.
     if(path!=='/public/mcp'&&path!=='/mcp')return env.ASSETS.fetch(request);
     // Off switch: MCP_PAUSED in wrangler.jsonc (see DEPLOY.md). The page and sign-ups keep working; AI tools get a clear message.

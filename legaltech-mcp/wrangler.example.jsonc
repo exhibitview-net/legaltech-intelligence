@@ -8,7 +8,7 @@
   "assets": {
     "directory": "./worker/public",
     "binding": "ASSETS",
-    "run_worker_first": ["/mcp", "/public/mcp", "/health", "/service", "/subscribe"]
+    "run_worker_first": ["/mcp", "/public/mcp", "/health", "/service", "/subscribe", "/.well-known/openai-apps-challenge"]
   },
   // The custom hostname reaches this Worker through a route on the hosting account's zone.
   "workers_dev": true,
