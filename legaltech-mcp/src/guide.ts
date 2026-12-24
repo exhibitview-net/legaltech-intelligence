@@ -32,7 +32,7 @@ export function reference(store:Store,events:EventsDataset){
   const all=store.all(),reviewed=all.filter(t=>t.review_status==='reviewed'&&t.scope==='core');
   const split=(key:'category'|'type'|'round')=>{const a=count(all.map(t=>t[key])),r=count(reviewed.map(t=>t[key]));return Object.fromEntries(Object.entries(a).map(([k,n])=>[k,{reviewed:r[k]??0,all:n}]));};
   const amounts=all.flatMap(t=>t.milestones).filter(m=>m.amount);
-  return {deals:{dataset_version:store.metadata.dataset_version,coverage:store.metadata.coverage,records:{reviewed:reviewed.length,all:all.length},
+  return {license:{data:'CC BY 4.0: reuse is allowed with credit to ExhibitView and a link to https://mcp.exhibitview.net',code:'MIT, https://github.com/exhibitview-net/legaltech-intelligence'},deals:{dataset_version:store.metadata.dataset_version,coverage:store.metadata.coverage,records:{reviewed:reviewed.length,all:all.length},
       counts_note:'reviewed = default results; all includes pending and borderline records (include_pending=true).',
       categories:split('category'),canonical_categories:DEAL_CATEGORIES,types:split('type'),rounds:split('round'),canonical_rounds:ROUNDS,
       currencies:count(amounts.map(m=>m.amount!.currency)),currencies_note:'Counts of milestones with a disclosed amount. Amounts are never converted between currencies.',

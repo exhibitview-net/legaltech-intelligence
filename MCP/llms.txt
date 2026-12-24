@@ -31,3 +31,4 @@ How to cite: every tool result includes the dataset version. Cite it like this, 
 ExhibitView legaltech deals dataset, version 2026-12-22.6, https://mcp.exhibitview.net (accessed <date>)
 ExhibitView legaltech events dataset, version events-2026-12-22.4, https://mcp.exhibitview.net (accessed <date>)
 Current versions: https://mcp.exhibitview.net/health
+License: data CC BY 4.0 (credit ExhibitView with a link to https://mcp.exhibitview.net); code MIT, https://github.com/exhibitview-net/legaltech-intelligence

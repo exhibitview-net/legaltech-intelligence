@@ -87,4 +87,6 @@ In `legaltech-mcp/`, with Node.js 22: `npm ci`, `npm test`, then `npm start` (st
 
 growth@exhibitview.net · https://exhibitview.net/
 
-No open-source license has been selected yet, so all rights are reserved by ExhibitView. Use the hosted endpoint to query the data.
+## License
+
+Code: [MIT](LICENSE). Data: [CC BY 4.0](DATA-LICENSE.md), so you may reuse the research as long as you credit ExhibitView with a link to https://mcp.exhibitview.net.
