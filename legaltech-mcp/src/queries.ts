@@ -5,7 +5,11 @@ const NOTICE='Reviewed means selected checks in the source reports, not fresh ve
 const range=(date:string| null,f:Filter)=>!!date&&(!f.start_date||date>=f.start_date)&&(!f.end_date||date<=f.end_date);
 export function select(store:Store,input:Partial<Filter>={}){
   const f=filterSchema.parse({start_date:store.metadata.coverage.start,end_date:store.metadata.coverage.end,...input});
-  const all=store.all(),company=f.company?companyMatcher(all,f.company):null,terms=f.query?parseQuery(f.query,true):null;
+  const all=store.all(),terms=f.query?parseQuery(f.query,true):null;
+  // A company also matches as buyer, so "Legora" + type=acquisition lists what Legora bought.
+  const asBuyer=(name:string)=>{const d=domainParts(name),n=d?d.name:stripLegal(norm(name).trim());return (t:Transaction)=>!!n&&!!t.buyer&&hasPhrase(norm(t.buyer),n);};
+  const target=f.company?companyMatcher(all,f.company,domainParts(f.company)?undefined:asBuyer(f.company)):null,company=target?(t:Transaction)=>target(t)||asBuyer(f.company!)(t):null;
+  const buyer=f.buyer?asBuyer(f.buyer):null,investor=f.investor?stripLegal(norm(f.investor).trim()):null;
   // Close spellings only when no record at all matches exactly, so ordinary searches stay precise.
   const fuzzy=!!terms&&!all.some(t=>queryMatch(t,f.query!,terms,false));
   // Category accepts any case and aliases ("Contracts", "ediscovery", "IP"); an unknown one is reported, not silently empty.
@@ -17,6 +21,8 @@ export function select(store:Store,input:Partial<Filter>={}){
     if(f.category&&!cats?.includes(t.category))return false;
     if(f.round&&!roundMatches(t.round,f.round))return false;
     if(company&&!company(t))return false;
+    if(buyer&&!buyer(t))return false;
+    if(investor&&!(t.investors&&hasPhrase(norm(t.investors),investor)))return false;
     if(terms&&!queryMatch(t,f.query!,terms,fuzzy))return false;
     if(!t.announcement_date&&f.include_pending&&f.date_basis==='announcement'&&!input.start_date&&!input.end_date)return true;
     if(!f.start_date&&!f.end_date&&f.date_basis==='announcement')return true;

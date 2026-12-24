@@ -19,7 +19,9 @@ export const ROUNDS=['Pre-seed','Seed','Pre-Series A','Series A','Series B','Ser
 export const CITE_RULE='Link each finding to its source; label anything undisclosed rather than estimating it.';
 export const filterSchema=z.object({
   query:z.string().max(200).optional().describe('Keywords or a short question, for example "AI contract review startups acquired". Every meaningful word must match; deal words (acquired, raised, contracts, IP, e-discovery) filter by type or category. Close spellings are used only when nothing matches exactly.'),
-  company:z.string().max(200).optional().describe('Company name, domain or URL (harvey.ai, https://www.legora.com/).'),
+  company:z.string().max(200).optional().describe('Company name, domain or URL (harvey.ai, https://www.legora.com/). Matches the company as the target and as the buyer; add type=acquisition for what it bought.'),
+  buyer:z.string().max(200).optional().describe('Acquirer name, for deals where this company is the buyer ("Legora", "Thomson Reuters").'),
+  investor:z.string().max(200).optional().describe('Investor name, for rounds this investor took part in ("Sequoia", "Zeno Ventures").'),
   type:transactionSchema.shape.type.optional().describe('Deal type. M&A: acquisition, merger, asset_purchase, majority_investment. Financing: funding, debt_financing. funding_disclosure = historical totals, shown only when asked for. unresolved = pending leads.'),
   category:z.string().max(100).optional().describe('One of: '+DEAL_CATEGORIES.join(', ')+'. Case-insensitive; aliases accepted (ediscovery, IP, legal ops). Unknown values return valid_categories.').meta({examples:DEAL_CATEGORIES}),
   round:z.string().max(60).optional().describe('One of: '+ROUNDS.join(', ')+'. Case-insensitive; "Series A" includes "Series A-1". Unknown values return valid_rounds.').meta({examples:ROUNDS}),

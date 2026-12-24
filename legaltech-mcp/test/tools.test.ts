@@ -94,3 +94,13 @@ test('Source fields show readable report labels, not file names',()=>{
   assert.equal(reportLabel('September.rtf'),'September 2026 research report');assert.equal(reportLabel('2026-12-11-research.json'),'Research update, 11 Dec 2026');
   assert.equal(reportLabel('legal-events-2026-11-02.json'),'Events research, 2 Nov 2026');
 });
+
+test('A company filter also finds what it bought; buyer and investor filters work',()=>{
+  const bought=['Walter AI','Qura','Graceview','Cadastral','Wexler'];
+  for(const f of [{company:'Legora',type:'acquisition' as const},{buyer:'Legora'},{buyer:'legora'}])
+    assert.deepEqual(search(store,f).transactions.map(t=>t.company).sort(),[...bought].sort(),JSON.stringify(f));
+  assert(search(store,{company:'Harvey'}).transactions.some(t=>t.buyer==='Harvey'));
+  assert(search(store,{company:'Harvey',type:'funding'}).transactions.every(t=>t.company==='Harvey'));
+  const seq=search(store,{investor:'Sequoia'}).transactions;assert(seq.length>0);assert(seq.every(t=>/sequoia/i.test(t.investors||'')));
+  assert.equal(search(store,{buyer:'Nobody Holdings'}).total_matches,0);
+});

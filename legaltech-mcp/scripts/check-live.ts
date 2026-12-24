@@ -166,6 +166,10 @@ await check('Full-year summary',async()=>{
 startGroup('2. Phrasing');
 const ev=(args:Record<string,unknown>)=>tool('search_events',{as_of:FACTS.eventsAsOf,...args});
 await check('Events in New York',async()=>{const r=await ev({query:'legaltech conferences in New York'});ok((r.data?.total_matches??0)>0,'"legaltech conferences in New York" finds events',`${r.data?.total_matches??0} found`);});
+await check('Buyer lookups',async()=>{
+  // What a company bought must show up whether the assistant uses company+type or the buyer filter.
+  for(const args of [{company:'Legora',type:'acquisition'},{buyer:'Legora'}]){const r=await tool('search_transactions',args);ok(hasName(names(r.data?.transactions),'Wexler'),`search_transactions(${JSON.stringify(args)}) finds Wexler`,`${r.data?.total_matches??0} found`);}
+});
 await check('AI contract review',async()=>{const r=await tool('search_transactions',{query:'AI contract review startups acquired',include_pending:true,limit:100});ok(hasName(names(r.data?.transactions),'Legly'),'"AI contract review startups acquired" finds Legly',`${r.data?.total_matches??0} found`);});
 await check('Misspelling',async()=>{const r=await ev({query:'legalwek',include_dates_pending:true});ok((r.data?.events||[]).some((e:any)=>/legalweek/i.test(e.name)),'"legalwek" finds Legalweek',`${r.data?.total_matches??0} found`);});
 await check('Country alias',async()=>{
