@@ -77,7 +77,7 @@ test('Prompts and server instructions carry examples and the citation rule',asyn
     const ins=client.getInstructions()??'';assert.match(ins,/Link each finding to its source; label anything undisclosed rather than estimating it\./);assert.match(ins,/Legalweek 2027/);assert.match(ins,/resolve_company/);
     assert.equal(client.getServerVersion()?.version,'0.3.0');
     assert.equal(client.getServerVersion()?.icons?.[0]?.src,'https://mcp.exhibitview.net/assets/exhibitview-icon.png');
-    assert.deepEqual((await client.listPrompts()).prompts.map(p=>p.name).sort(),['event_shortlist','legaltech_deal_brief']);
+    assert.deepEqual((await client.listPrompts()).prompts.map(p=>p.name).sort(),['acquirer_activity','category_landscape','event_shortlist','legaltech_deal_brief','market_roundup']);
     const brief=await client.getPrompt({name:'legaltech_deal_brief',arguments:{company:'Harvey'}});const text=(brief.messages[0].content as {text:string}).text;
     assert.match(text,/resolve_company/);assert.match(text,/undisclosed/);assert.match(text,/pending/);
     const events=await client.getPrompt({name:'event_shortlist',arguments:{role:'litigation partner',date_range:'Q1 2027',country:'United States'}});

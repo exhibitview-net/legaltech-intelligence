@@ -69,3 +69,36 @@ Rules:
 - ${CITE_RULE}
 - End with: Source: the how_to_cite line from the results.`;
 }
+const DEAL_RULES=`Rules:
+- ${CITE_RULE}
+- Write "undisclosed" for any amount, investor or price the sources do not give. Never estimate.
+- Keep currencies separate. Use summarize_activity subtotals, not your own sums.
+- Pending records go under their own heading, labelled unconfirmed.
+- End with: Source: the how_to_cite line from the results.`;
+export function marketRoundupPrompt(a:{period:string,category?:string}){
+  return `Write a legaltech market roundup for ${a.period}${a.category?`, focused on ${a.category}`:''}, using the ExhibitView legaltech MCP.
+Steps:
+1. Turn the period into start_date and end_date. Call summarize_activity with them${a.category?' and the category':''} for counts and per-currency totals.
+2. Call search_transactions with the same filters, type=funding, then type=acquisition. Page with next_offset until done.
+3. Call get_transaction for the deals you name, to read sources and qualifications.
+4. Write: a two-sentence overview, the largest disclosed rounds (one table per currency), every acquisition with its buyer, and anything notable such as repeat buyers or round extensions.
+${DEAL_RULES}`;
+}
+export function acquirerActivityPrompt(a:{buyer:string,since?:string}){
+  return `Summarize what ${a.buyer} has acquired${a.since?` since ${a.since}`:''}, using the ExhibitView legaltech MCP.
+Steps:
+1. Call resolve_company with "${a.buyer}" and use the exact name it returns.
+2. Call search_transactions with buyer set to that name${a.since?' and start_date':''}, and include_pending=true. Also call get_company_history for its own funding.
+3. Call get_transaction for each acquisition to read the announcement and completion dates and sources.
+4. Write a table (date, company acquired, what it does, price or "undisclosed", source), then two or three sentences on the pattern: which product areas, how often, and how its own funding lines up.
+${DEAL_RULES}`;
+}
+export function categoryLandscapePrompt(a:{category:string,year?:string}){
+  return `Map the ${a.category} segment of legaltech${a.year?` in ${a.year}`:''} using the ExhibitView legaltech MCP.
+Steps:
+1. Read the exhibitview://reference resource for the valid category names and pick the one that matches "${a.category}".
+2. Call summarize_activity and search_transactions with that category${a.year?' and the year as start_date and end_date':''}, include_pending=true.
+3. Call get_transaction for the companies you name.
+4. Write: who raised (round, amount, lead investor), who was acquired and by whom, the most active investors and buyers, and three short takeaways a founder or in-house team could use.
+${DEAL_RULES}`;
+}
