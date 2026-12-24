@@ -1,21 +1,90 @@
 # ExhibitView Legaltech Intelligence
 
-ExhibitView-owned project for legaltech funding and acquisition research, upcoming event candidates, and read-only AI access.
+A free, hosted MCP server that lets AI assistants answer questions about legaltech funding, acquisitions and legal conferences from a researched dataset, with a source link on every record.
 
-## Project contents
-- `legaltech-mcp/`: TypeScript MCP server with six research tools, source reports, data import and tests.
-- `MCP/`: HTML connection page, client setup prompts and ExhibitView product introduction.
-- `Capital dashboard/`: Interactive HTML funding/acquisitions dashboard with sources, timelines and CSV export.
+- **Server URL:** `https://mcp.exhibitview.net/public/mcp` (Streamable HTTP)
+- **Sign-in:** none. No account, API key or token.
+- **Access:** read-only, free. Usage limits apply.
+- **Setup guides:** https://mcp.exhibitview.net/
+- **Usage and privacy notice:** https://mcp.exhibitview.net/usage
 
-## Run the MCP locally
-Use Node.js 22. In `legaltech-mcp/`, run `npm ci`, `npm run import`, `npm run check`, `npm test`, then `npm start` (stdio) or `npm run serve` (local HTTP).
+## What it covers
 
-The public research endpoint is https://mcp.exhibitview.net/public/mcp . No account or token is required. `/mcp` serves the same public read-only tools. No credentials are included in this repository.
+- **Deals:** 223 legaltech funding rounds, acquisitions and related deals announced from 1 January to 22 December 2026 (dataset 2026-12-22.5). 181 are reviewed; the rest are labeled pending.
+- **Events:** 113 legal and legaltech conferences from October 2026 to December 2027 (events-2026-12-22.4), with organizer links and notes on which dates are confirmed.
 
-## Data boundaries
-Deals cover 1 January to 11 December 2026 (dataset 2026-12-11.2). Events cover October 2026–December 2027 and remain supplied research candidates awaiting independent verification. Report-derived reviewed records are not a fresh verification of every field. The collection is not an exhaustive global census. Preserve original source links, dates, pending status and funding/acquisition reconciliation rules.
+The research is updated every two weeks. Every result shows the dataset version and a line on how to cite it. It is a research collection, not a complete census of every legaltech deal.
 
-## Ownership and rollout
-This repository belongs to ExhibitView. Since 11 Dec 2026 the MCP and its connection page run as one Cloudflare Worker, `exhibitview-mcp`, at https://mcp.exhibitview.net/ (endpoint https://mcp.exhibitview.net/public/mcp). The old Vercel projects stopped on about 2 Nov 2026 and are retired. Deploy, pause switch and data updates: `legaltech-mcp/DEPLOY.md`. The endpoints are live (on/off switch: `MCP_PAUSED`). The capital dashboard remains a local preview.
+## Connect
 
-No private credentials, dependencies, SQLite caches or local hosting credentials are included. The `launch/` directory inside the MCP project contains evaluation questions and remaining launch work. No open-source license has been selected yet, so all rights are reserved by ExhibitView. Use the hosted endpoint above to query the data.
+**Claude (web and desktop):** Customize, then Connectors, then Add custom connector. Paste the server URL and choose no sign-in.
+
+**Claude Code:**
+
+```
+claude mcp add --transport http exhibitview https://mcp.exhibitview.net/public/mcp
+```
+
+**Cursor, Windsurf, VS Code, Cline and other clients:**
+
+```json
+{
+  "mcpServers": {
+    "exhibitview": {
+      "url": "https://mcp.exhibitview.net/public/mcp"
+    }
+  }
+}
+```
+
+**Codex CLI** (`~/.codex/config.toml`):
+
+```toml
+[mcp_servers.exhibitview]
+url = "https://mcp.exhibitview.net/public/mcp"
+```
+
+## Tools
+
+| Tool | What it does |
+|---|---|
+| `search_transactions` | Find funding rounds and acquisitions by keyword, company, buyer, investor, category, round or date. |
+| `resolve_company` | Turn a name, alias, domain or URL into the exact company and deal IDs in the dataset. |
+| `get_transaction` | Get one deal with every milestone, source link and noted conflict. |
+| `get_company_history` | Get a company's full funding and acquisition history, as buyer or target. |
+| `summarize_activity` | Count deals and total disclosed amounts per currency, without guessing at undisclosed ones. |
+| `search_events` | Find upcoming legal and legaltech conferences by date, place, topic or format. |
+| `get_event` | Get one event with organizer links, dates and how sure the research is of them. |
+
+**Prompts:** `legaltech_deal_brief` (a sourced brief on one company or one month) and `event_shortlist` (events for a role and date range).
+
+**Resources:** `exhibitview://reference` lists valid filter values with live counts, plus methodology and the monthly research reports.
+
+## Example questions
+
+- Which legaltech companies raised money in December 2026? Include source links.
+- What has Harvey raised in 2026, and what has it acquired?
+- Which companies did Legora acquire this year?
+- Summarize legaltech funding by month, keeping currencies separate.
+- Which legal tech conferences are in Europe in the first half of 2027?
+
+## How the data is handled
+
+- Every record links to its sources. Undisclosed amounts stay undisclosed and conflicting dates are kept side by side.
+- Totals are kept per currency, and round extensions are linked to the original round so nothing is counted twice.
+- Pending records are hidden by default and labeled when shown.
+- Event dates come from research and organizer pages. Confirm details with the organizer before booking.
+
+## How to cite
+
+ExhibitView legaltech deals dataset, version 2026-12-22.5, https://mcp.exhibitview.net
+
+## Run it yourself
+
+In `legaltech-mcp/`, with Node.js 22: `npm ci`, `npm test`, then `npm start` (stdio) or `npm run serve` (local HTTP). Deploying, data updates and the automated live check are described in `legaltech-mcp/DEPLOY.md`.
+
+## Contact
+
+growth@exhibitview.net · https://exhibitview.net/
+
+No open-source license has been selected yet, so all rights are reserved by ExhibitView. Use the hosted endpoint to query the data.
