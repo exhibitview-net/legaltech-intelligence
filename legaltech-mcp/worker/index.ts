@@ -9,6 +9,7 @@ import transactionsJson from '../data/transactions.json';
 import eventsJson from '../data/events.json';
 import reportsJson from '../data/extracted-reports.json';
 import {handleSubscribe,type SubscribeEnv} from './subscribe.ts';
+import {isOAuthPath,handleOAuth,type OAuthEnv} from './oauth.ts';
 
 const data=datasetSchema.parse(transactionsJson);
 const {transactions,...metadata}=data;
@@ -18,7 +19,7 @@ const store:Store={metadata,all:()=>sorted.map(t=>structuredClone(t)),get:(id:st
 const events=parseEvents(eventsJson);
 const reports=reportsJson as Report[];
 
-type Env=SubscribeEnv&{ASSETS:{fetch:(r:Request)=>Promise<Response>};MCP_ALLOWED_ORIGINS?:string;PUBLIC_RATE_LIMIT?:string;MCP_PAUSED?:string;OPENAI_APPS_CHALLENGE?:string;MCP_LIMITER?:{limit:(o:{key:string})=>Promise<{success:boolean}>}};
+export type Env=SubscribeEnv&OAuthEnv&{ASSETS:{fetch:(r:Request)=>Promise<Response>};MCP_ALLOWED_ORIGINS?:string;PUBLIC_RATE_LIMIT?:string;MCP_PAUSED?:string;OPENAI_APPS_CHALLENGE?:string;MCP_LIMITER?:{limit:(o:{key:string})=>Promise<{success:boolean}>}};
 const defaultOrigins=['https://chatgpt.com','https://platform.openai.com','https://claude.ai','https://vscode.dev','https://github.dev'];
 const rates=new Map<string,{time:number,count:number}>();
 const json=(status:number,body:unknown,headers:Record<string,string>={})=>new Response(JSON.stringify(body),{status,headers:{'content-type':'application/json','cache-control':'no-store',...headers}});
@@ -26,16 +27,26 @@ const json=(status:number,body:unknown,headers:Record<string,string>={})=>new Re
 export default {
   async fetch(request:Request,env:Env,ctx:{waitUntil:(p:Promise<unknown>)=>void}):Promise<Response>{
     const url=new URL(request.url),path=url.pathname.replace(/\/+$/,'')||'/';
-    const origin=request.headers.get('origin');
-    const allowed=[...defaultOrigins,url.origin,...(env.MCP_ALLOWED_ORIGINS||'').split(',').filter(Boolean)];
     if(path==='/health'&&request.method==='GET')return json(200,{status:env.MCP_PAUSED==='true'?'paused':'ok',dataset_version:metadata.dataset_version,events_version:events.dataset_version});
     if(path==='/service'&&request.method==='GET')return json(200,{service:'ExhibitView Legaltech Deals MCP',endpoint:'/public/mcp',access:'public-read-only',coverage:metadata.coverage});
     if(path==='/subscribe')return handleSubscribe(request,env,ctx);
     // ChatGPT app directory domain check: OpenAI asks for its token as plain text at this path. Set the token with
     // `npx wrangler secret put OPENAI_APPS_CHALLENGE` (see DEPLOY.md); without it the path is a plain 404.
     if(path==='/.well-known/openai-apps-challenge'&&request.method==='GET')return env.OPENAI_APPS_CHALLENGE?new Response(env.OPENAI_APPS_CHALLENGE.trim(),{headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store'}}):new Response('Not found',{status:404,headers:{'content-type':'text/plain; charset=utf-8'}});
+    // Optional OAuth sign-in (worker/oauth.ts): /mcp/oauth, /oauth/* and the OAuth discovery documents.
+    // Without the OAUTH_KV binding these paths fall through to the static site (404), so nothing changes.
+    if(isOAuthPath(path))return env.OAUTH_KV?handleOAuth(request,env,ctx,serveMcp):env.ASSETS.fetch(request);
     // /mcp was the old token endpoint; it now serves the same public read-only tools.
     if(path!=='/public/mcp'&&path!=='/mcp')return env.ASSETS.fetch(request);
+    return serveMcp(request,env);
+  }
+};
+
+// The read-only MCP itself. /public/mcp and /mcp call it directly; /mcp/oauth calls it only after a valid
+// access token, with the same tools, limits and pause switch. extraOrigins widens the browser origin list for that path only.
+export async function serveMcp(request:Request,env:Env,extraOrigins:string[]=[]):Promise<Response>{
+    const url=new URL(request.url),origin=request.headers.get('origin');
+    const allowed=[...defaultOrigins,url.origin,...(env.MCP_ALLOWED_ORIGINS||'').split(',').filter(Boolean),...extraOrigins];
     // Off switch: MCP_PAUSED in wrangler.jsonc (see DEPLOY.md). The page and sign-ups keep working; AI tools get a clear message.
     // Error bodies carry a reason and retry time an assistant can act on, matching the Retry-After header.
     if(env.MCP_PAUSED==='true')return json(503,{error:'The ExhibitView MCP is paused for now. Questions: growth@exhibitview.net',reason:'paused',retry_after:86400},{'retry-after':'86400'});
@@ -72,5 +83,4 @@ export default {
     }catch{
       console.error('MCP request failed');return json(500,{error:'MCP request failed'},cors);
     }
-  }
-};
+}
