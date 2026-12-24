@@ -44,6 +44,12 @@ claude mcp add --transport http exhibitview https://mcp.exhibitview.net/public/m
 url = "https://mcp.exhibitview.net/public/mcp"
 ```
 
+## Try it on Glama
+
+[![ExhibitView Legaltech Intelligence MCP server](https://glama.ai/mcp/servers/exhibitview-net/legaltech-intelligence/badges/score.svg)](https://glama.ai/mcp/servers/exhibitview-net/legaltech-intelligence)
+
+On the [Glama listing](https://glama.ai/mcp/servers/exhibitview-net/legaltech-intelligence) you can browse the server's tools, check its quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before adding it to your own assistant.
+
 ## Tools
 
 | Tool | What it does |
