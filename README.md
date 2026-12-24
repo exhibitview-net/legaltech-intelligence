@@ -6,7 +6,8 @@ A free, hosted MCP server that lets AI assistants answer questions about legalte
 - **Sign-in:** none. No account, API key or token.
 - **Access:** read-only, free. Usage limits apply.
 - **Setup guides:** https://mcp.exhibitview.net/
-- **Usage and privacy notice:** https://mcp.exhibitview.net/usage
+- **Privacy policy:** https://exhibitview.net/privacy-policy/ (usage and privacy notice for this server: https://mcp.exhibitview.net/usage)
+- **Support:** growth@exhibitview.net
 
 ## What it covers
 
@@ -36,6 +37,10 @@ claude mcp add --transport http exhibitview https://mcp.exhibitview.net/public/m
   }
 }
 ```
+
+**Kiro:** one click.
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=exhibitview&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.exhibitview.net%2Fpublic%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
 
 **Codex CLI** (`~/.codex/config.toml`):
 
