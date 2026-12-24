@@ -6,6 +6,18 @@
   },
   "entries": [
     {
+      "identifier": "urn:air:exhibitview.net:legaltech-intelligence:mcp",
+      "displayName": "ExhibitView Legaltech Intelligence MCP server",
+      "type": "application/mcp-server-card+json",
+      "url": "https://mcp.exhibitview.net/public/mcp/server-card",
+      "representativeQueries": [
+        "Which legaltech deals were announced between 11 and 22 December 2026?",
+        "What funding rounds and acquisitions did Harvey make in 2026?",
+        "Which legal tech conferences take place in the United States in Q1 2027?",
+        "How much disclosed legaltech funding was raised each month in 2026, by currency?"
+      ]
+    },
+    {
       "identifier": "urn:air:exhibitview.net:exhibitview:agent-card",
       "displayName": "ExhibitView agent card (A2A)",
       "type": "application/json",
