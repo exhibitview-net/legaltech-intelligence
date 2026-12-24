@@ -5,6 +5,15 @@
   "title": "ExhibitView Legaltech Intelligence",
   "description": "Read-only research on legaltech funding, acquisitions and upcoming legal tech events.",
   "websiteUrl": "https://mcp.exhibitview.net/",
+  "icons": [
+    {
+      "src": "https://mcp.exhibitview.net/assets/exhibitview-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
