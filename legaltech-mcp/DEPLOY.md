@@ -46,6 +46,18 @@ The expected answers (December deals, Harvey's acquisitions, Legalweek dates and
 
 `"MCP_PAUSED": "true"` in `wrangler.jsonc` makes `/public/mcp` and `/mcp` return 503 with a short message; the page and sign-ups keep working. Set it to `"false"` and deploy to turn the MCP back on, then check `/health` says `ok`.
 
+## ChatGPT app directory domain check
+
+Why: OpenAI's plugin directory checks that the publisher controls the MCP host before it scans the tools. It shows a token in the dashboard and fetches `https://mcp.exhibitview.net/.well-known/openai-apps-challenge`, expecting exactly that token as plain text.
+
+1. Copy the token from the dashboard.
+2. `npx wrangler secret put OPENAI_APPS_CHALLENGE` and paste it. A secret takes effect without a code change, once this route is deployed.
+3. Check: `curl https://mcp.exhibitview.net/.well-known/openai-apps-challenge` prints only the token. Without the secret the path returns 404.
+
+## Analytics
+
+Armature records the tool name, timing and success or failure of each call. Tool schemas carry no `telemetry` field, so assistants are never asked to summarise the user's request. Query arguments and returned research are removed before anything is sent.
+
 ## Limits
 
 A per-IP rate limit runs at the edge on the sign-up path only (20 requests per 10 seconds). In the Worker, two rate-limit bindings allow 600 MCP requests and 5 sign-ups per minute per IP, plus an in-memory per-isolate limit of 600 per minute. MCP limits are generous on purpose: Claude.ai and ChatGPT users share platform IP addresses, and one question can take 10 or more calls. A 429 response gives a real Retry-After time.

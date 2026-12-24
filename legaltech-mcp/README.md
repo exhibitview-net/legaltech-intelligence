@@ -147,7 +147,7 @@ To refresh the supplied collection, add research to `../Events (2026-27)/`, run 
 
 ## Armature usage analytics
 
-Armature's official `@armature-tech/mcp-analytics/v2` adapter wraps all seven tools. The shared recorder awaits delivery for Vercel, advertises optional generalized task-purpose telemetry, and records tool timing and success/failure. Query arguments and returned research are removed from event previews; detailed error strings and request metadata are omitted. Built-in secret redaction remains enabled. The additional feedback tool is disabled, preserving the seven-tool interface. Analytics delivery failures do not block MCP queries.
+Armature's official `@armature-tech/mcp-analytics/v2` adapter wraps all seven tools. The shared recorder awaits delivery for Vercel, records the tool name, timing and success/failure. Since December 2026 tool schemas carry no telemetry field, so assistants are not asked to describe the user's request; a telemetry argument sent by an older client is stripped and ignored. Query arguments and returned research are removed from event previews; detailed error strings and request metadata are omitted. Built-in secret redaction remains enabled. The additional feedback tool is disabled, preserving the seven-tool interface. Analytics delivery failures do not block MCP queries.
 
 Configure the server-only `ANALYTICS_INGEST_API_KEY` and `ANALYTICS_INGEST_URL` from the Armature dashboard. The private handoff file is `private/armature.env` (ignored by Git and excluded from deployment uploads). The US ingestion URL is `https://app.armature.tech/api/mcp-analytics/ingest`; EU uses `https://eu.armature.tech/api/mcp-analytics/ingest`. Preserve the dashboard's region. The SDK remains inactive without its ingestion key.
 
