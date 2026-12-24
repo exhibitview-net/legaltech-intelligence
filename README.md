@@ -13,7 +13,7 @@ A free, hosted MCP server that lets AI assistants answer questions about legalte
 - **Deals:** 223 legaltech funding rounds, acquisitions and related deals announced from 1 January to 22 December 2026 (dataset 2026-12-22.5). 181 are reviewed; the rest are labeled pending.
 - **Events:** 113 legal and legaltech conferences from October 2026 to December 2027 (events-2026-12-22.4), with organizer links and notes on which dates are confirmed.
 
-The research is updated every two weeks. Every result shows the dataset version and a line on how to cite it. It is a research collection, not a complete census of every legaltech deal.
+The research is updated every two weeks, so 2027 deals are added as they are announced. Every result shows the dataset version and a line on how to cite it. It is a research collection, not a complete census of every legaltech deal.
 
 ## Connect
 
@@ -56,7 +56,7 @@ url = "https://mcp.exhibitview.net/public/mcp"
 | `search_events` | Find upcoming legal and legaltech conferences by date, place, topic or format. |
 | `get_event` | Get one event with organizer links, dates and how sure the research is of them. |
 
-**Prompts:** `legaltech_deal_brief` (a sourced brief on one company or one month) and `event_shortlist` (events for a role and date range).
+**Prompts:** `legaltech_deal_brief` (one company or one month), `market_roundup` (a month, quarter or year), `acquirer_activity` (what one buyer bought), `category_landscape` (one segment, such as contracts) and `event_shortlist` (events for a role and date range).
 
 **Resources:** `exhibitview://reference` lists valid filter values with live counts, plus methodology and the monthly research reports.
 
