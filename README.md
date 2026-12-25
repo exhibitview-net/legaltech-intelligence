@@ -1,5 +1,7 @@
 # ExhibitView Legaltech Intelligence
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-exhibitview-net-legaltech-intelligence-c2dd7eb2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-exhibitview-net-legaltech-intelligence-c2dd7eb2)
+
 A free, hosted MCP server that lets AI assistants answer questions about legaltech funding, acquisitions and legal conferences from a researched dataset, with a source link on every record.
 
 - **Server URL:** `https://mcp.exhibitview.net/public/mcp` (Streamable HTTP)

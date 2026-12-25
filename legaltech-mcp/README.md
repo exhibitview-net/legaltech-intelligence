@@ -1,5 +1,7 @@
 # ExhibitView Legaltech Deals MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-exhibitview-net-legaltech-intelligence-c2dd7eb2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-exhibitview-net-legaltech-intelligence-c2dd7eb2)
+
 A read-only MCP for the January–September 2026 legaltech funding and M&A collection. The canonical dataset contains 135 records: 94 reviewed report-derived records and 41 pending candidates. “Reviewed” refers to selected checks documented in the monthly reports, not fresh verification of every field.
 
 ## Query tools
