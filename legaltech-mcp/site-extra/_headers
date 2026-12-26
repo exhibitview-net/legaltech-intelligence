@@ -41,3 +41,15 @@
   Content-Type: application/mcp-server-card+json
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600
+
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/usage.md
+  Content-Type: text/markdown; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/terms.md
+  Content-Type: text/markdown; charset=utf-8
+  Access-Control-Allow-Origin: *

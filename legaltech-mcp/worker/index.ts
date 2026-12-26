@@ -10,6 +10,7 @@ import eventsJson from '../data/events.json';
 import reportsJson from '../data/extracted-reports.json';
 import {handleSubscribe,type SubscribeEnv} from './subscribe.ts';
 import {isOAuthPath,handleOAuth,type OAuthEnv} from './oauth.ts';
+import {isDocsPage,serveDocsPage} from './markdown.ts';
 
 const data=datasetSchema.parse(transactionsJson);
 const {transactions,...metadata}=data;
@@ -36,6 +37,8 @@ export default {
     // Optional OAuth sign-in (worker/oauth.ts): /mcp/oauth, /oauth/* and the OAuth discovery documents.
     // Without the OAUTH_KV binding these paths fall through to the static site (404), so nothing changes.
     if(isOAuthPath(path))return env.OAUTH_KV?handleOAuth(request,env,ctx,serveMcp):env.ASSETS.fetch(request);
+    // Docs pages: markdown for `Accept: text/markdown` (AI agents), the HTML for everyone else (worker/markdown.ts).
+    if(isDocsPage(path))return serveDocsPage(request,path,env.ASSETS);
     // /mcp was the old token endpoint; it now serves the same public read-only tools.
     if(path!=='/public/mcp'&&path!=='/mcp')return env.ASSETS.fetch(request);
     return serveMcp(request,env);
