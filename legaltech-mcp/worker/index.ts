@@ -20,10 +20,24 @@ const store:Store={metadata,all:()=>sorted.map(t=>structuredClone(t)),get:(id:st
 const events=parseEvents(eventsJson);
 const reports=reportsJson as Report[];
 
-export type Env=SubscribeEnv&OAuthEnv&{ASSETS:{fetch:(r:Request)=>Promise<Response>};MCP_ALLOWED_ORIGINS?:string;PUBLIC_RATE_LIMIT?:string;MCP_PAUSED?:string;OPENAI_APPS_CHALLENGE?:string;MCP_LIMITER?:{limit:(o:{key:string})=>Promise<{success:boolean}>}};
+export type Env=SubscribeEnv&OAuthEnv&{ASSETS:{fetch:(r:Request)=>Promise<Response>};MCP_ALLOWED_ORIGINS?:string;PUBLIC_RATE_LIMIT?:string;MCP_PAUSED?:string;OPENAI_APPS_CHALLENGE?:string;MUSE_CHALLENGE?:string;MCP_LIMITER?:{limit:(o:{key:string})=>Promise<{success:boolean}>}};
 const defaultOrigins=['https://chatgpt.com','https://platform.openai.com','https://claude.ai','https://vscode.dev','https://github.dev'];
 const rates=new Map<string,{time:number,count:number}>();
 const json=(status:number,body:unknown,headers:Record<string,string>={})=>new Response(JSON.stringify(body),{status,headers:{'content-type':'application/json','cache-control':'no-store',...headers}});
+const notFound=()=>new Response('Not found',{status:404,headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store'}});
+
+// MUSE_CHALLENGE holds one or more tokens separated by commas or spaces, each either the bare token or the full
+// `muse-challenge=<token>` line the Muse portal shows as the file contents. Listing two covers a renewal overlap.
+// Why a list and not an echo: answering any token would let anyone claim this host in Muse's portal.
+const MUSE_PREFIX='/.well-known/muse-challenge/';
+const MUSE_TOKEN=/^[A-Za-z0-9._~-]{8,200}$/;
+export function museChallenge(token:string,method:string,secret:string|undefined):Response{
+  if(method!=='GET'&&method!=='HEAD')return notFound();
+  const tokens=(secret||'').split(/[\s,]+/).map(t=>t.replace(/^muse-challenge=/,'')).filter(t=>MUSE_TOKEN.test(t));
+  if(!MUSE_TOKEN.test(token)||!tokens.includes(token))return notFound();
+  const body=`muse-challenge=${token}`;
+  return new Response(method==='HEAD'?null:body,{headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store'}});
+}
 
 export default {
   async fetch(request:Request,env:Env,ctx:{waitUntil:(p:Promise<unknown>)=>void}):Promise<Response>{
@@ -34,6 +48,10 @@ export default {
     // ChatGPT app directory domain check: OpenAI asks for its token as plain text at this path. Set the token with
     // `npx wrangler secret put OPENAI_APPS_CHALLENGE` (see DEPLOY.md); without it the path is a plain 404.
     if(path==='/.well-known/openai-apps-challenge'&&request.method==='GET')return env.OPENAI_APPS_CHALLENGE?new Response(env.OPENAI_APPS_CHALLENGE.trim(),{headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store'}}):new Response('Not found',{status:404,headers:{'content-type':'text/plain; charset=utf-8'}});
+    // Muse connector platform ownership check: Muse fetches /.well-known/muse-challenge/<token> and expects HTTP 200 with
+    // exactly `muse-challenge=<token>` as plain text, no redirect or sign-in. Muse's tokens expire within days, so set the
+    // current one with `npx wrangler secret put MUSE_CHALLENGE` (see DEPLOY.md). Only listed tokens answer; any other token is a 404.
+    if(path.startsWith(MUSE_PREFIX))return museChallenge(path.slice(MUSE_PREFIX.length),request.method,env.MUSE_CHALLENGE);
     // Optional OAuth sign-in (worker/oauth.ts): /mcp/oauth, /oauth/* and the OAuth discovery documents.
     // Without the OAUTH_KV binding these paths fall through to the static site (404), so nothing changes.
     if(isOAuthPath(path))return env.OAUTH_KV?handleOAuth(request,env,ctx,serveMcp):env.ASSETS.fetch(request);

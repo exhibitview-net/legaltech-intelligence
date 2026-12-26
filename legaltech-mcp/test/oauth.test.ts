@@ -9,6 +9,8 @@ import {createHash,randomBytes} from 'node:crypto';
 register('./worker-hooks.mjs',import.meta.url);
 const workerPath=new URL('../worker/index.ts',import.meta.url).href;
 const worker=(await import(workerPath)).default as {fetch:(r:Request,env:any,ctx:any)=>Promise<Response>};
+const {MUSE_CALLBACKS,PERPLEXITY_CALLBACKS}=await import(new URL('../worker/oauth.ts',import.meta.url).href) as {MUSE_CALLBACKS:string[],PERPLEXITY_CALLBACKS:string[]};
+const {buildClientRecord}=await import(new URL('../scripts/oauth-client.mjs',import.meta.url).href) as {buildClientRecord:(o:{name:string,redirectUris:string[]})=>Promise<{clientId:string,clientSecret:string,key:string,value:string}>};
 
 const ORIGIN='https://mcp.exhibitview.net';
 const CALLBACK='https://www.perplexity.ai/rest/connections/oauth_callback';
@@ -231,6 +233,52 @@ test('/public/mcp and /mcp are unchanged: no auth, same answer with or without t
     assert.equal(res.status,200);
   }
   const health=await call(withOAuth,'/health');assert.equal((await health.json() as any).status,'ok');
+});
+test('Muse can register its callbacks; with an allowlist they must be listed',async()=>{
+  // Muse registers https://agent.meta.ai/api/hatch/oauth/callback through DCR; its portal sign-in test uses
+  // https://platform.muse.ai/oauth/credential-test/callback. Both pass with no allowlist set.
+  for(const cb of MUSE_CALLBACKS)assert.equal((await registerClient(makeEnv(),cb)).res.status,201,cb);
+  const env=makeEnv({OAUTH_REDIRECT_ALLOWLIST:[...PERPLEXITY_CALLBACKS,...MUSE_CALLBACKS].join(',')});
+  for(const cb of MUSE_CALLBACKS)assert.equal((await registerClient(env,cb)).res.status,201,cb);
+  // A browser call from Muse's web origins is accepted on /mcp/oauth; other origins still get 403.
+  const signed=makeEnv();const s=await signIn(signed);
+  for(const origin of ['https://muse.ai','https://agent.meta.ai']){
+    const res=await call(signed,'/mcp/oauth',{method:'POST',headers:{...mcpHeaders(s.tokens.access_token),origin},body:rpc('tools/list')});
+    assert.equal(res.status,200,origin);assert.equal(res.headers.get('access-control-allow-origin'),origin);
+  }
+  const other=await call(signed,'/mcp/oauth',{method:'POST',headers:{...mcpHeaders(s.tokens.access_token),origin:'https://evil.example'},body:rpc('tools/list')});
+  assert.equal(other.status,403);
+});
+test('Pre-registered confidential client (scripts/oauth-client.mjs): secret in the POST body or as Basic, wrong secret fails',async()=>{
+  const ZAPIER_CB='https://zapier.com/dashboard/auth/oauth/return/App123456CLIAPI/';
+  const env=makeEnv();
+  const {clientId,clientSecret,key,value}=await buildClientRecord({name:'Zapier',redirectUris:[ZAPIER_CB]});
+  await (env.OAUTH_KV as MemoryKV).put(key,value);
+  assert(!value.includes(clientSecret));
+  const consent=async()=>{
+    const q=new URLSearchParams({response_type:'code',client_id:clientId,redirect_uri:ZAPIER_CB,scope:'read',state:'zap'});
+    const res=await call(env,'/oauth/authorize?'+q);assert.equal(res.status,200,await res.clone().text());
+    const html=await res.text();assert.match(html,/Zapier/);
+    const handle=/name="handle" value="([^"]+)"/.exec(html)?.[1]??'';
+    const cookie=(res.headers.getSetCookie?.()??[]).map(c=>c.split(';')[0]).join('; ');
+    const ok=await call(env,'/oauth/authorize',{...form({handle,decision:'approve'}),headers:{'content-type':'application/x-www-form-urlencoded',cookie,origin:ORIGIN}});
+    const loc=new URL(ok.headers.get('location')!);assert.equal(loc.origin+loc.pathname,ZAPIER_CB);assert.equal(loc.searchParams.get('state'),'zap');
+    return loc.searchParams.get('code')!;
+  };
+  // Zapier's default: client_id and client_secret in the form body, no PKCE.
+  const wrong=await call(env,'/oauth/token',form({grant_type:'authorization_code',code:await consent(),redirect_uri:ZAPIER_CB,client_id:clientId,client_secret:'wrong'}));
+  assert.equal(wrong.status,401);
+  const post=await call(env,'/oauth/token',form({grant_type:'authorization_code',code:await consent(),redirect_uri:ZAPIER_CB,client_id:clientId,client_secret:clientSecret}));
+  assert.equal(post.status,200,await post.clone().text());
+  const tokens=await post.json() as any;assert.equal(tokens.expires_in,3600);assert(tokens.refresh_token);
+  assert.equal((await toolCount(env,'/mcp/oauth',tokens.access_token)).res.status,200);
+  const refreshed=await call(env,'/oauth/token',form({grant_type:'refresh_token',refresh_token:tokens.refresh_token,client_id:clientId,client_secret:clientSecret}));
+  assert.equal(refreshed.status,200);
+  const basic=await call(env,'/oauth/token',{...form({grant_type:'authorization_code',code:await consent(),redirect_uri:ZAPIER_CB}),headers:{'content-type':'application/x-www-form-urlencoded',authorization:'Basic '+Buffer.from(`${clientId}:${clientSecret}`).toString('base64')}});
+  assert.equal(basic.status,200,await basic.clone().text());
+  // Unlike dynamic registrations, the record has no expiry.
+  assert.equal((env.OAUTH_KV as MemoryKV).data.get(key)?.expires,undefined);
+  await assert.rejects(buildClientRecord({name:'x',redirectUris:['http://zapier.com/cb']}));
 });
 test('Without the OAUTH_KV binding the OAuth paths are off (404 from the static site)',async()=>{
   const env=makeEnv({OAUTH_KV:undefined});
