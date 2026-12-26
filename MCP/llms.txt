@@ -9,6 +9,9 @@ Authentication: NONE. No token, API key, account, sign-in or environment variabl
 ## Docs
 
 - [Connection page and setup guides](https://mcp.exhibitview.net/index.md): what the MCP does, step-by-step setup for Claude, Claude Code, ChatGPT, Codex CLI, Cursor and VS Code with GitHub Copilot, sample questions and FAQs.
+- [Setup guides](https://mcp.exhibitview.net/setup.md): every assistant on one page (Claude, Claude Code, ChatGPT, Codex CLI, Cursor, VS Code with GitHub Copilot, Copilot CLI, Kiro and other clients), and when to use the public URL or the sign-in (OAuth) URL https://mcp.exhibitview.net/mcp/oauth.
+- [Tools reference](https://mcp.exhibitview.net/tools.md): all seven tools with their inputs, an example question and arguments, what comes back and a real trimmed result, plus how to call the server directly.
+- [Data coverage and sources](https://mcp.exhibitview.net/data.md): record counts, date ranges, how deals and events are researched and labelled, update schedule, known gaps, citation, license and how to report a correction.
 - [Usage and analytics](https://mcp.exhibitview.net/usage.md): coverage and sources, how to cite the research, usage limits, what is recorded (Armature tool metrics) and the optional sign-in.
 - [Terms of use](https://mcp.exhibitview.net/terms.md): what the service is, research not advice, data license, fair use, availability, liability and privacy.
 

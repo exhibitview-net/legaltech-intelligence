@@ -215,6 +215,8 @@ Copilot CLI uses the same [config file ↓](https://mcp.exhibitview.net/setup/co
 
 Once connected, your assistant can also match a company name to the right record, use five ready-made prompts (a deal brief, a market roundup, a buyer's acquisitions, a category landscape and an event shortlist) and read the list of valid categories and round labels.
 
+More docs: [all setup guides on one page](https://mcp.exhibitview.net/setup) (including Copilot CLI, Kiro and the sign-in URL), the [tools reference](https://mcp.exhibitview.net/tools) and [data coverage and sources](https://mcp.exhibitview.net/data).
+
 Start with a question
 
 ## What would you like to know?

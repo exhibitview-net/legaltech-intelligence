@@ -1,6 +1,6 @@
 // Markdown for AI agents on the docs pages. Agents such as Claude Code and Cursor ask for a page with
 // `Accept: text/markdown`; for those requests the Worker returns the page's markdown copy (index.md, usage.md,
-// terms.md, built from the HTML by scripts/build-markdown-pages.mjs) instead of the HTML. Browsers never ask for
+// terms.md, setup.md, tools.md, data.md, built from the HTML by scripts/build-markdown-pages.mjs) instead of the HTML. Browsers never ask for
 // markdown, so they get the HTML exactly as before. The .md files are also served directly as static assets.
 // These page paths must be listed in run_worker_first, or the static HTML is served without reaching this code.
 
@@ -10,7 +10,10 @@ type Assets={fetch:(r:Request)=>Promise<Response>};
 export const DOCS_PAGES:Record<string,string>={
   '/':'/index.md','/index.html':'/index.md',
   '/usage':'/usage.md','/usage.html':'/usage.md',
-  '/terms':'/terms.md','/terms.html':'/terms.md'
+  '/terms':'/terms.md','/terms.html':'/terms.md',
+  '/setup':'/setup.md','/setup.html':'/setup.md',
+  '/tools':'/tools.md','/tools.html':'/tools.md',
+  '/data':'/data.md','/data.html':'/data.md'
 };
 
 export const isDocsPage=(path:string)=>Object.hasOwn(DOCS_PAGES,path);

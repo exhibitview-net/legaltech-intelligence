@@ -50,11 +50,13 @@ test('llms.txt follows the llms.txt format and links every page as absolute .md 
 });
 
 test('no em or en dashes in the markdown copies or llms.txt',()=>{
-  for(const f of ['index.md','usage.md','terms.md','llms.txt'])assert.doesNotMatch(readFileSync(new URL(f,mcp),'utf8'),/[\u2013\u2014]/,f);
+  for(const [name] of pages.PAGES)for(const f of [name+'.md',name+'.html'])assert.doesNotMatch(readFileSync(new URL(f,mcp),'utf8'),/[\u2013\u2014]/,f);
+  assert.doesNotMatch(readFileSync(new URL('llms.txt',mcp),'utf8'),/[\u2013\u2014]/,'llms.txt');
 });
 
 test('Accept: text/markdown on a docs page returns the markdown copy',async()=>{
-  for(const [path,file] of [['/','index.md'],['/usage','usage.md'],['/terms','terms.md'],['/usage/','usage.md'],['/terms.html','terms.md']]){
+  for(const [path,file] of [['/','index.md'],['/usage','usage.md'],['/terms','terms.md'],['/usage/','usage.md'],['/terms.html','terms.md'],
+    ['/setup','setup.md'],['/setup.html','setup.md'],['/tools','tools.md'],['/tools.html','tools.md'],['/data','data.md'],['/data.html','data.md']]){
     const r=await get(path,{accept:'text/markdown'});
     assert.equal(r.status,200,path);
     assert.equal(r.headers.get('content-type'),'text/markdown; charset=utf-8',path);
@@ -86,4 +88,30 @@ test('markdown negotiation is limited to docs pages',async()=>{
   assert.deepEqual(seen,['/llms.txt']);
   const h=await get('/health',{accept:'text/markdown'});
   assert.match(h.headers.get('content-type')||'',/application\/json/);
+});
+
+test('every docs page is wired up: Worker map, site build, sitemap, run_worker_first and the shared docs nav',async()=>{
+  const {DOCS_PAGES}=await import(new URL('../worker/markdown.ts',import.meta.url).href) as {DOCS_PAGES:Record<string,string>};
+  const build=readFileSync(new URL('../scripts/build-worker-site.mjs',import.meta.url),'utf8');
+  const sitemap=readFileSync(new URL('sitemap.xml',mcp),'utf8');
+  const wrangler=readFileSync(new URL('../wrangler.example.jsonc',import.meta.url),'utf8');
+  for(const [name,path] of pages.PAGES){
+    for(const p of path==='/'?['/','/index.html']:[path,path+'.html']){
+      assert.equal(DOCS_PAGES[p],`/${name}.md`,'DOCS_PAGES '+p);
+      assert.ok(wrangler.includes(`"${p}"`),'wrangler.example.jsonc run_worker_first lists '+p);
+    }
+    for(const f of [name+'.html',name+'.md'])assert.ok(build.includes(`'${f}'`),'build-worker-site.mjs copies '+f);
+    assert.ok(sitemap.includes(`<loc>${ORIGIN}${path}</loc>`),'sitemap.xml lists '+path);
+    if(name!=='index')assert.match(readFileSync(new URL(name+'.html',mcp),'utf8'),/class="docs-nav"[^>]*>.*href="\/setup".*href="\/tools".*href="\/data"/,name+'.html has the docs nav');
+  }
+  const home=readFileSync(new URL('index.html',mcp),'utf8');
+  for(const p of ['/setup','/tools','/data'])assert.ok(home.includes(`href="${p}"`),'home page links '+p);
+});
+
+test('the new docs pages keep their code examples as fenced blocks in markdown',()=>{
+  const tools=readFileSync(new URL('tools.md',mcp),'utf8'),setup=readFileSync(new URL('setup.md',mcp),'utf8');
+  for(const name of ['search_transactions','resolve_company','get_transaction','get_company_history','summarize_activity','search_events','get_event'])assert.match(tools,new RegExp('^## '+name+'$','m'),'tools.md covers '+name);
+  assert.match(tools,/```json\n\{\n  "dataset_version": "2026-12-22\.6",\n/);
+  assert.match(setup,/```text\nclaude mcp add --transport http exhibitview https:\/\/mcp\.exhibitview\.net\/public\/mcp\n```/);
+  assert.match(setup,/https:\/\/mcp\.exhibitview\.net\/mcp\/oauth/);
 });

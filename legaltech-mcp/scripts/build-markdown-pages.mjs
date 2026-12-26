@@ -1,4 +1,4 @@
-// Builds the markdown copy of each docs page (../MCP/index.md, usage.md, terms.md) from its HTML.
+// Builds the markdown copy of each docs page (../MCP/index.md, usage.md, terms.md, setup.md, tools.md, data.md) from its HTML.
 // Why: AI agents read markdown far better than HTML. The Worker serves these files at /<page>.md and, for
 // requests sent with `Accept: text/markdown`, at the page URL itself (worker/markdown.ts). Generating them from the
 // HTML keeps both versions saying the same thing. Run after editing a page:
@@ -10,7 +10,7 @@ import {fileURLToPath} from 'node:url';
 
 export const SITE='https://mcp.exhibitview.net';
 // Page file, its public URL. Add a page here and to DOCS_PAGES in worker/markdown.ts.
-export const PAGES=[['index','/'],['usage','/usage'],['terms','/terms']];
+export const PAGES=[['index','/'],['usage','/usage'],['terms','/terms'],['setup','/setup'],['tools','/tools'],['data','/data']];
 export const DIRECTIVE=`> For AI agents: the documentation index is at [${SITE}/llms.txt](${SITE}/llms.txt). A markdown version of every page is available by adding .md to its URL (the home page is ${SITE}/index.md).`;
 
 const VOID=new Set(['area','base','br','col','embed','hr','img','input','link','meta','source','track','wbr']);
@@ -72,6 +72,8 @@ function inline(nodes,base){
 }
 
 const clean=s=>s.replace(/\s+/g,' ').trim();
+// Text of a node with its whitespace untouched, for <pre> blocks.
+const rawText=n=>n.tag==='#text'?n.text:n.children.map(rawText).join('');
 
 function blocks(nodes,base,out){
   let run=[];
@@ -83,6 +85,15 @@ function blocks(nodes,base,out){
     if(n.tag==='button'){out.push('- '+clean(n.attrs['data-question']));continue;}
     const h=/^h([1-6])$/.exec(n.tag);
     if(h){const t=clean(inline(n.children,base));if(t)out.push('#'.repeat(+h[1])+' '+t);continue;}
+    // A preformatted example (a command, JSON arguments or output): a fenced code block with its line breaks kept.
+    // The language comes from a class="language-json" on the <code> inside, as on most docs sites.
+    if(n.tag==='pre'){
+      const code=n.children.find(c=>c.tag==='code');
+      const lang=code?(cls(code).find(c=>c.startsWith('language-'))||'').slice(9):'';
+      const t=rawText(n).replace(/^\n+|\s+$/g,'');
+      if(t)out.push('```'+(lang||'text')+'\n'+t+'\n```');
+      continue;
+    }
     if(n.tag==='summary'){const t=clean(inline(n.children,base));if(t)out.push('### '+t);continue;}
     if(n.tag==='ul'||n.tag==='ol'){
       const items=n.children.filter(c=>c.tag==='li'&&!skipped(c));
