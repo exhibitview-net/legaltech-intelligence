@@ -11,6 +11,8 @@ import reportsJson from '../data/extracted-reports.json';
 import {handleSubscribe,type SubscribeEnv} from './subscribe.ts';
 import {isOAuthPath,handleOAuth,type OAuthEnv} from './oauth.ts';
 import {isDocsPage,serveDocsPage} from './markdown.ts';
+import {retryAfter,type LimitEnv} from './limits.ts';
+import {isRestPath,serveRest} from './rest.ts';
 
 const data=datasetSchema.parse(transactionsJson);
 const {transactions,...metadata}=data;
@@ -20,7 +22,7 @@ const store:Store={metadata,all:()=>sorted.map(t=>structuredClone(t)),get:(id:st
 const events=parseEvents(eventsJson);
 const reports=reportsJson as Report[];
 
-export type Env=SubscribeEnv&OAuthEnv&{ASSETS:{fetch:(r:Request)=>Promise<Response>};MCP_ALLOWED_ORIGINS?:string;PUBLIC_RATE_LIMIT?:string;MCP_PAUSED?:string;OPENAI_APPS_CHALLENGE?:string;MUSE_CHALLENGE?:string;MCP_LIMITER?:{limit:(o:{key:string})=>Promise<{success:boolean}>}};
+export type Env=SubscribeEnv&OAuthEnv&LimitEnv&{ASSETS:{fetch:(r:Request)=>Promise<Response>};MCP_ALLOWED_ORIGINS?:string;MCP_PAUSED?:string;OPENAI_APPS_CHALLENGE?:string;MUSE_CHALLENGE?:string};
 // https://mcp.exhibitview.net: the Legaltech deals app (/app, also installed as a PWA) calls /public/mcp from the
 // site's own origin. url.origin below already covers it on that host; listing it keeps it allowed when the Worker
 // sees another host name (workers.dev, a route on a second zone).
@@ -31,7 +33,6 @@ const defaultOrigins=['https://chatgpt.com','https://platform.openai.com','https
 // so allowing them exposes nothing beyond the public data. Token paths (/mcp/oauth) keep the plain origin list.
 const extensionOrigin=/^(chrome-extension:\/\/[a-p]{32}|moz-extension:\/\/[0-9a-f-]{36}|safari-web-extension:\/\/[0-9a-f-]{36})$/i;
 const publicPaths=new Set(['/public/mcp','/mcp']);
-const rates=new Map<string,{time:number,count:number}>();
 const json=(status:number,body:unknown,headers:Record<string,string>={})=>new Response(JSON.stringify(body),{status,headers:{'content-type':'application/json','cache-control':'no-store',...headers}});
 const notFound=()=>new Response('Not found',{status:404,headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store'}});
 
@@ -64,6 +65,9 @@ export default {
     // Optional OAuth sign-in (worker/oauth.ts): /mcp/oauth, /oauth/* and the OAuth discovery documents.
     // Without the OAUTH_KV binding these paths fall through to the static site (404), so nothing changes.
     if(isOAuthPath(path))return env.OAUTH_KV?handleOAuth(request,env,ctx,serveMcp):env.ASSETS.fetch(request);
+    // Plain REST API (worker/rest.ts): the same read-only data as GET requests with JSON answers, for tools that can't
+    // speak MCP, such as Power Platform connectors. Same limits and pause switch as the MCP, no CORS.
+    if(isRestPath(path))return serveRest(request,path,env,{store,events});
     // Docs pages: markdown for `Accept: text/markdown` (AI agents), the HTML for everyone else (worker/markdown.ts).
     if(isDocsPage(path))return serveDocsPage(request,path,env.ASSETS);
     // /mcp was the old token endpoint; it now serves the same public read-only tools.
@@ -85,16 +89,9 @@ export async function serveMcp(request:Request,env:Env,extraOrigins:string[]=[])
     const cors:Record<string,string>=origin?{'access-control-allow-origin':origin,vary:'Origin','access-control-expose-headers':'Mcp-Session-Id, Retry-After'}:{};
     if(request.method==='OPTIONS')return new Response(null,{status:204,headers:{...cors,'access-control-allow-methods':'POST, GET, DELETE, OPTIONS','access-control-allow-headers':'Content-Type, Accept, Authorization, MCP-Protocol-Version, Mcp-Session-Id, Last-Event-ID','access-control-max-age':'600'}});
     if(!['POST','GET','DELETE'].includes(request.method))return json(405,{error:'Method not allowed'},{allow:'POST, GET, DELETE',...cors});
-    // Limits are per IP and generous on purpose: Claude.ai and ChatGPT users reach us from shared platform addresses,
-    // and one question can take 10+ calls. The data is static, so the limit only stops runaway loops, not normal use.
-    // Per-isolate limit: not global, but stops a single noisy caller.
-    const ip=request.headers.get('cf-connecting-ip')||'unknown',now=Date.now();
-    for(const [k,v] of rates)if(now-v.time>60000)rates.delete(k);
-    const rate=rates.get(ip)||{time:now,count:0};rate.count++;rates.set(ip,rate);
-    const limited=(retry:number)=>json(429,{error:`Rate limit exceeded. Retry in ${retry} seconds.`,reason:'rate_limited',retry_after:retry},{'retry-after':String(retry),...cors});
-    if(rate.count>Number(env.PUBLIC_RATE_LIMIT||600))return limited(Math.max(1,Math.ceil((rate.time+60000-now)/1000)));
-    // Rate Limiting binding (free): shared across isolates in a Cloudflare location, so a caller can't dodge it by hitting new isolates.
-    if(env.MCP_LIMITER&&!(await env.MCP_LIMITER.limit({key:ip})).success)return limited(60);
+    // Per-IP limits (worker/limits.ts), one budget shared with the REST API.
+    const retry=await retryAfter(request,env);
+    if(retry!==null)return json(429,{error:`Rate limit exceeded. Retry in ${retry} seconds.`,reason:'rate_limited',retry_after:retry},{'retry-after':String(retry),...cors});
     const tooLarge=()=>json(413,{error:'Request too large. The limit is 64 KB per request.',reason:'too_large'},cors);
     if(Number(request.headers.get('content-length')||0)>65536)return tooLarge();
     let body:unknown;
