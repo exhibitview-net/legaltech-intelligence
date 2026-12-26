@@ -288,6 +288,21 @@
   -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"resolve_company","arguments":{"name":"harvey.ai"}}}'</code></pre>
 <p>The result comes back as JSON text in <code>content</code> and as <code>structuredContent</code>. Requests are rate limited: on HTTP 429, wait for the time in Retry-After before trying again. See <a href="/usage">usage and analytics</a>.</p>
 
+<h2 id="rest-api">REST API</h2>
+<p>The same data is also available as plain read-only JSON at <code>https://mcp.exhibitview.net/api/v1/</code>, for spreadsheets, scripts and low-code tools that can't speak MCP. No sign-in or API key, GET only, HTTPS only, no CORS headers (call it from a server or tool, not from browser code). Each endpoint matches one tool above and takes the same filters as query parameters:</p>
+<ul>
+<li><code>GET /api/v1/deals</code>: search deals (<code>query</code>, <code>company</code>, <code>buyer</code>, <code>investor</code>, <code>type</code>, <code>category</code>, <code>round</code>, <code>start_date</code>, <code>end_date</code>, <code>limit</code>, <code>offset</code>), like search_transactions</li>
+<li><code>GET /api/v1/deals/{id}</code>: one deal with sources, like get_transaction</li>
+<li><code>GET /api/v1/summary</code>: totals by type, month and currency, like summarize_activity</li>
+<li><code>GET /api/v1/companies/resolve?name=</code>: match a company name or domain, like resolve_company</li>
+<li><code>GET /api/v1/companies/history?company=</code>: a company's rounds and acquisitions, like get_company_history</li>
+<li><code>GET /api/v1/events</code>: search legal conferences (<code>query</code>, <code>country</code>, <code>city</code>, <code>year</code>, <code>start_date</code>, <code>end_date</code>, <code>limit</code>), like search_events</li>
+<li><code>GET /api/v1/events/{id}</code>: one event, like get_event</li>
+<li><code>GET /events.ics</code>: every upcoming conference as a calendar feed you can subscribe to</li>
+</ul>
+<pre><code>curl -s 'https://mcp.exhibitview.net/api/v1/deals?company=Harvey&amp;limit=5'</code></pre>
+<p>Every answer includes a <code>how_to_cite</code> line. The data is CC BY 4.0, and the same rate limits apply as for the MCP server.</p>
+
 <h2 id="help">Questions or help</h2>
 <p>For what the data covers and how it is sourced, see <a href="/data">data coverage and sources</a>. Email <a href="mailto:growth@exhibitview.net">growth@exhibitview.net</a> with questions or to report a problem with a tool.</p>
 </article><nav class="docs-nav" aria-label="Documentation"><span>Docs:</span><a href="/">Home</a><a href="/setup">Setup guides</a><a href="/tools">Tools reference</a><a href="/data">Data and sources</a><a href="/usage">Usage and analytics</a><a href="/terms">Terms of use</a></nav></main></html>

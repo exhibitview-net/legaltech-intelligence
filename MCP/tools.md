@@ -383,6 +383,25 @@ curl -s -X POST https://mcp.exhibitview.net/public/mcp \
 
 The result comes back as JSON text in `content` and as `structuredContent`. Requests are rate limited: on HTTP 429, wait for the time in Retry-After before trying again. See [usage and analytics](https://mcp.exhibitview.net/usage).
 
+## REST API
+
+The same data is also available as plain read-only JSON at `https://mcp.exhibitview.net/api/v1/`, for spreadsheets, scripts and low-code tools that can't speak MCP. No sign-in or API key, GET only, HTTPS only, no CORS headers (call it from a server or tool, not from browser code). Each endpoint matches one tool above and takes the same filters as query parameters:
+
+- `GET /api/v1/deals`: search deals (`query`, `company`, `buyer`, `investor`, `type`, `category`, `round`, `start_date`, `end_date`, `limit`, `offset`), like search_transactions
+- `GET /api/v1/deals/{id}`: one deal with sources, like get_transaction
+- `GET /api/v1/summary`: totals by type, month and currency, like summarize_activity
+- `GET /api/v1/companies/resolve?name=`: match a company name or domain, like resolve_company
+- `GET /api/v1/companies/history?company=`: a company's rounds and acquisitions, like get_company_history
+- `GET /api/v1/events`: search legal conferences (`query`, `country`, `city`, `year`, `start_date`, `end_date`, `limit`), like search_events
+- `GET /api/v1/events/{id}`: one event, like get_event
+- `GET /events.ics`: every upcoming conference as a calendar feed you can subscribe to
+
+```text
+curl -s 'https://mcp.exhibitview.net/api/v1/deals?company=Harvey&limit=5'
+```
+
+Every answer includes a `how_to_cite` line. The data is CC BY 4.0, and the same rate limits apply as for the MCP server.
+
 ## Questions or help
 
 For what the data covers and how it is sourced, see [data coverage and sources](https://mcp.exhibitview.net/data). Email [growth@exhibitview.net](mailto:growth@exhibitview.net) with questions or to report a problem with a tool.

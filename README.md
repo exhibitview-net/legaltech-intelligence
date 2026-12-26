@@ -8,6 +8,8 @@ A free, hosted MCP server that lets AI assistants answer questions about legalte
 - **Docs:** [setup guides](https://mcp.exhibitview.net/setup), [tools reference](https://mcp.exhibitview.net/tools), [data coverage and sources](https://mcp.exhibitview.net/data). Every page has a markdown copy (add `.md`) and is listed in [llms.txt](https://mcp.exhibitview.net/llms.txt).
 - **Web app:** search deals, events and company histories in the browser at https://mcp.exhibitview.net/app (installable).
 - **REST API:** read-only JSON at `https://mcp.exhibitview.net/api/v1/` (`deals`, `deals/{id}`, `summary`, `companies/resolve`, `companies/history`, `events`, `events/{id}`), same data and limits as the MCP server.
+- **Conference calendar:** subscribe at `webcal://mcp.exhibitview.net/events.ics` (or add `https://mcp.exhibitview.net/events.ics` by URL in Google Calendar). Every upcoming dated conference, with organizer links, updated with the research.
+- **Dataset downloads:** CSV and JSON files of the reviewed deals and dated events in [`datasets/`](datasets/README.md), with metadata for Zenodo, Kaggle and Hugging Face.
 - **Privacy policy:** https://exhibitview.net/privacy-policy/ (usage and privacy notice for this server: https://mcp.exhibitview.net/usage)
 - **Support:** growth@exhibitview.net
 
@@ -111,9 +113,17 @@ On the [Glama listing](https://glama.ai/mcp/servers/exhibitview-net/legaltech-in
 
 ExhibitView legaltech deals dataset, version 2026-12-22.6, https://mcp.exhibitview.net
 
+GitHub's "Cite this repository" button reads [`CITATION.cff`](CITATION.cff).
+
 ## Run it yourself
 
 In `legaltech-mcp/`, with Node.js 22: `npm ci`, `npm test`, then `npm start` (stdio) or `npm run serve` (local HTTP). Deploying, data updates and the automated live check are described in `legaltech-mcp/DEPLOY.md`.
+
+Deploy notes:
+
+- After a data update, run `npm run export:datasets` and commit the files it writes (`datasets/`, `.zenodo.json`, `CITATION.cff`). `npm test` fails while they are out of date.
+- Paths the Worker answers itself must be listed in `assets.run_worker_first` in `wrangler.jsonc`, as in `wrangler.example.jsonc`. That includes `/events.ics` (calendar feed) and `/.well-known/atproto-did` (Bluesky handle).
+- `BLUESKY_DID` (secret, optional): the DID of the Bluesky account that uses `@mcp.exhibitview.net` as its handle. Set it with `npx wrangler secret put BLUESKY_DID` and paste the `did:plc:...` value from Bluesky's handle settings. Unset, `/.well-known/atproto-did` returns 404.
 
 ## Contact
 

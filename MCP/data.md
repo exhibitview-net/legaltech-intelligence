@@ -25,6 +25,15 @@ Coverage is for deals announced in 2026. A few earlier records appear only as co
 - 44 recurring leads (events that happen regularly but have no confirmed next edition) are kept apart and are not shown as scheduled events.
 - Past events, courses and academic conference tracks are left out of upcoming results.
 
+### Subscribe to the calendar
+
+Every upcoming dated conference is also published as a calendar feed. Subscribe once and new and changed events appear in your calendar after each research update, each with a link to the organizer.
+
+- [Subscribe to the calendar](webcal://mcp.exhibitview.net/events.ics) (opens Apple Calendar, Outlook and other calendar apps)
+- Calendar URL for Google Calendar (Other calendars, then From URL) or any app that asks for a link: [https://mcp.exhibitview.net/events.ics](https://mcp.exhibitview.net/events.ics)
+
+Events with dates still pending are left out until their dates are known. As with the rest of the events research, confirm details with the organizer before booking.
+
 ## How records are researched
 
 ### Deals

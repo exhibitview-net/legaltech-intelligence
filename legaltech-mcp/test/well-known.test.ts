@@ -1,5 +1,6 @@
-// Directory ownership checks served by the Worker: OpenAI's /.well-known/openai-apps-challenge and Muse's
-// /.well-known/muse-challenge/<token>. Each answers only with the configured secret and is a 404 otherwise.
+// Ownership checks served by the Worker: OpenAI's /.well-known/openai-apps-challenge, Muse's
+// /.well-known/muse-challenge/<token> and Bluesky's /.well-known/atproto-did (domain handle).
+// Each answers only with the configured secret and is a 404 otherwise.
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {register} from 'node:module';
@@ -45,4 +46,23 @@ test('OpenAI challenge is unchanged: the secret as plain text, 404 when unset',a
   const res=await call({OPENAI_APPS_CHALLENGE:' abc123 \n'},'/.well-known/openai-apps-challenge');
   assert.equal(res.status,200);assert.equal(await res.text(),'abc123');
   assert.equal((await call({},'/.well-known/openai-apps-challenge')).status,404);
+});
+test('Bluesky handle: /.well-known/atproto-did returns the DID from BLUESKY_DID as plain text',async()=>{
+  const did='did:plc:z72i7hdynmk6r22z27h6tvur';
+  for(const secret of [did,` ${did}\n`]){
+    const res=await call({BLUESKY_DID:secret},'/.well-known/atproto-did');
+    assert.equal(res.status,200);
+    assert.equal(await res.text(),did);
+    assert.match(res.headers.get('content-type')??'',/^text\/plain/);
+    assert.equal(res.headers.get('location'),null);
+  }
+  assert.equal(await (await call({BLUESKY_DID:'did:web:mcp.exhibitview.net'},'/.well-known/atproto-did')).text(),'did:web:mcp.exhibitview.net');
+  const head=await call({BLUESKY_DID:did},'/.well-known/atproto-did','HEAD');
+  assert.equal(head.status,200);assert.equal(await head.text(),'');
+});
+test('Bluesky handle: unset, not a DID, or another method is a 404',async()=>{
+  assert.equal((await call({},'/.well-known/atproto-did')).status,404);
+  for(const secret of ['','   ','not-a-did','did:plc:has space','<script>'])
+    assert.equal((await call({BLUESKY_DID:secret},'/.well-known/atproto-did')).status,404,secret);
+  assert.equal((await call({BLUESKY_DID:'did:plc:z72i7hdynmk6r22z27h6tvur'},'/.well-known/atproto-did','POST')).status,404);
 });

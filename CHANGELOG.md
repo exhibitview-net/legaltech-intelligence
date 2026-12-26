@@ -16,6 +16,9 @@ Why this file exists: the server, its data and the packages around it change oft
 - Hermes Agent portable plugin (`hermes-plugin/`).
 - Power Platform connector definition (`power-platform-connector/`).
 - Ownership check routes for directories that verify a server by a file on its domain.
+- Conference calendar feed at `/events.ics` (also `/api/v1/events.ics`): every upcoming dated conference as iCalendar, to subscribe to from Google Calendar, Outlook or Apple Calendar. Linked from `/data` and `llms.txt`.
+- Bluesky domain handle route `/.well-known/atproto-did`, answered from the `BLUESKY_DID` secret.
+- Dataset release files in `datasets/` (deals and events as CSV and JSON, reviewed and dated records only), with a Kaggle `dataset-metadata.json`, a Hugging Face dataset card, `.zenodo.json` and `CITATION.cff`. Rebuilt with `npm run export:datasets`.
 
 ### Changed
 - Browser extensions and the site's own web app may call the public endpoint from the browser. Other websites are still refused, and the sign-in endpoint keeps its own origin list.

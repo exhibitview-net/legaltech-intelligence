@@ -21,7 +21,7 @@ The MCP and its connection page run as one Cloudflare Worker (free tier). This f
 2. Add it as one update file in `data/source-reports/` (shape documented at the top of `scripts/add_research_updates.py`). Bump `dataset_version` and `coverage_end`. An update can list `supersedes`: undated leads that a dated record now replaces.
 3. Run `npm run data:build` and `npm test`.
 4. Deploy: `SITE_URL=https://mcp.exhibitview.net npm run deploy:cf`
-5. Check `/health` shows the new `dataset_version`, and edit the coverage dates on the page (`../MCP/index.html`, `usage.html`, `llms.txt`), then run `npm run docs:md` so the markdown copies (`index.md`, `usage.md`, `terms.md`) match.
+5. Check `/health` shows the new `dataset_version`, and edit the coverage dates on the page (`../MCP/index.html`, `usage.html`, `llms.txt`), then run `npm run docs:md` so the markdown copies (`index.md`, `usage.md`, `terms.md`) match. Run `npm run export:datasets` too, so the release files in `datasets/` carry the new data.
 
 Events research is merged with `scripts/merge_events_update.py <update.json> <dataset_version>`, which keeps every earlier claim and notes what changed.
 
@@ -62,6 +62,30 @@ Why: Muse (platform.muse.ai) asks the submitter to prove they run the MCP host b
 1. One time: add `"/.well-known/muse-challenge/*"` to `assets.run_worker_first` in `wrangler.jsonc` (as in `wrangler.example.jsonc`) and deploy. Without it the static site answers the path with 404.
 2. `npx wrangler secret put MUSE_CHALLENGE` and paste the token, or the whole `muse-challenge=<token>` line from the portal. For a renewal overlap, paste both tokens separated by a comma.
 3. Check: `curl -i https://mcp.exhibitview.net/.well-known/muse-challenge/<token>` returns 200 and only `muse-challenge=<token>`. Any other token, and every token while the secret is unset, returns 404. Then click Verify in the portal.
+
+## Bluesky domain handle
+
+Why: a Bluesky account can use `@mcp.exhibitview.net` as its handle, which shows that the account belongs to whoever runs this site. Bluesky checks it by fetching `https://mcp.exhibitview.net/.well-known/atproto-did` and expecting the account's DID as plain text.
+
+1. One time: add `"/.well-known/atproto-did"` to `assets.run_worker_first` in `wrangler.jsonc` (as in `wrangler.example.jsonc`) and deploy. Without it the static site answers the path with 404.
+2. In Bluesky, Settings, then Account, then Handle, then "I have my own domain", choose "No DNS panel" and copy the DID (`did:plc:...`).
+3. `npx wrangler secret put BLUESKY_DID` and paste the DID. Anything that is not a DID is ignored (404).
+4. Check: `curl https://mcp.exhibitview.net/.well-known/atproto-did` prints only the DID. Then click Verify in Bluesky.
+
+## Conference calendar feed
+
+Why: people who follow legal conferences keep them in a calendar. `/events.ics` (and `/api/v1/events.ics`) serves every upcoming dated event as one iCalendar file (`worker/calendar.ts`, tests in `test/calendar.test.ts`), with stable UIDs so a research update changes events in subscribers' calendars instead of duplicating them. Same per-IP limit as the MCP. The `MCP_PAUSED` switch does not apply: a paused feed would empty every subscriber's calendar.
+
+1. One time: add `"/events.ics"` to `assets.run_worker_first` in `wrangler.jsonc` (as in `wrangler.example.jsonc`) and deploy. `/api/v1/events.ics` is already covered by `"/api/v1/*"`.
+2. Check: `curl -sI https://mcp.exhibitview.net/events.ics` shows `content-type: text/calendar; charset=utf-8`, and the body starts with `BEGIN:VCALENDAR`.
+
+## Dataset release files
+
+Why: Zenodo, Kaggle and Hugging Face are where researchers look for datasets. `npm run export:datasets` writes `datasets/` (deals and events as CSV and JSON, reviewed and dated records only, the Kaggle `dataset-metadata.json` and the Hugging Face card `README.md`) plus `.zenodo.json` and `CITATION.cff` at the repo root. Run it after every data update and commit the result; `npm test` fails while the files are out of date. All files use the data license, CC BY 4.0.
+
+- Zenodo: with the GitHub integration switched on for this repository, each GitHub release is archived with the metadata in `.zenodo.json`.
+- Kaggle: `kaggle datasets create -p datasets` the first time, then `kaggle datasets version -p datasets -m "<dataset versions>"`. The `id` in `dataset-metadata.json` must match the Kaggle account's username.
+- Hugging Face: upload the contents of `datasets/` to a dataset repository; the card's `configs` point at the two CSV files.
 
 ## REST API for Power Platform
 

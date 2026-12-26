@@ -13,6 +13,7 @@ import {isOAuthPath,handleOAuth,type OAuthEnv} from './oauth.ts';
 import {isDocsPage,serveDocsPage} from './markdown.ts';
 import {retryAfter,type LimitEnv} from './limits.ts';
 import {isRestPath,serveRest} from './rest.ts';
+import {CALENDAR_PATHS,serveCalendar} from './calendar.ts';
 
 const data=datasetSchema.parse(transactionsJson);
 const {transactions,...metadata}=data;
@@ -22,7 +23,7 @@ const store:Store={metadata,all:()=>sorted.map(t=>structuredClone(t)),get:(id:st
 const events=parseEvents(eventsJson);
 const reports=reportsJson as Report[];
 
-export type Env=SubscribeEnv&OAuthEnv&LimitEnv&{ASSETS:{fetch:(r:Request)=>Promise<Response>};MCP_ALLOWED_ORIGINS?:string;MCP_PAUSED?:string;OPENAI_APPS_CHALLENGE?:string;MUSE_CHALLENGE?:string};
+export type Env=SubscribeEnv&OAuthEnv&LimitEnv&{ASSETS:{fetch:(r:Request)=>Promise<Response>};MCP_ALLOWED_ORIGINS?:string;MCP_PAUSED?:string;OPENAI_APPS_CHALLENGE?:string;MUSE_CHALLENGE?:string;BLUESKY_DID?:string};
 // https://mcp.exhibitview.net: the Legaltech deals app (/app, also installed as a PWA) calls /public/mcp from the
 // site's own origin. url.origin below already covers it on that host; listing it keeps it allowed when the Worker
 // sees another host name (workers.dev, a route on a second zone).
@@ -49,6 +50,16 @@ export function museChallenge(token:string,method:string,secret:string|undefined
   return new Response(method==='HEAD'?null:body,{headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store'}});
 }
 
+// Bluesky domain handle: Bluesky checks that @mcp.exhibitview.net belongs to an account by fetching this path and
+// expecting the account's DID (did:plc:... or did:web:...) as plain text. Set it with `npx wrangler secret put BLUESKY_DID`
+// (see DEPLOY.md). Unset, or anything that is not a DID, gives a plain 404.
+const DID=/^did:[a-z]+:[A-Za-z0-9._:%-]{1,2000}$/;
+export function atprotoDid(method:string,secret:string|undefined):Response{
+  const did=(secret||'').trim();
+  if((method!=='GET'&&method!=='HEAD')||!DID.test(did))return notFound();
+  return new Response(method==='HEAD'?null:did,{headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store'}});
+}
+
 export default {
   async fetch(request:Request,env:Env,ctx:{waitUntil:(p:Promise<unknown>)=>void}):Promise<Response>{
     const url=new URL(request.url),path=url.pathname.replace(/\/+$/,'')||'/';
@@ -62,6 +73,10 @@ export default {
     // exactly `muse-challenge=<token>` as plain text, no redirect or sign-in. Muse's tokens expire within days, so set the
     // current one with `npx wrangler secret put MUSE_CHALLENGE` (see DEPLOY.md). Only listed tokens answer; any other token is a 404.
     if(path.startsWith(MUSE_PREFIX))return museChallenge(path.slice(MUSE_PREFIX.length),request.method,env.MUSE_CHALLENGE);
+    if(path==='/.well-known/atproto-did')return atprotoDid(request.method,env.BLUESKY_DID);
+    // Conference calendar feed (worker/calendar.ts): upcoming dated events as iCalendar. Checked before the REST API
+    // so /api/v1/events.ics is the feed, not an event id.
+    if(CALENDAR_PATHS.has(path))return serveCalendar(request,env,events);
     // Optional OAuth sign-in (worker/oauth.ts): /mcp/oauth, /oauth/* and the OAuth discovery documents.
     // Without the OAUTH_KV binding these paths fall through to the static site (404), so nothing changes.
     if(isOAuthPath(path))return env.OAUTH_KV?handleOAuth(request,env,ctx,serveMcp):env.ASSETS.fetch(request);
