@@ -3,9 +3,11 @@
 A free, hosted MCP server that lets AI assistants answer questions about legaltech funding, acquisitions and legal conferences from a researched dataset, with a source link on every record.
 
 - **Server URL:** `https://mcp.exhibitview.net/public/mcp` (Streamable HTTP)
-- **Sign-in:** none. No account, API key or token.
+- **Sign-in:** none. No account, API key or token. An optional OAuth 2.1 endpoint, `https://mcp.exhibitview.net/mcp/oauth`, serves the same tools for platforms that need per-user sign-in (dynamic client registration, PKCE, scope `read`).
 - **Access:** read-only, free. Usage limits apply.
-- **Setup guides:** https://mcp.exhibitview.net/
+- **Docs:** [setup guides](https://mcp.exhibitview.net/setup), [tools reference](https://mcp.exhibitview.net/tools), [data coverage and sources](https://mcp.exhibitview.net/data). Every page has a markdown copy (add `.md`) and is listed in [llms.txt](https://mcp.exhibitview.net/llms.txt).
+- **Web app:** search deals, events and company histories in the browser at https://mcp.exhibitview.net/app (installable).
+- **REST API:** read-only JSON at `https://mcp.exhibitview.net/api/v1/` (`deals`, `deals/{id}`, `summary`, `companies/resolve`, `companies/history`, `events`, `events/{id}`), same data and limits as the MCP server.
 - **Privacy policy:** https://exhibitview.net/privacy-policy/ (usage and privacy notice for this server: https://mcp.exhibitview.net/usage)
 - **Support:** growth@exhibitview.net
 
@@ -61,6 +63,12 @@ npx skills add exhibitview-net/legaltech-intelligence
 hermes plugins install "exhibitview-net/legaltech-intelligence#hermes-plugin"
 hermes plugins enable exhibitview-legaltech
 ```
+
+**VS Code:** the extension in [`vscode-extension/`](vscode-extension/README.md) registers the server with VS Code, so Copilot agent mode can use the tools. Published on the VS Code Marketplace as `exhibitview.exhibitview-legaltech`.
+
+**Browser extension (Chrome, Edge, Firefox):** [`browser-extension/`](browser-extension/README.md) shows the funding rounds and acquisitions of the legaltech company whose site you are on, and searches the same data.
+
+**Power Platform:** [`power-platform-connector/`](power-platform-connector/) is a connector definition for Power Automate, Power Apps and Copilot Studio, built on the REST API.
 
 ## Try it on Glama
 
