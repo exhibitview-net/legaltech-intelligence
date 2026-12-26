@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "exhibitview-legaltech",
+  "version": "1.0.0",
+  "description": "Legaltech funding rounds, acquisitions, investors and legal conferences from ExhibitView's researched dataset, with a source link on every record. Free, read-only, no account needed.",
+  "author": {
+    "name": "ExhibitView",
+    "email": "growth@exhibitview.net",
+    "url": "https://mcp.exhibitview.net/"
+  },
+  "homepage": "https://mcp.exhibitview.net/",
+  "repository": "https://github.com/exhibitview-net/legaltech-intelligence",
+  "license": "MIT",
+  "keywords": [
+    "legaltech",
+    "legal tech",
+    "funding",
+    "acquisitions",
+    "venture capital",
+    "investors",
+    "legal conferences",
+    "legal events",
+    "research",
+    "mcp"
+  ]
+}

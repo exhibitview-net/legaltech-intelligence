@@ -49,6 +49,19 @@ claude mcp add --transport http exhibitview https://mcp.exhibitview.net/public/m
 url = "https://mcp.exhibitview.net/public/mcp"
 ```
 
+**Agent skill** (Claude Code, Codex, Cursor, OpenCode and other agents that read skills): the skill in [`skills/exhibitview-legaltech`](skills/exhibitview-legaltech/SKILL.md) tells the agent when to use each tool and how to cite results.
+
+```
+npx skills add exhibitview-net/legaltech-intelligence
+```
+
+**Hermes Agent:** [`hermes-plugin/`](hermes-plugin/README.md) is a portable plugin that adds the server and the skill.
+
+```
+hermes plugins install "exhibitview-net/legaltech-intelligence#hermes-plugin"
+hermes plugins enable exhibitview-legaltech
+```
+
 ## Try it on Glama
 
 [![ExhibitView Legaltech Intelligence MCP server](https://glama.ai/mcp/servers/exhibitview-net/legaltech-intelligence/badges/score.svg)](https://glama.ai/mcp/servers/exhibitview-net/legaltech-intelligence)
