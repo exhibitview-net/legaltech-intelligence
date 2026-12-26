@@ -22,6 +22,12 @@ const reports=reportsJson as Report[];
 
 export type Env=SubscribeEnv&OAuthEnv&{ASSETS:{fetch:(r:Request)=>Promise<Response>};MCP_ALLOWED_ORIGINS?:string;PUBLIC_RATE_LIMIT?:string;MCP_PAUSED?:string;OPENAI_APPS_CHALLENGE?:string;MUSE_CHALLENGE?:string;MCP_LIMITER?:{limit:(o:{key:string})=>Promise<{success:boolean}>}};
 const defaultOrigins=['https://chatgpt.com','https://platform.openai.com','https://claude.ai','https://vscode.dev','https://github.dev'];
+// Browser extensions (the ExhibitView extension in browser-extension/, on Chrome, Edge and Firefox) call the public
+// tools from their own pages, so the browser sends their extension origin. Those origins can't be listed in advance
+// (Firefox gives every install a random id) and no website can send them. The public paths carry no cookie or token,
+// so allowing them exposes nothing beyond the public data. Token paths (/mcp/oauth) keep the plain origin list.
+const extensionOrigin=/^(chrome-extension:\/\/[a-p]{32}|moz-extension:\/\/[0-9a-f-]{36}|safari-web-extension:\/\/[0-9a-f-]{36})$/i;
+const publicPaths=new Set(['/public/mcp','/mcp']);
 const rates=new Map<string,{time:number,count:number}>();
 const json=(status:number,body:unknown,headers:Record<string,string>={})=>new Response(JSON.stringify(body),{status,headers:{'content-type':'application/json','cache-control':'no-store',...headers}});
 const notFound=()=>new Response('Not found',{status:404,headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store'}});
@@ -71,7 +77,8 @@ export async function serveMcp(request:Request,env:Env,extraOrigins:string[]=[])
     // Off switch: MCP_PAUSED in wrangler.jsonc (see DEPLOY.md). The page and sign-ups keep working; AI tools get a clear message.
     // Error bodies carry a reason and retry time an assistant can act on, matching the Retry-After header.
     if(env.MCP_PAUSED==='true')return json(503,{error:'The ExhibitView MCP is paused for now. Questions: growth@exhibitview.net',reason:'paused',retry_after:86400},{'retry-after':'86400'});
-    if(origin&&!allowed.includes(origin))return json(403,{error:'Origin not allowed'});
+    const fromExtension=!!origin&&extensionOrigin.test(origin)&&publicPaths.has(url.pathname.replace(/\/+$/,''));
+    if(origin&&!allowed.includes(origin)&&!fromExtension)return json(403,{error:'Origin not allowed'});
     const cors:Record<string,string>=origin?{'access-control-allow-origin':origin,vary:'Origin','access-control-expose-headers':'Mcp-Session-Id, Retry-After'}:{};
     if(request.method==='OPTIONS')return new Response(null,{status:204,headers:{...cors,'access-control-allow-methods':'POST, GET, DELETE, OPTIONS','access-control-allow-headers':'Content-Type, Accept, Authorization, MCP-Protocol-Version, Mcp-Session-Id, Last-Event-ID','access-control-max-age':'600'}});
     if(!['POST','GET','DELETE'].includes(request.method))return json(405,{error:'Method not allowed'},{allow:'POST, GET, DELETE',...cors});
