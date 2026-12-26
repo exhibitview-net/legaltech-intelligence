@@ -12,7 +12,7 @@
       "/.well-known/muse-challenge/*", "/mcp/oauth", "/oauth/*", "/.well-known/oauth-protected-resource", "/.well-known/oauth-protected-resource/*", "/.well-known/oauth-authorization-server",
       // Docs pages, so AI agents sending Accept: text/markdown get the markdown copy (worker/markdown.ts).
       "/", "/index.html", "/usage", "/usage.html", "/terms", "/terms.html",
-      "/setup", "/setup.html", "/tools", "/tools.html", "/data", "/data.html"]
+      "/setup", "/setup.html", "/tools", "/tools.html", "/data", "/data.html", "/app", "/app.html"]
   },
   // The custom hostname reaches this Worker through a route on the hosting account's zone.
   "workers_dev": true,

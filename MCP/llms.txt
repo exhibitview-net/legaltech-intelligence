@@ -13,6 +13,7 @@ Authentication: NONE. No token, API key, account, sign-in or environment variabl
 - [Tools reference](https://mcp.exhibitview.net/tools.md): all seven tools with their inputs, an example question and arguments, what comes back and a real trimmed result, plus how to call the server directly.
 - [Data coverage and sources](https://mcp.exhibitview.net/data.md): record counts, date ranges, how deals and events are researched and labelled, update schedule, known gaps, citation, license and how to report a correction.
 - [Usage and analytics](https://mcp.exhibitview.net/usage.md): coverage and sources, how to cite the research, usage limits, what is recorded (Armature tool metrics) and the optional sign-in.
+- [Legaltech deals app](https://mcp.exhibitview.net/app.md): a free, installable web app for people: search deals and events and look up a company's deal history in the browser, using the same public tools.
 - [Terms of use](https://mcp.exhibitview.net/terms.md): what the service is, research not advice, data license, fair use, availability, liability and privacy.
 
 ## Tools and coverage

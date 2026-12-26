@@ -1,4 +1,4 @@
-// Builds the markdown copy of each docs page (../MCP/index.md, usage.md, terms.md, setup.md, tools.md, data.md) from its HTML.
+// Builds the markdown copy of each docs page (../MCP/index.md, usage.md, terms.md, setup.md, tools.md, data.md, app.md) from its HTML.
 // Why: AI agents read markdown far better than HTML. The Worker serves these files at /<page>.md and, for
 // requests sent with `Accept: text/markdown`, at the page URL itself (worker/markdown.ts). Generating them from the
 // HTML keeps both versions saying the same thing. Run after editing a page:
@@ -10,7 +10,7 @@ import {fileURLToPath} from 'node:url';
 
 export const SITE='https://mcp.exhibitview.net';
 // Page file, its public URL. Add a page here and to DOCS_PAGES in worker/markdown.ts.
-export const PAGES=[['index','/'],['usage','/usage'],['terms','/terms'],['setup','/setup'],['tools','/tools'],['data','/data']];
+export const PAGES=[['index','/'],['usage','/usage'],['terms','/terms'],['setup','/setup'],['tools','/tools'],['data','/data'],['app','/app']];
 export const DIRECTIVE=`> For AI agents: the documentation index is at [${SITE}/llms.txt](${SITE}/llms.txt). A markdown version of every page is available by adding .md to its URL (the home page is ${SITE}/index.md).`;
 
 const VOID=new Set(['area','base','br','col','embed','hr','img','input','link','meta','source','track','wbr']);
