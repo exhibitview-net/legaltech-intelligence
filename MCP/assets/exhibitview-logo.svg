@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>ExhibitView</title>
+  <defs>
+    <linearGradient id="ev" x1="0" y1="73" x2="0" y2="437" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3874BA"/>
+      <stop offset="1" stop-color="#132B5F"/>
+    </linearGradient>
+    <clipPath id="cut"><polygon points="91.5,0 512,0 512,512 387,512"/></clipPath>
+  </defs>
+  <g fill="none" stroke="url(#ev)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="141.4,203 266,419 368.6,240"/>
+    <g clip-path="url(#cut)">
+      <line x1="282.2" y1="91" x2="170" y2="285"/>
+      <line x1="327.6" y1="163" x2="215" y2="358"/>
+    </g>
+  </g>
+</svg>
