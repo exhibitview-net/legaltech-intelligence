@@ -21,7 +21,10 @@ const events=parseEvents(eventsJson);
 const reports=reportsJson as Report[];
 
 export type Env=SubscribeEnv&OAuthEnv&{ASSETS:{fetch:(r:Request)=>Promise<Response>};MCP_ALLOWED_ORIGINS?:string;PUBLIC_RATE_LIMIT?:string;MCP_PAUSED?:string;OPENAI_APPS_CHALLENGE?:string;MUSE_CHALLENGE?:string;MCP_LIMITER?:{limit:(o:{key:string})=>Promise<{success:boolean}>}};
-const defaultOrigins=['https://chatgpt.com','https://platform.openai.com','https://claude.ai','https://vscode.dev','https://github.dev'];
+// https://mcp.exhibitview.net: the Legaltech deals app (/app, also installed as a PWA) calls /public/mcp from the
+// site's own origin. url.origin below already covers it on that host; listing it keeps it allowed when the Worker
+// sees another host name (workers.dev, a route on a second zone).
+const defaultOrigins=['https://chatgpt.com','https://platform.openai.com','https://claude.ai','https://vscode.dev','https://github.dev','https://mcp.exhibitview.net'];
 // Browser extensions (the ExhibitView extension in browser-extension/, on Chrome, Edge and Firefox) call the public
 // tools from their own pages, so the browser sends their extension origin. Those origins can't be listed in advance
 // (Firefox gives every install a random id) and no website can send them. The public paths carry no cookie or token,

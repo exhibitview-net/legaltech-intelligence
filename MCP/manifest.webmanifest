@@ -1,0 +1,31 @@
+{
+  "id": "/app",
+  "name": "ExhibitView Legaltech Intelligence",
+  "short_name": "Legaltech deals",
+  "description": "Search legaltech funding rounds, acquisitions and legal conferences, and look up a company's deal history, with a source link on every record.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#FFFFFF",
+  "background_color": "#F4F7FC",
+  "categories": ["business", "productivity", "news"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "/assets/app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/app/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/assets/app/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "/assets/app/screenshot-wide.png", "sizes": "1440x900", "type": "image/png", "form_factor": "wide", "label": "Searching legaltech deals on a computer" },
+    { "src": "/assets/app/screenshot-narrow.png", "sizes": "390x844", "type": "image/png", "form_factor": "narrow", "label": "Searching legaltech deals on a phone" }
+  ],
+  "shortcuts": [
+    { "name": "Search deals", "url": "/app", "icons": [{ "src": "/assets/app/icon-96.png", "sizes": "96x96", "type": "image/png" }] },
+    { "name": "Upcoming legal conferences", "short_name": "Events", "url": "/app?tab=events", "icons": [{ "src": "/assets/app/icon-96.png", "sizes": "96x96", "type": "image/png" }] },
+    { "name": "Look up a company", "short_name": "Company", "url": "/app?tab=company", "icons": [{ "src": "/assets/app/icon-96.png", "sizes": "96x96", "type": "image/png" }] }
+  ]
+}

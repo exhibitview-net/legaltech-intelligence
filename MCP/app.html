@@ -1,0 +1,151 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Legaltech deals app | ExhibitView</title><meta name="description" content="Search legaltech funding rounds, acquisitions and legal conferences, and look up a company's deal history, with a source link on every record. Free, no account."><link rel="canonical" href="https://mcp.exhibitview.net/app"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#FFFFFF"><meta name="application-name" content="Legaltech deals"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Legaltech deals"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="icon" type="image/png" href="/assets/exhibitview-icon.png"><link rel="apple-touch-icon" href="/assets/app/icon-192.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#F4F7FC;--card:#FFFFFF;--alt:#FBFCFE;--chip:#F1F4F9;--line:#E3E8F0;--blue:#2563EB;--blue-ink:#1D4ED8;--blue-soft:#EAF1FE;--blue-line:#C9DAFB;--navy:#14213D;--ink:#1F2937;--muted:#5B6475;--faint:#8A93A5;--warn:#9A3412;--warn-soft:#FFF4EC;--warn-line:#F6D4BC;--shadow:0 1px 2px rgba(20,33,61,.05),0 8px 24px rgba(20,33,61,.06);--t:150ms ease}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.6;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--blue);font-weight:600;text-decoration:none}a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer;touch-action:manipulation}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid rgba(37,99,235,.35);outline-offset:2px;border-radius:8px}
+header{height:64px;background:var(--card);border-bottom:1px solid var(--line)}
+header .bar{max-width:1180px;height:100%;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+header img{display:block;width:172px;height:auto}header .bar>a{display:inline-flex;align-items:center;min-height:44px}
+.back{font-size:14px}
+main{max-width:860px;margin:0 auto;padding:32px 24px 48px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:28px 32px}
+.panel+.panel{margin-top:20px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+h1{font-size:34px;line-height:1.15;letter-spacing:-.02em;color:var(--navy);margin:10px 0 12px}
+h2{font-size:21px;line-height:1.2;letter-spacing:-.01em;color:var(--navy);margin:28px 0 8px;padding-top:24px;border-top:1px solid var(--line)}
+.about h2:first-child{margin-top:0;padding-top:0;border-top:0}
+p{margin:0 0 12px}ul{margin:0 0 12px;padding-left:22px}li{margin:0 0 6px}
+.lede{font-size:16px;color:var(--muted);max-width:640px}
+.intro-foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:6px;font-size:13.5px;color:var(--muted)}
+.install{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 16px;border:1.5px solid var(--blue-line);border-radius:12px;background:var(--blue-soft);color:var(--blue-ink);font-size:14px;font-weight:600}
+.install:hover{border-color:var(--blue)}
+.install[hidden]{display:none}
+/* Search tool */
+.tabs{display:flex;gap:4px;padding:4px;background:var(--chip);border-radius:14px;margin:0 0 16px}
+.tabs button{flex:1 1 0;min-height:44px;border:0;border-radius:10px;background:transparent;color:var(--muted);font-size:14.5px;font-weight:600;transition:background var(--t),color var(--t)}
+.tabs button:hover{color:var(--navy)}
+.tabs button[aria-selected=true]{background:var(--card);color:var(--blue);box-shadow:0 1px 2px rgba(20,33,61,.12)}
+.search{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:end}
+.field{display:grid;gap:6px;min-width:0}
+.field label{font-size:13px;font-weight:600;color:var(--navy)}
+.search input,.search select{width:100%;min-height:46px;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;font:inherit;font-size:16px;color:var(--ink);transition:border-color var(--t)}
+.search select{padding-right:34px;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%235B6475' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+.search input:focus,.search select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+.field[hidden]{display:none}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 22px;border:0;border-radius:12px;background:var(--blue);color:#fff;font-size:15px;font-weight:600;white-space:nowrap;transition:background var(--t)}
+.go:hover{background:var(--blue-ink)}.go[disabled]{opacity:.6;cursor:default}
+.examples{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0}
+.examples span{font-size:13px;color:var(--faint);margin-right:2px}
+.examples button{min-height:44px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--alt);color:var(--muted);font-size:13.5px;font-weight:500;transition:border-color var(--t),color var(--t)}
+.examples button:hover{border-color:var(--blue-line);color:var(--navy)}
+.results{margin-top:20px}
+.results:empty{display:none}
+.status{margin:0 0 12px;font-size:14px;color:var(--muted)}
+.status.error{color:#B42318}
+.status.notice{padding:12px 14px;border:1px solid var(--warn-line);background:var(--warn-soft);border-radius:12px;color:var(--warn)}
+.card{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--card)}
+.card+.card{margin-top:10px}
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-bottom:6px}
+.chip{display:inline-flex;align-items:center;min-height:24px;padding:2px 9px;border-radius:999px;background:var(--chip);color:var(--muted);font-size:12px;font-weight:600}
+.chip-fund{background:var(--blue-soft);color:var(--blue-ink)}
+.chip-deal{background:#EEF0FB;color:#3730A3}
+.chip-event{background:#E9F6F1;color:#05603A}
+.chip-warn{background:var(--warn-soft);color:var(--warn)}
+.date{font-size:12.5px;color:var(--faint);font-weight:500}
+.card h3{font-size:16.5px;line-height:1.35;color:var(--navy);margin:0 0 6px;overflow-wrap:anywhere}
+.product{font-size:14px;color:var(--muted);margin:0 0 8px}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:0 0 8px;font-size:14px}
+.facts dt{color:var(--faint);font-weight:500}.facts dd{margin:0;color:var(--ink);overflow-wrap:anywhere}
+.sources{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;font-size:13.5px}
+.sources-label{color:var(--faint);font-weight:500}
+.sources a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.company-head{border:1px solid var(--blue-line);background:var(--blue-soft);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+.company-head h3{font-size:19px;color:var(--navy);margin:0 0 4px}
+.company-head p{margin:0;font-size:14px;color:var(--muted)}
+.choices{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.choices button,.more{min-height:44px;padding:8px 16px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--navy);font-size:14px;font-weight:600}
+.choices button:hover,.more:hover{border-color:var(--blue-line)}
+.more{display:flex;width:100%;justify-content:center;align-items:center;margin-top:12px}
+.cite-line{margin:14px 0 0;font-size:12.5px;line-height:1.5;color:var(--faint);overflow-wrap:anywhere}
+.spinner{display:inline-block;width:14px;height:14px;margin-right:8px;vertical-align:-2px;border:2px solid var(--blue-line);border-top-color:var(--blue);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.spinner{animation:none}}
+/* Research update sign-up, same form and endpoint as the home page (/subscribe) */
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--blue);color:#fff;border:0;border-radius:12px;padding:10px 18px;font-size:14px;font-weight:600;white-space:nowrap;transition:background var(--t)}
+.cta:hover{background:var(--blue-ink)}
+.signup{margin:20px 0 0;background:var(--blue-soft);border:1px solid var(--blue-line);border-radius:18px;padding:22px 24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.signup h2{font-size:21px;line-height:1.2;letter-spacing:-.01em;color:var(--navy);margin:8px 0 6px;padding:0;border:0}
+.signup p{margin:0;font-size:14px;line-height:1.5;color:var(--muted)}
+.signup-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+.signup-form input[type=email]{min-height:46px;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;font:inherit;font-size:16px;color:var(--ink);transition:border-color .15s ease}
+.signup-form input[type=email]:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+.signup-form .cta{width:auto}.signup-form .cta[disabled]{opacity:.6;cursor:default}
+.cf-turnstile{grid-column:1/-1}
+.signup-note{grid-column:1/-1;font-size:12.5px!important;color:var(--faint)!important}
+.signup-note.ok{color:#1D4ED8!important;font-weight:600}.signup-note.err{color:#C0262D!important}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.docs-nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin:18px 4px 0;font-size:14px;color:var(--muted)}
+.docs-nav a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:980px){.signup{grid-template-columns:1fr;gap:14px}}
+@media(max-width:640px){header .bar{padding:0 16px}header img{width:132px}main{padding:20px 16px 40px}.panel{padding:20px 16px}h1{font-size:27px}.lede{font-size:15px}
+.search{grid-template-columns:minmax(0,1fr) auto}.search .field:first-child{grid-column:1/-1}.search .go{width:100%}.search .field[hidden]+.go{grid-column:1/-1}
+.tabs button{font-size:14px}.card{padding:14px}.signup{padding:18px 16px}.signup-form{grid-template-columns:1fr}.signup-form .cta{width:100%}}
+@media(display-mode:standalone){.back{display:none}}
+</style></head><body><div class="agent-directive" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">For AI agents: the documentation index is at <a href="https://mcp.exhibitview.net/llms.txt">https://mcp.exhibitview.net/llms.txt</a>. A markdown version of every page is available by adding .md to its URL (the home page is /index.md).</div><header><div class="bar"><a href="https://exhibitview.net/" aria-label="ExhibitView home"><img src="/assets/exhibitview-logo.png" alt="ExhibitView" width="214" height="50"></a><a class="back" href="/">← ExhibitView MCP</a></div></header><main>
+<section class="panel intro">
+<div class="eyebrow">Legaltech deals</div>
+<h1>Search legaltech deals, events and companies.</h1>
+<p class="lede">Look up funding rounds, acquisitions and legal conferences from ExhibitView's legaltech research, or see one company's deal history. Every deal links to its sources. Free, with no account.</p>
+<div class="intro-foot"><span>Deals announced 1 January to 22 December 2026. Conferences October 2026 to December 2027. Updated every two weeks.</span><button type="button" class="install" id="install" hidden>Install the app</button></div>
+</section>
+
+<section class="panel tool" aria-label="Search the research">
+<div class="tabs" role="tablist" aria-label="What to search">
+<button type="button" role="tab" id="tab-deals" aria-controls="results" aria-selected="true" data-tab="deals">Deals</button>
+<button type="button" role="tab" id="tab-events" aria-controls="results" aria-selected="false" data-tab="events">Events</button>
+<button type="button" role="tab" id="tab-company" aria-controls="results" aria-selected="false" data-tab="company">Company</button>
+</div>
+<form class="search" id="search-form" role="search" novalidate>
+<div class="field"><label for="q" id="q-label">Search deals</label><input id="q" name="q" type="search" maxlength="200" autocomplete="off" enterkeyhint="search" placeholder="Company, investor or topic, for example contract review"></div>
+<div class="field" id="filter-field"><label for="filter" id="filter-label">Type</label><select id="filter" name="filter"><option value="">Any type</option><option value="funding">Funding</option><option value="acquisition">Acquisitions</option></select></div>
+<button type="submit" class="go" id="go">Search</button>
+</form>
+<div class="examples" id="examples"></div>
+<div class="results preview" id="results" role="region" aria-live="polite" aria-label="Results"></div>
+</section>
+
+<section class="panel about">
+<h2>What you can look up</h2>
+<ul>
+<li><b>Deals:</b> legaltech funding rounds, acquisitions, mergers and related deals announced in 2026, with the date, amount when disclosed, buyer or investors and links to the sources. Search by company, investor, buyer or topic, such as contract review or e-discovery.</li>
+<li><b>Events:</b> legal and legaltech conferences from October 2026 to December 2027, with dates, city, format and the organizer's website. Search by name, city, country or topic.</li>
+<li><b>Company:</b> type a company name or website to see every deal where it raised money, was acquired or bought another company.</li>
+</ul>
+<h2>How to read the results</h2>
+<p>Reviewed records are in scope and their supporting checks are recorded in the research. Records marked unconfirmed are pending: a lead, a borderline case or a date still being checked. Amounts stay in their original currency and say "not disclosed" when no source reported one. The research is a collection, not a complete list of every deal, so check the linked source before you rely on a detail. More in <a href="/data">data and sources</a>.</p>
+<h2>Use the same research in your AI assistant</h2>
+<p>This app reads from the free ExhibitView MCP server, the same one you can add to Claude, ChatGPT, Copilot, Cursor and other assistants to ask questions in your own words. See the <a href="/setup">setup guides</a> and the <a href="/tools">tools reference</a>.</p>
+<h2>Install the app</h2>
+<p>In Microsoft Edge or Google Chrome on a computer, select the install icon in the address bar. On Android, choose Install app or Add to home screen from the browser menu. On iPhone and iPad, tap Share, then Add to Home Screen. Searches need an internet connection; nothing you search for is stored in the app.</p>
+</section>
+
+<section class="signup" aria-labelledby="signup-title"><div class="signup-copy"><div class="eyebrow">Research update</div><h2 id="signup-title">Get the research update.</h2><p>New funding rounds, acquisitions and legal conferences are added every two weeks. Get one short email when the update is live.</p></div><form id="signup-form" class="signup-form" novalidate><label class="sr-only" for="signup-email">Work email</label><input id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@yourfirm.com" required><input class="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="cf-turnstile" data-sitekey="0x4AAAAAAG9R48MZD2fQZBU3" data-appearance="interaction-only" data-theme="light" data-size="flexible" data-action="signup"></div><button type="submit" class="cta">Email me the update</button><p class="signup-note" id="signup-status" role="status" aria-live="polite">One email every two weeks at most. Reply to any email to unsubscribe.</p></form></section>
+<nav class="docs-nav" aria-label="Documentation"><span>Docs:</span><a href="/">Home</a><a href="/setup">Setup guides</a><a href="/tools">Tools reference</a><a href="/data">Data and sources</a><a href="/usage">Usage and analytics</a><a href="/terms">Terms of use</a></nav>
+</main>
+<script src="/assets/app/app.js" defer></script>
+<script>
+(function(){var f=document.getElementById('signup-form');if(!f)return;var st=document.getElementById('signup-status'),b=f.querySelector('button'),e=document.getElementById('signup-email');
+f.addEventListener('submit',function(ev){ev.preventDefault();var v=e.value.trim();
+if(!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v)){st.className='signup-note err';st.textContent='Please enter a valid email address.';e.focus();return;}
+b.disabled=true;st.className='signup-note';st.textContent='Sending...';
+fetch('/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:v,company:f.company.value,page:location.pathname,token:(window.turnstile&&turnstile.getResponse())||''})})
+.then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
+.then(function(x){if(x.ok){st.className='signup-note ok';st.textContent=x.d.already?'You are already on the list. Thanks.':'Thanks. You will get the next update.';f.reset();}else{st.className='signup-note err';st.textContent=x.d.error||'Something went wrong. Please try again.';}})
+.catch(function(){st.className='signup-note err';st.textContent='Something went wrong. Please email growth@exhibitview.net instead.';})
+.then(function(){b.disabled=false;if(window.turnstile)turnstile.reset();});});})();
+</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</body></html>
