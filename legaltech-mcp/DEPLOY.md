@@ -21,7 +21,7 @@ The MCP and its connection page run as one Cloudflare Worker (free tier). This f
 2. Add it as one update file in `data/source-reports/` (shape documented at the top of `scripts/add_research_updates.py`). Bump `dataset_version` and `coverage_end`. An update can list `supersedes`: undated leads that a dated record now replaces.
 3. Run `npm run data:build` and `npm test`.
 4. Deploy: `SITE_URL=https://mcp.exhibitview.net npm run deploy:cf`
-5. Check `/health` shows the new `dataset_version`, and edit the coverage dates on the page (`../MCP/index.html`, `usage.html`, `llms.txt`).
+5. Check `/health` shows the new `dataset_version`, and edit the coverage dates on the page (`../MCP/index.html`, `usage.html`, `llms.txt`), then run `npm run docs:md` so the markdown copies (`index.md`, `usage.md`, `terms.md`) match.
 
 Events research is merged with `scripts/merge_events_update.py <update.json> <dataset_version>`, which keeps every earlier claim and notes what changed.
 
