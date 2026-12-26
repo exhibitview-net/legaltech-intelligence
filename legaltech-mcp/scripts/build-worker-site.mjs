@@ -6,8 +6,8 @@ const site=(process.env.SITE_URL||'').replace(/\/$/,'');
 if(!/^https:\/\//.test(site))throw new Error('Set SITE_URL to the public https origin');
 const src=resolve(import.meta.dirname,'../../MCP'),out=resolve(import.meta.dirname,'../worker/public');
 rmSync(out,{recursive:true,force:true});mkdirSync(out,{recursive:true});
-// index.md, usage.md and terms.md: markdown copies of the pages for AI agents (scripts/build-markdown-pages.mjs).
-for(const f of ['index.html','usage.html','terms.html','index.md','usage.md','terms.md','llms.txt','robots.txt','sitemap.xml','assets','setup'])cpSync(join(src,f),join(out,f),{recursive:true});
+// index.md, usage.md, terms.md, setup.md, tools.md and data.md: markdown copies of the pages for AI agents (scripts/build-markdown-pages.mjs).
+for(const f of ['index.html','usage.html','terms.html','setup.html','tools.html','data.html','index.md','usage.md','terms.md','setup.md','tools.md','data.md','llms.txt','robots.txt','sitemap.xml','assets','setup'])cpSync(join(src,f),join(out,f),{recursive:true});
 // Agent discovery files (AI catalog, agent card, agent skills) and their response headers live in this repo.
 cpSync(resolve(import.meta.dirname,'../site-extra'),out,{recursive:true});
 const walk=d=>readdirSync(d).flatMap(f=>{const p=join(d,f);return statSync(p).isDirectory()?walk(p):[p];});

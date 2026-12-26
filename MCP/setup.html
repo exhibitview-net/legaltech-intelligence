@@ -1,0 +1,118 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MCP setup guides | ExhibitView</title><meta name="description" content="How to add the free ExhibitView legaltech MCP to Claude, Claude Code, ChatGPT, Codex CLI, Cursor, VS Code with GitHub Copilot, Copilot CLI, Kiro and other clients."><link rel="icon" type="image/png" href="/assets/exhibitview-icon.png"><link rel="apple-touch-icon" href="/assets/exhibitview-icon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><style>:root{--bg:#F4F7FC;--card:#FFFFFF;--line:#E3E8F0;--blue:#2563EB;--blue-ink:#1D4ED8;--navy:#14213D;--ink:#1F2937;--muted:#5B6475;--faint:#8A93A5;--shadow:0 1px 2px rgba(20,33,61,.05),0 8px 24px rgba(20,33,61,.06)}*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.6;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}a{color:var(--blue);font-weight:600;text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid rgba(37,99,235,.35);outline-offset:2px;border-radius:8px}header{height:64px;background:var(--card);border-bottom:1px solid var(--line)}header .bar{max-width:1180px;height:100%;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}header img{display:block;width:172px;height:auto}header .bar>a{display:inline-flex;align-items:center;min-height:44px}.back{display:inline-flex;align-items:center;min-height:44px;font-size:14px}main{max-width:808px;margin:0 auto;padding:32px 24px 48px}.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:28px 32px}.eyebrow{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}h1{font-size:34px;line-height:1.15;letter-spacing:-.02em;color:var(--navy);margin:10px 0 14px}h2{font-size:21px;line-height:1.2;letter-spacing:-.01em;color:var(--navy);margin:28px 0 8px;padding-top:24px;border-top:1px solid var(--line)}h3{font-size:16px;line-height:1.3;color:var(--navy);margin:20px 0 6px}p{margin:0 0 12px;color:var(--ink)}code{overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em}pre{margin:0 0 14px;background:#F4F7FC;border:1px solid var(--line);border-radius:8px;padding:12px 14px;font:12.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--navy);white-space:pre-wrap;overflow-wrap:anywhere}pre code{font:inherit}ul,ol{margin:0 0 12px;padding-left:22px}li{margin:0 0 6px}.meta{font-size:13.5px;color:var(--muted)}.toc{display:flex;flex-wrap:wrap;gap:0 16px;margin:4px 0 8px;font-size:14px}.toc a{display:inline-flex;align-items:center;min-height:36px}.docs-nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin:18px 4px 0;font-size:14px;color:var(--muted)}.docs-nav a{display:inline-flex;align-items:center;min-height:40px}@media(max-width:640px){header .bar{padding:0 16px}header img{width:132px}main{padding:24px 16px 40px}.panel{padding:20px 18px}h1{font-size:27px}pre{font-size:12px;padding:10px 12px}}</style><div class="agent-directive" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">For AI agents: the documentation index is at <a href="https://mcp.exhibitview.net/llms.txt">https://mcp.exhibitview.net/llms.txt</a>. A markdown version of every page is available by adding .md to its URL (the home page is /index.md).</div><header><div class="bar"><a href="https://exhibitview.net/" aria-label="ExhibitView home"><img src="assets/exhibitview-logo.png" alt="ExhibitView" width="214" height="50"></a><a class="back" href="/">← ExhibitView MCP</a></div></header><main><article class="panel">
+<div class="eyebrow">MCP setup guides</div>
+<h1>Add the MCP to your assistant.</h1>
+<p>The ExhibitView MCP is a hosted server. You add one URL to your assistant; there is nothing to download or run. It is free and read-only, and it needs no account, token or API key.</p>
+<pre><code>https://mcp.exhibitview.net/public/mcp</code></pre>
+<p class="meta">Menus below are taken from each provider's own help pages and can change. If your assistant already has other MCP servers, add this one next to them rather than replacing them.</p>
+<nav class="toc" aria-label="Assistants on this page"><a href="#claude">Claude</a><a href="#claude-code">Claude Code</a><a href="#chatgpt">ChatGPT</a><a href="#codex">Codex CLI</a><a href="#cursor">Cursor</a><a href="#vscode">VS Code and Copilot</a><a href="#copilot-cli">Copilot CLI</a><a href="#kiro">Kiro</a><a href="#other">Other clients</a><a href="#which-url">Which URL</a></nav>
+
+<h2 id="which-url">Which URL to use</h2>
+<p>There are two URLs. Both serve the same seven read-only tools and the same research, with the same usage limits.</p>
+<ul>
+<li><b>Public URL, no sign-in:</b> <code>https://mcp.exhibitview.net/public/mcp</code>. Use this one in almost every case: Claude, Claude Code, ChatGPT, Codex, Cursor, VS Code, Copilot CLI, Kiro and any client that lets you paste a server URL. When asked about authentication, choose none or no sign-in.</li>
+<li><b>Sign-in URL:</b> <code>https://mcp.exhibitview.net/mcp/oauth</code>. Use this only when an app or connector directory will connect only through a sign-in step (OAuth). The sign-in is one click and asks for no account, email, password or other personal details. Your app gets an access token that works for one hour and is renewed for up to 30 days, after which you connect again. You can disconnect it from your app at any time.</li>
+</ul>
+<p>The sign-in URL returns HTTP 401 to a request without a token, which is how apps know to start the sign-in. More on what is stored: <a href="/usage#sign-in">optional sign-in</a>.</p>
+
+<h2 id="claude">Claude (web and desktop)</h2>
+<p>Works on every Claude plan. The Free plan allows one custom connector. Connectors you add here also show up in the Claude desktop app.</p>
+<ol>
+<li>Open <a href="https://claude.ai/customize/connectors">Customize, then Connectors</a> in Claude.</li>
+<li>Select <b>+ Add</b>, then <b>Add custom connector</b>.</li>
+<li>Paste the public URL and select <b>Continue</b>.</li>
+<li>Name it ExhibitView, choose <b>No sign-in</b> and select <b>Add</b>.</li>
+<li>In a chat, open the <b>+</b> menu, then <b>Connectors</b>, and turn ExhibitView on.</li>
+</ol>
+<p>On a Team or Enterprise plan, an owner adds it under Organization settings, then Connectors. Account or workspace policy may affect availability. Check it works: ask "Use ExhibitView to show Harvey's September 2026 funding with source links." <a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">Claude help</a></p>
+
+<h2 id="claude-code">Claude Code</h2>
+<p>One command adds it. Add <code>--scope user</code> to use it in every project, not just the current one.</p>
+<pre><code>claude mcp add --transport http exhibitview https://mcp.exhibitview.net/public/mcp</code></pre>
+<ol>
+<li>Open your terminal in any project folder and run the command above.</li>
+<li>Run <code>claude mcp list</code> and look for exhibitview marked as connected. Inside Claude Code, <code>/mcp</code> shows the same.</li>
+<li>Start Claude Code and ask your first question. Restart it or refresh discovery if the tools do not appear.</li>
+</ol>
+<p>Any server name works; older setups may use exhibitviewPublic. A mergeable config file is at <a href="/setup/claude-mcp-config.json">/setup/claude-mcp-config.json</a>. Check it works: ask "Use ExhibitView to list legaltech acquisitions announced in September 2026." <a href="https://code.claude.com/docs/en/mcp">Claude Code docs</a></p>
+
+<h2 id="chatgpt">ChatGPT</h2>
+<p>Available on plans that allow custom MCP servers. OpenAI's help center lists ChatGPT Business and Enterprise/Edu on the web, where admins and owners add them. Other plans may not show this option, and the steps may change.</p>
+<ol>
+<li>In ChatGPT on the web, open <b>Plugins</b>.</li>
+<li>Select the <b>+</b> button, then <b>Add custom MCP server</b>.</li>
+<li>Name it ExhibitView and paste the public URL under <b>Connection</b>.</li>
+<li>The server needs no sign-in, so pick no authentication if asked. Tick the risk notice and select <b>Create as a plugin</b>.</li>
+<li>Check that the ExhibitView tools are listed, then use it in a chat.</li>
+</ol>
+<p>We have not completed a full test in ChatGPT yet. Check it works: ask "Use ExhibitView to show Harvey's September 2026 funding with source links." <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">OpenAI help</a></p>
+
+<h2 id="codex">Codex CLI</h2>
+<p>One command adds it to <code>~/.codex/config.toml</code>.</p>
+<pre><code>codex mcp add exhibitview --url https://mcp.exhibitview.net/public/mcp</code></pre>
+<p>Or add these lines to <code>~/.codex/config.toml</code> yourself (also at <a href="/setup/codex-config.toml">/setup/codex-config.toml</a>):</p>
+<pre><code class="language-toml">[mcp_servers.exhibitview]
+url = "https://mcp.exhibitview.net/public/mcp"</code></pre>
+<p>Run <code>codex mcp list</code>, or type <code>/mcp</code> inside Codex, and look for exhibitview. No bearer token setting and no auth headers are needed. Check it works: ask "Use ExhibitView to summarize legaltech funding by month for 2026." <a href="https://learn.chatgpt.com/docs/extend/mcp?surface=cli">Codex docs</a></p>
+
+<h2 id="cursor">Cursor</h2>
+<p>Cursor reads MCP servers from a file called <code>mcp.json</code>. Cursor's MCP help pages now redirect to new docs, so menu names may change. The file below works either way.</p>
+<ol>
+<li>Open <code>~/.cursor/mcp.json</code> to use it in every project, or <code>.cursor/mcp.json</code> in one project. Create the file if it is missing.</li>
+<li>Paste the text below. If the file already lists servers, add only the exhibitview entry inside <code>mcpServers</code>.</li>
+<li>Save the file and reload Cursor.</li>
+<li>Open the tools list at the top of the chat panel and check the ExhibitView tools are on.</li>
+</ol>
+<pre><code class="language-json">{
+  "mcpServers": {
+    "exhibitview": {
+      "url": "https://mcp.exhibitview.net/public/mcp"
+    }
+  }
+}</code></pre>
+<p>Check it works: ask "Use ExhibitView to list legaltech conferences in the United States in 2027." <a href="https://cursor.com/docs/mcp">Cursor docs</a></p>
+
+<h2 id="vscode">VS Code and GitHub Copilot</h2>
+<p>Needs VS Code with Copilot turned on. With VS Code installed, the <a href="vscode:mcp/install?%7B%22name%22%3A%22exhibitview%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.exhibitview.net%2Fpublic%2Fmcp%22%7D">Add to VS Code</a> link does steps 1 to 3 for you.</p>
+<ol>
+<li>Open the Command Palette and run <b>MCP: Add Server</b>.</li>
+<li>Choose <b>HTTP (HTTP or Server-Sent Events)</b> and paste the public URL.</li>
+<li>Enter the server ID <code>exhibitview</code>.</li>
+<li>Choose <b>Global</b> so it works in every workspace and in Copilot CLI.</li>
+<li>Ask Copilot Chat a question, then expand the tool call to see it used exhibitview.</li>
+</ol>
+<p>No headers are needed. You can also merge <a href="/setup/copilot-mcp-config.json">/setup/copilot-mcp-config.json</a> into your config, keeping any servers already there. A full test in Copilot in VS Code is still pending. Check it works: ask "Use ExhibitView to show which acquisitions Legora announced in 2026." <a href="https://code.visualstudio.com/docs/copilot/customization/mcp-servers">VS Code docs</a></p>
+
+<h2 id="copilot-cli">Copilot CLI</h2>
+<p>Add an HTTP MCP server with the public URL, keeping your existing servers. Copilot CLI uses the same config file as VS Code, so a server added in VS Code with <b>Global</b> also works here. The ready-made config:</p>
+<pre><code class="language-json">{
+  "mcpServers": {
+    "exhibitviewPublic": {
+      "type": "http",
+      "url": "https://mcp.exhibitview.net/public/mcp"
+    }
+  }
+}</code></pre>
+<p>Restart Copilot CLI if the tools do not appear.</p>
+
+<h2 id="kiro">Kiro</h2>
+<p>One click: open the <a href="https://kiro.dev/launch/mcp/add?name=exhibitview&amp;config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.exhibitview.net%2Fpublic%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D">Add to Kiro</a> link. It adds a server named exhibitview with the public URL.</p>
+
+<h2 id="other">Windsurf, Cline and other clients</h2>
+<p>Most clients that take a remote MCP server accept the same <code>mcpServers</code> entry used for Cursor:</p>
+<pre><code class="language-json">{
+  "mcpServers": {
+    "exhibitview": {
+      "url": "https://mcp.exhibitview.net/public/mcp"
+    }
+  }
+}</code></pre>
+<p>If your client asks for a transport, choose Streamable HTTP (sometimes listed as HTTP). If it asks for authentication, choose none. If it only connects through a sign-in step, use the sign-in URL instead. The file name and menu differ between clients, so check your client's MCP docs for where the entry goes.</p>
+
+<h2>After setup</h2>
+<p>Real research calls have been tested in Claude on the web, Claude Code, Codex CLI and Copilot CLI. Copilot in VS Code and ChatGPT have not completed our end-to-end checks yet. Your assistant may have its own account requirements, plan limits or charges.</p>
+<p>A good first question: "Use ExhibitView to show Harvey September 2026 funding with source links." The <a href="/tools">tools reference</a> lists everything the server can do, and <a href="/data">data coverage and sources</a> explains what the research includes.</p>
+<p>If you get HTTP 429, you have hit the usage limit: wait for the time in Retry-After and try again. Never send passwords, secrets or confidential client or case material through your assistant.</p>
+
+<h2 id="help">Questions or help</h2>
+<p>Email <a href="mailto:growth@exhibitview.net">growth@exhibitview.net</a> if setup does not work in your assistant.</p>
+</article><nav class="docs-nav" aria-label="Documentation"><span>Docs:</span><a href="/">Home</a><a href="/setup">Setup guides</a><a href="/tools">Tools reference</a><a href="/data">Data and sources</a><a href="/usage">Usage and analytics</a><a href="/terms">Terms of use</a></nav></main></html>

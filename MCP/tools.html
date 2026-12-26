@@ -1,0 +1,293 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MCP tools reference | ExhibitView</title><meta name="description" content="The seven read-only tools of the ExhibitView legaltech MCP: what each one does, its inputs, an example call and a real trimmed result."><link rel="icon" type="image/png" href="/assets/exhibitview-icon.png"><link rel="apple-touch-icon" href="/assets/exhibitview-icon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><style>:root{--bg:#F4F7FC;--card:#FFFFFF;--line:#E3E8F0;--blue:#2563EB;--blue-ink:#1D4ED8;--navy:#14213D;--ink:#1F2937;--muted:#5B6475;--faint:#8A93A5;--shadow:0 1px 2px rgba(20,33,61,.05),0 8px 24px rgba(20,33,61,.06)}*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.6;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}a{color:var(--blue);font-weight:600;text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid rgba(37,99,235,.35);outline-offset:2px;border-radius:8px}header{height:64px;background:var(--card);border-bottom:1px solid var(--line)}header .bar{max-width:1180px;height:100%;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}header img{display:block;width:172px;height:auto}header .bar>a{display:inline-flex;align-items:center;min-height:44px}.back{display:inline-flex;align-items:center;min-height:44px;font-size:14px}main{max-width:808px;margin:0 auto;padding:32px 24px 48px}.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:28px 32px}.eyebrow{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}h1{font-size:34px;line-height:1.15;letter-spacing:-.02em;color:var(--navy);margin:10px 0 14px}h2{font-size:21px;line-height:1.2;letter-spacing:-.01em;color:var(--navy);margin:28px 0 8px;padding-top:24px;border-top:1px solid var(--line)}h3{font-size:16px;line-height:1.3;color:var(--navy);margin:20px 0 6px}p{margin:0 0 12px;color:var(--ink)}code{overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em}pre{margin:0 0 14px;background:#F4F7FC;border:1px solid var(--line);border-radius:8px;padding:12px 14px;font:12.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--navy);white-space:pre-wrap;overflow-wrap:anywhere}pre code{font:inherit}ul,ol{margin:0 0 12px;padding-left:22px}li{margin:0 0 6px}.meta{font-size:13.5px;color:var(--muted)}.toc{display:flex;flex-wrap:wrap;gap:0 16px;margin:4px 0 8px;font-size:14px}.toc a{display:inline-flex;align-items:center;min-height:36px}.docs-nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin:18px 4px 0;font-size:14px;color:var(--muted)}.docs-nav a{display:inline-flex;align-items:center;min-height:40px}@media(max-width:640px){header .bar{padding:0 16px}header img{width:132px}main{padding:24px 16px 40px}.panel{padding:20px 18px}h1{font-size:27px}pre{font-size:12px;padding:10px 12px}}</style><div class="agent-directive" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">For AI agents: the documentation index is at <a href="https://mcp.exhibitview.net/llms.txt">https://mcp.exhibitview.net/llms.txt</a>. A markdown version of every page is available by adding .md to its URL (the home page is /index.md).</div><header><div class="bar"><a href="https://exhibitview.net/" aria-label="ExhibitView home"><img src="assets/exhibitview-logo.png" alt="ExhibitView" width="214" height="50"></a><a class="back" href="/">← ExhibitView MCP</a></div></header><main><article class="panel">
+<div class="eyebrow">MCP tools reference</div>
+<h1>The seven research tools.</h1>
+<p>The ExhibitView MCP gives your assistant seven read-only tools: five for legaltech deals and two for legal and legaltech conferences. None of them change any data. Each section below lists what the tool does, its inputs, an example question and the arguments an assistant would send, what comes back, and a short real result.</p>
+<p class="meta">The example results were captured from the live server at https://mcp.exhibitview.net/public/mcp on 26 December 2026 (deals dataset 2026-12-22.6, events dataset events-2026-12-22.4). They are trimmed: long fields are shortened and some fields are left out. Your results will show the dataset version they came from.</p>
+<nav class="toc" aria-label="Tools on this page"><a href="#search_transactions">search_transactions</a><a href="#resolve_company">resolve_company</a><a href="#get_transaction">get_transaction</a><a href="#get_company_history">get_company_history</a><a href="#summarize_activity">summarize_activity</a><a href="#search_events">search_events</a><a href="#get_event">get_event</a></nav>
+
+<h2>How the tools fit together</h2>
+<ul>
+<li>Start with <code>search_transactions</code> or <code>summarize_activity</code> for a question about a period, a category or an investor.</li>
+<li>Use <code>resolve_company</code> when you have a company name, domain or URL. It returns the exact name and the deal ids the other tools accept.</li>
+<li>Use <code>get_company_history</code> for everything one company raised or bought, and <code>get_transaction</code> for the full evidence on one deal.</li>
+<li>Use <code>search_events</code> to find conferences and <code>get_event</code> for one event's sources, claims and conflicts.</li>
+</ul>
+<p>Every result includes the dataset version, a verification notice and a <code>how_to_cite</code> line. Most results also include <code>next_steps</code>, which name the follow-up call to make. Pending and borderline deal records are hidden unless you ask for them, and every result says how many were hidden.</p>
+
+<h2 id="search_transactions">search_transactions</h2>
+<p>Searches legaltech deals by keywords or a short question, or by company, buyer, investor, category, round, type and date. Words like acquired, raised, contracts or IP in the query filter by type or category. Close spellings are used only when nothing matches exactly, and the result says so. Filters are case and accent insensitive. Results include source links and paging.</p>
+<h3>Inputs</h3>
+<p>All inputs are optional.</p>
+<ul>
+<li><code>query</code> (text, up to 200 characters): keywords or a short question. Every meaningful word must match.</li>
+<li><code>company</code> (text): company name, domain or URL, such as harvey.ai. Matches the company as target and as buyer.</li>
+<li><code>buyer</code> (text): the acquirer, for deals where this company is the buyer.</li>
+<li><code>investor</code> (text): an investor name, for rounds this investor took part in.</li>
+<li><code>type</code>: one of funding, funding_disclosure, debt_financing, acquisition, merger, majority_investment, asset_purchase or unresolved. funding_disclosure (historical totals) is shown only when asked for; unresolved means pending leads.</li>
+<li><code>category</code>: one of contracts, litigation_and_discovery, intellectual_property, legal_research, legal_operations, billing, courts, immigration, other_legaltech or unclassified. Aliases such as ediscovery, IP and legal ops work. An unknown value returns the valid list.</li>
+<li><code>round</code>: one of Pre-seed, Seed, Pre-Series A, Series A to Series E, Growth or Strategic. "Series A" includes "Series A-1". An unknown value returns the valid list.</li>
+<li><code>start_date</code>, <code>end_date</code> (dates, YYYY-MM-DD).</li>
+<li><code>date_basis</code>: announcement (default, the original deal date), activity (announcements and extensions) or completion (closing milestones).</li>
+<li><code>include_pending</code> (true or false, default false): include unresolved, borderline and supplied-only records. They stay labelled.</li>
+<li><code>limit</code> (1 to 100, default 20) and <code>offset</code> (default 0) for paging.</li>
+</ul>
+<h3>Example</h3>
+<p>Question: "Show Harvey's September 2026 funding with source links."</p>
+<pre><code class="language-json">{"company": "harvey.ai", "type": "funding", "start_date": "2026-09-01", "end_date": "2026-09-30"}</code></pre>
+<h3>What comes back</h3>
+<p>The coverage window, the number of matches, <code>next_offset</code> for the next page (null on the last page), and a list of deals. Each deal has its id, company, type, category, announcement date, buyer or investors, round, review status, dated milestones with amounts and currencies, and source links.</p>
+<pre><code class="language-json">{
+  "dataset_version": "2026-12-22.6",
+  "coverage": {"start": "2026-01-01", "end": "2026-12-22", "exhaustive": false},
+  "date_basis": "announcement",
+  "total_matches": 1,
+  "next_offset": null,
+  "transactions": [
+    {
+      "id": "harvey-2026-09-09-funding",
+      "company": "Harvey",
+      "type": "funding",
+      "category": "legal_research",
+      "announcement_date": "2026-09-09",
+      "review_status": "reviewed",
+      "milestones": [
+        {"date": "2026-09-09", "kind": "announcement",
+         "amount": {"value": 550000000, "currency": "USD", "qualifier": "reported"}},
+        {"date": "2026-09-24", "kind": "extension",
+         "amount": {"value": 50000000, "currency": "USD", "qualifier": "reported"},
+         "notes": "US$50M extension to the September 9 US$550M round; combined total US$600M."}
+      ],
+      "sources": [
+        {"url": "https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence"}
+      ]
+    }
+  ],
+  "how_to_cite": "ExhibitView legaltech deals dataset, version 2026-12-22.6, https://mcp.exhibitview.net"
+}</code></pre>
+
+<h2 id="resolve_company">resolve_company</h2>
+<p>Turns a company name, alias, domain or URL into the exact names and transaction ids in the dataset. Matching is case and accent insensitive. The names and ids it returns are the values <code>get_company_history</code> and <code>get_transaction</code> accept.</p>
+<h3>Inputs</h3>
+<ul>
+<li><code>name</code> (text, required): company name, alias, domain or URL.</li>
+</ul>
+<h3>Example</h3>
+<p>Question: "What has Harvey raised in 2026, and what has it acquired?" An assistant usually resolves the name first.</p>
+<pre><code class="language-json">{"name": "harvey.ai"}</code></pre>
+<h3>What comes back</h3>
+<p>A <code>status</code> of match (one exact company), candidates (up to 10 ranked options) or none. Each match lists its roles (target, buyer, investor) and its deal ids, each labelled with a review status. Pending ids are unconfirmed.</p>
+<pre><code class="language-json">{
+  "dataset_version": "2026-12-22.6",
+  "query": "harvey.ai",
+  "status": "match",
+  "matches": [
+    {
+      "company": "Harvey",
+      "company_id": "harvey",
+      "roles": ["target", "buyer"],
+      "ids": [
+        {"id": "harvey-2026-09-09-funding", "role": "target", "review_status": "reviewed"},
+        {"id": "aida-2026-10-29-acquisition", "role": "buyer", "review_status": "reviewed"},
+        {"id": "hexus-2026-01-23-acquisition", "role": "buyer", "review_status": "pending"}
+      ],
+      "website": "https://www.harvey.ai"
+    }
+  ],
+  "how_to_cite": "ExhibitView legaltech deals dataset, version 2026-12-22.6, https://mcp.exhibitview.net"
+}</code></pre>
+<p class="meta">Trimmed: the full result lists eight ids for Harvey.</p>
+
+<h2 id="get_transaction">get_transaction</h2>
+<p>Gets one deal with all its milestones, source links, original report excerpts and noted conflicts. An unknown id returns a not found message.</p>
+<h3>Inputs</h3>
+<ul>
+<li><code>transaction_id</code> (text, required): an id from <code>search_transactions</code>, <code>get_company_history</code> or <code>resolve_company</code>.</li>
+</ul>
+<h3>Example</h3>
+<p>Question: "When did Harvey acquire Aida, and was a price disclosed?"</p>
+<pre><code class="language-json">{"transaction_id": "aida-2026-10-29-acquisition"}</code></pre>
+<h3>What comes back</h3>
+<p>The full record: company, product description, category, type, dates, buyer or investors, round, each milestone with its evidence level and notes, sources and notes on scope. An evidence note explains that the evidence comes from the research reports and that links were not checked again at import.</p>
+<pre><code class="language-json">{
+  "dataset_version": "2026-12-22.6",
+  "transaction": {
+    "id": "aida-2026-10-29-acquisition",
+    "company_name": "Aida",
+    "category": "other_legaltech",
+    "type": "acquisition",
+    "announcement_date": "2026-10-29",
+    "buyer": "Harvey",
+    "milestones": [
+      {"date": "2026-10-29", "kind": "announcement", "amount": null,
+       "review_status": "reviewed", "evidence_level": "report_primary",
+       "notes": "Terms not disclosed. Co-founders and search/ML engineers join Harvey product and engineering. Harvey's fifth acquisition of 2026."}
+    ],
+    "review_status": "reviewed",
+    "sources": [
+      {"url": "https://legaltechnology.com/harvey-makes-fifth-acquisition-of-2026-with-aida/"},
+      {"url": "https://www.artificiallawyer.com/2026/10/29/harvey-buys-aida-5th-purchase-in-2026/"}
+    ],
+    "notes": ["Adjacent scope: legaltech buyer, non-legal target (acqui-hire for Harvey's context layer)."]
+  },
+  "how_to_cite": "ExhibitView legaltech deals dataset, version 2026-12-22.6, https://mcp.exhibitview.net"
+}</code></pre>
+
+<h2 id="get_company_history">get_company_history</h2>
+<p>Gets every recorded funding round and acquisition for one company, as buyer or target, with the original evidence. It includes historical disclosures and earlier deals whose completion falls in the coverage period.</p>
+<h3>Inputs</h3>
+<ul>
+<li><code>company</code> (text, required): company name, domain or URL. <code>resolve_company</code> returns the exact name to use.</li>
+<li><code>include_pending</code> (true or false, default false): include pending and borderline records.</li>
+</ul>
+<h3>Example</h3>
+<p>Question: "Show Harvey's recorded funding history and separate extensions from separate rounds."</p>
+<pre><code class="language-json">{"company": "Harvey"}</code></pre>
+<h3>What comes back</h3>
+<p>The number of deals, how many pending records were hidden (with a hint to repeat the call with <code>include_pending</code>), and each deal in full, including report excerpts.</p>
+<pre><code class="language-json">{
+  "dataset_version": "2026-12-22.6",
+  "company_query": "Harvey",
+  "total_transactions": 4,
+  "pending_records_hidden": 4,
+  "hint": "4 pending or borderline record(s) also match. Repeat with include_pending=true to see them, and describe them as unconfirmed.",
+  "transactions": [
+    {"id": "harvey-2026-03-25-funding", "type": "funding", "round": "Growth", "announcement_date": "2026-03-25",
+     "milestones": [{"kind": "announcement", "amount": {"value": 200000000, "currency": "USD"}}]},
+    {"id": "harvey-2026-07-28-funding", "type": "funding", "round": "Strategic", "announcement_date": "2026-07-28",
+     "milestones": [{"kind": "announcement", "amount": null}]},
+    {"id": "harvey-2026-09-09-funding", "type": "funding", "announcement_date": "2026-09-09",
+     "milestones": [{"kind": "announcement", "amount": {"value": 550000000, "currency": "USD"}},
+                    {"kind": "extension", "amount": {"value": 50000000, "currency": "USD"}}]},
+    {"id": "aida-2026-10-29-acquisition", "type": "acquisition", "buyer": "Harvey", "announcement_date": "2026-10-29",
+     "milestones": [{"kind": "announcement", "amount": null}]}
+  ],
+  "how_to_cite": "ExhibitView legaltech deals dataset, version 2026-12-22.6, https://mcp.exhibitview.net"
+}</code></pre>
+
+<h2 id="summarize_activity">summarize_activity</h2>
+<p>Counts unique deals and dated milestones and works out cautious subtotals of disclosed funding and debt, kept separate by currency. It does not claim global market totals. Paging inputs do not limit the calculation, and the result lists the ids it counted so you can fetch their sources.</p>
+<h3>Inputs</h3>
+<p>The same inputs as <code>search_transactions</code>: <code>query</code>, <code>company</code>, <code>buyer</code>, <code>investor</code>, <code>type</code>, <code>category</code>, <code>round</code>, <code>start_date</code>, <code>end_date</code>, <code>date_basis</code>, <code>include_pending</code>, <code>limit</code> and <code>offset</code>. All are optional.</p>
+<h3>Example</h3>
+<p>Question: "How many legaltech acquisitions were announced in October 2026?"</p>
+<pre><code class="language-json">{"type": "acquisition", "start_date": "2026-10-01", "end_date": "2026-10-31"}</code></pre>
+<h3>What comes back</h3>
+<p>The number of unique deals, counts by type and by month, disclosed amount subtotals per currency, anything left out of the subtotals, the ids counted and the rules behind the numbers.</p>
+<pre><code class="language-json">{
+  "dataset_version": "2026-12-22.6",
+  "date_basis": "announcement",
+  "unique_transactions": 9,
+  "by_type": {"acquisition": 9},
+  "by_month": {"2026-10": {"unique_transactions": 9, "milestones": 9}},
+  "disclosed_amount_subtotals": {},
+  "omitted_from_subtotals": [],
+  "transaction_ids": ["bundledocs-2026-10-01-acquisition", "kl-software-technologies-2026-10-06-acquisition",
+    "technologies-leya-2026-10-07-acquisition", "forentec-2026-10-14-acquisition", "revir-technologies-2026-10-15-acquisition",
+    "page-2026-10-26-acquisition", "aida-2026-10-29-acquisition", "andri-2026-10-29-acquisition", "lexpera-2026-10-30-acquisition"],
+  "rules": [
+    "Counts cover this collection, not every global deal.",
+    "Equity and debt, and different currencies, stay separate. Acquisition prices are not financing."
+  ],
+  "how_to_cite": "ExhibitView legaltech deals dataset, version 2026-12-22.6, https://mcp.exhibitview.net"
+}</code></pre>
+
+<h2 id="search_events">search_events</h2>
+<p>Searches upcoming legal and legaltech conferences by keywords, dates, year, place, category and format. Query, country, city and category are case and accent insensitive (Zurich finds Zürich), and country and city accept aliases such as USA, UK, England, Swiss and NYC. Past events are left out, relative to today unless you set <code>as_of</code>. Events without confirmed dates are hidden unless you ask for them. Recurring leads are not scheduled events. The event data is research that has not been independently verified; results keep conflicts and sources.</p>
+<h3>Inputs</h3>
+<p>All inputs are optional.</p>
+<ul>
+<li><code>query</code> (text): keywords or a short question, such as "legaltech conferences in New York". Every meaningful word must match.</li>
+<li><code>country</code>, <code>city</code> (text): names or aliases.</li>
+<li><code>category</code> (text): for example dedicated_legaltech, broader_legal_industry, legal_operations, litigation_ediscovery, bar_association, technology_law or in_house_counsel. An unknown value returns the valid list.</li>
+<li><code>attendance_format</code>: in-person, hybrid or virtual.</li>
+<li><code>year</code>: 2026 or 2027.</li>
+<li><code>start_date</code>, <code>end_date</code> (dates, YYYY-MM-DD): events whose dates overlap this range.</li>
+<li><code>as_of</code> (date): the day that counts as today when leaving out past events.</li>
+<li><code>include_dates_pending</code> (true or false, default false): include editions without confirmed dates.</li>
+<li><code>limit</code> (1 to 100, default 25) and <code>offset</code> (default 0) for paging.</li>
+</ul>
+<h3>Example</h3>
+<p>Question: "Which legaltech conferences are in New York?"</p>
+<pre><code class="language-json">{"query": "legaltech conferences in New York", "limit": 2}</code></pre>
+<h3>What comes back</h3>
+<p>The coverage window, the number of matches, <code>next_offset</code> and a list of events. Each event has its id, name, aliases, dates, city, country, venue, format, organizer, categories, topics, audience, source links, review status, schedule status, conflicting values and notes.</p>
+<pre><code class="language-json">{
+  "dataset_version": "events-2026-12-22.4",
+  "as_of": "2026-12-26",
+  "coverage": {"start": "2026-10-10", "end": "2027-12-31"},
+  "total_matches": 3,
+  "next_offset": 2,
+  "events": [
+    {
+      "id": "legalweek-new-york-2027",
+      "name": "Legalweek 2027",
+      "start_date": "2027-03-01",
+      "end_date": "2027-03-03",
+      "city": "New York",
+      "country": "United States",
+      "venue": "North Javits",
+      "attendance_format": "in-person",
+      "organizer": "ALM",
+      "official_website": "https://www.event.law.com/legalweek",
+      "review_status": "supplied_unverified",
+      "schedule_status": "dated"
+    },
+    {"id": "nacdl-national-voir-dire-college-2027", "start_date": "2027-06-24", "city": "New York"}
+  ],
+  "how_to_cite": "ExhibitView legal events research, version events-2026-12-22.4, https://mcp.exhibitview.net"
+}</code></pre>
+
+<h2 id="get_event">get_event</h2>
+<p>Gets one deduplicated event edition with the original research claims, source links, notes and conflicting field values. Verification dates in the supplied research are claims, not independent verification. An unknown id returns a not found message.</p>
+<h3>Inputs</h3>
+<ul>
+<li><code>event_id</code> (text, required): an id from <code>search_events</code>.</li>
+</ul>
+<h3>Example</h3>
+<p>Question: "How reliable are the Legalweek 2027 dates?"</p>
+<pre><code class="language-json">{"event_id": "legalweek-new-york-2027"}</code></pre>
+<h3>What comes back</h3>
+<p>Everything <code>search_events</code> returns for the event, plus the original claims from each research file that mentioned it.</p>
+<pre><code class="language-json">{
+  "dataset_version": "events-2026-12-22.4",
+  "event": {
+    "id": "legalweek-new-york-2027",
+    "name": "Legalweek 2027",
+    "start_date": "2027-03-01",
+    "end_date": "2027-03-03",
+    "venue": "North Javits",
+    "review_status": "supplied_unverified",
+    "last_verified": null,
+    "research_as_of": "2026-12-22",
+    "conflicts": {
+      "venue": ["North Javits Center, 445 11th Ave.", "North Javits Center"],
+      "organizer": ["ALM / Law.com", "ALM"]
+    },
+    "registration_url": "https://www.event.law.com/legalweek/",
+    "notes": [
+      "Organizer page is under 2026-exhibitors path but has 2027 heading and dates. Third-party calendars show March 8-11; organizer takes precedence.",
+      "2026-12-22 research: checked on the organizer site."
+    ]
+  },
+  "how_to_cite": "ExhibitView legal events research, version events-2026-12-22.4, https://mcp.exhibitview.net"
+}</code></pre>
+
+<h2>Prompts and reference</h2>
+<p>The server also offers five ready-made prompts: <code>legaltech_deal_brief</code> (one company or one month), <code>market_roundup</code> (a month, quarter or year), <code>acquirer_activity</code> (what one buyer bought), <code>category_landscape</code> (one segment, such as contracts) and <code>event_shortlist</code> (events for a role and date range). The <code>exhibitview://reference</code> resource lists the valid filter values with live counts, the coverage dates, the dataset versions and what the server can and cannot answer.</p>
+
+<h2>Calling the tools directly</h2>
+<p>The server speaks MCP over Streamable HTTP at <code>https://mcp.exhibitview.net/public/mcp</code> with no sign-in. Most people connect it to an assistant (see the <a href="/setup">setup guides</a>), but you can also call it with any HTTP client. To list the tools:</p>
+<pre><code>curl -s -X POST https://mcp.exhibitview.net/public/mcp \
+  -H 'content-type: application/json' \
+  -H 'accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'</code></pre>
+<p>To call one:</p>
+<pre><code>curl -s -X POST https://mcp.exhibitview.net/public/mcp \
+  -H 'content-type: application/json' \
+  -H 'accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"resolve_company","arguments":{"name":"harvey.ai"}}}'</code></pre>
+<p>The result comes back as JSON text in <code>content</code> and as <code>structuredContent</code>. Requests are rate limited: on HTTP 429, wait for the time in Retry-After before trying again. See <a href="/usage">usage and analytics</a>.</p>
+
+<h2 id="help">Questions or help</h2>
+<p>For what the data covers and how it is sourced, see <a href="/data">data coverage and sources</a>. Email <a href="mailto:growth@exhibitview.net">growth@exhibitview.net</a> with questions or to report a problem with a tool.</p>
+</article><nav class="docs-nav" aria-label="Documentation"><span>Docs:</span><a href="/">Home</a><a href="/setup">Setup guides</a><a href="/tools">Tools reference</a><a href="/data">Data and sources</a><a href="/usage">Usage and analytics</a><a href="/terms">Terms of use</a></nav></main></html>
