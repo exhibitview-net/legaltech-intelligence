@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ExhibitView Legaltech Intelligence</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <img class="wordmark" src="icons/wordmark.png" alt="ExhibitView" width="120" height="28">
+    <span class="tag">Legaltech intelligence</span>
+  </header>
+
+  <form id="search-form" class="search" role="search" autocomplete="off">
+    <label class="sr-only" for="search-input">Search legaltech deals and events</label>
+    <input id="search-input" type="search" name="q" maxlength="200" placeholder="Search legaltech deals and events" spellcheck="false">
+    <button type="submit">Search</button>
+  </form>
+  <p class="examples" id="examples">Try
+    <button type="button" class="example" data-q="Legora">Legora</button>
+    <button type="button" class="example" data-q="contract review">contract review</button>
+    <button type="button" class="example" data-q="Legalweek">Legalweek</button>
+  </p>
+
+  <main>
+    <section id="search-results" class="panel" hidden aria-live="polite">
+      <div class="panel-head">
+        <h2>Search results</h2>
+        <button type="button" id="clear-search" class="link-button">Clear</button>
+      </div>
+      <div id="search-body"></div>
+    </section>
+
+    <section id="site-panel" class="panel" aria-live="polite">
+      <div class="panel-head">
+        <h2>This site</h2>
+        <span id="site-domain" class="domain"></span>
+      </div>
+      <div id="site-body"></div>
+    </section>
+
+    <div id="permission-box" class="notice" hidden>
+      <p>The extension needs your permission to read data from mcp.exhibitview.net.</p>
+      <button type="button" id="grant-permission" class="primary">Allow access</button>
+    </div>
+  </main>
+
+  <footer class="bottom">
+    <a id="data-by" href="https://mcp.exhibitview.net/?utm_source=extension" target="_blank" rel="noopener">Data by ExhibitView</a>
+    <span id="dataset" class="dataset"></span>
+  </footer>
+
+  <script src="api.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
