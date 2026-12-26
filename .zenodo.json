@@ -1,0 +1,41 @@
+{
+  "title": "Legaltech deals and legal conferences (ExhibitView)",
+  "upload_type": "dataset",
+  "version": "deals 2026-12-22.6, events events-2026-12-22.4",
+  "publication_date": "2026-12-22",
+  "description": "<p>181 reviewed legaltech funding rounds, acquisitions and related deals announced from 2026-01-01 to 2026-12-22, and 105 dated legal and legaltech conferences from 2026-10-14 to 2027-12-13, each with source links. Compiled by ExhibitView from public sources such as company announcements, legal industry news and organizer pages. Amounts stay in their original currency and undisclosed amounts stay blank. Event records are research, not independent verification: confirm details with the organizer. Not every deal or event is included. The same research is available to AI assistants through a free MCP server and a REST API at https://mcp.exhibitview.net. Updated every two weeks.</p><p>Files: deals.csv and deals.json (reviewed legaltech deals), events.csv and events.json (dated legal conferences), in the datasets/ folder. Code in the repository is under the MIT License.</p>",
+  "creators": [
+    {
+      "name": "ExhibitView"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "legal",
+    "legaltech",
+    "legal technology",
+    "funding",
+    "venture capital",
+    "mergers and acquisitions",
+    "conferences",
+    "events"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mcp.exhibitview.net",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://mcp.exhibitview.net/data",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/exhibitview-net/legaltech-intelligence",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

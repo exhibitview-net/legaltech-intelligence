@@ -1,0 +1,240 @@
+{
+  "title": "Legaltech deals and legal conferences",
+  "id": "exhibitview/legaltech-deals-and-legal-conferences",
+  "subtitle": "Legaltech funding, acquisitions and legal conferences, with sources",
+  "description": "181 reviewed legaltech funding rounds, acquisitions and related deals announced from 2026-01-01 to 2026-12-22, and 105 dated legal and legaltech conferences from 2026-10-14 to 2027-12-13, each with source links. Compiled by ExhibitView from public sources such as company announcements, legal industry news and organizer pages. Amounts stay in their original currency and undisclosed amounts stay blank. Event records are research, not independent verification: confirm details with the organizer. Not every deal or event is included. The same research is available to AI assistants through a free MCP server and a REST API at https://mcp.exhibitview.net. Updated every two weeks.",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "law",
+    "business",
+    "finance",
+    "investing",
+    "events"
+  ],
+  "resources": [
+    {
+      "path": "deals.csv",
+      "description": "Reviewed legaltech deals, one row per deal.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "description": "Stable record id, as used by the MCP tools and the REST API",
+            "type": "string"
+          },
+          {
+            "name": "company_name",
+            "description": "Company that raised money or was acquired",
+            "type": "string"
+          },
+          {
+            "name": "company_id",
+            "description": "Stable company id",
+            "type": "string"
+          },
+          {
+            "name": "website",
+            "description": "Company website",
+            "type": "string"
+          },
+          {
+            "name": "product",
+            "description": "What the company makes",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "description": "Legal technology segment",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "description": "funding, funding_disclosure (historical totals), debt_financing, acquisition, merger, majority_investment or asset_purchase",
+            "type": "string"
+          },
+          {
+            "name": "round",
+            "description": "Funding round label (Seed, Series A and so on), blank for acquisitions",
+            "type": "string"
+          },
+          {
+            "name": "announcement_date",
+            "description": "Date the deal was first announced (YYYY-MM-DD)",
+            "type": "string"
+          },
+          {
+            "name": "completion_date",
+            "description": "Date an acquisition was reported complete, if any",
+            "type": "string"
+          },
+          {
+            "name": "buyer",
+            "description": "Acquirer, for acquisitions and mergers",
+            "type": "string"
+          },
+          {
+            "name": "investors",
+            "description": "Investors named in the sources",
+            "type": "string"
+          },
+          {
+            "name": "amount_value",
+            "description": "First disclosed amount, in its original currency; blank when undisclosed",
+            "type": "number"
+          },
+          {
+            "name": "amount_currency",
+            "description": "ISO currency code of amount_value",
+            "type": "string"
+          },
+          {
+            "name": "amount_qualifier",
+            "description": "reported, approximate or lower_bound",
+            "type": "string"
+          },
+          {
+            "name": "amount_milestone",
+            "description": "Which milestone the amount belongs to (announcement, extension, completion)",
+            "type": "string"
+          },
+          {
+            "name": "milestones",
+            "description": "Number of dated milestones (full detail in deals.json)",
+            "type": "integer"
+          },
+          {
+            "name": "source_urls",
+            "description": "Source links, separated by \" | \"",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "description": "Research notes, separated by \" | \"",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "deals.json",
+      "description": "The same deals with every milestone, source and note."
+    },
+    {
+      "path": "events.csv",
+      "description": "Dated legal and legaltech conferences, one row per edition.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "description": "Stable record id, as used by the MCP tools and the REST API",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "description": "Conference name and edition",
+            "type": "string"
+          },
+          {
+            "name": "edition_year",
+            "description": "Edition year",
+            "type": "integer"
+          },
+          {
+            "name": "start_date",
+            "description": "First day (YYYY-MM-DD)",
+            "type": "string"
+          },
+          {
+            "name": "end_date",
+            "description": "Last day (YYYY-MM-DD)",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "description": "City",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "description": "Country",
+            "type": "string"
+          },
+          {
+            "name": "venue",
+            "description": "Venue",
+            "type": "string"
+          },
+          {
+            "name": "attendance_format",
+            "description": "in-person, hybrid or virtual",
+            "type": "string"
+          },
+          {
+            "name": "organizer",
+            "description": "Organizer",
+            "type": "string"
+          },
+          {
+            "name": "official_website",
+            "description": "Official event website",
+            "type": "string"
+          },
+          {
+            "name": "registration_url",
+            "description": "Registration page",
+            "type": "string"
+          },
+          {
+            "name": "categories",
+            "description": "Event categories, separated by \" | \"",
+            "type": "string"
+          },
+          {
+            "name": "topics",
+            "description": "Topics, separated by \" | \"",
+            "type": "string"
+          },
+          {
+            "name": "audience",
+            "description": "Intended audience, separated by \" | \"",
+            "type": "string"
+          },
+          {
+            "name": "conflicting_fields",
+            "description": "Fields where research sources disagree; every version is in events.json under conflicts",
+            "type": "string"
+          },
+          {
+            "name": "review_status",
+            "description": "Always supplied_unverified: research, not independent verification",
+            "type": "string"
+          },
+          {
+            "name": "research_as_of",
+            "description": "Date of the research this record comes from",
+            "type": "string"
+          },
+          {
+            "name": "source_urls",
+            "description": "Source links, separated by \" | \"",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "description": "Research notes, separated by \" | \"",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "events.json",
+      "description": "The same events with conflicting values and notes."
+    }
+  ]
+}

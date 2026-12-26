@@ -20,6 +20,7 @@ Authentication: NONE. No token, API key, account, sign-in or environment variabl
 
 - Tools: search_transactions, get_transaction, get_company_history, summarize_activity, search_events, get_event, resolve_company (matches a company name to its record). All read-only.
 - Prompts: legaltech_deal_brief, market_roundup, acquirer_activity, category_landscape, event_shortlist. A reference resource lists the valid categories and round labels.
+- Calendar feed: subscribe to upcoming legal conferences at webcal://mcp.exhibitview.net/events.ics (or the https URL https://mcp.exhibitview.net/events.ics for Google Calendar). iCalendar format, one event per conference, with organizer links.
 - At a glance: free, read-only, no account. Deals cover January 1 to December 22, 2026; events research covers October 2026 to December 2027. Updated every two weeks. Not every deal is included.
 
 ## Setup by assistant
