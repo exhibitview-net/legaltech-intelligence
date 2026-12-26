@@ -63,6 +63,14 @@ Why: Muse (platform.muse.ai) asks the submitter to prove they run the MCP host b
 2. `npx wrangler secret put MUSE_CHALLENGE` and paste the token, or the whole `muse-challenge=<token>` line from the portal. For a renewal overlap, paste both tokens separated by a comma.
 3. Check: `curl -i https://mcp.exhibitview.net/.well-known/muse-challenge/<token>` returns 200 and only `muse-challenge=<token>`. Any other token, and every token while the secret is unset, returns 404. Then click Verify in the portal.
 
+## REST API for Power Platform
+
+Why: Power Platform connectors (Power Automate, Power Apps) call plain REST operations described in an OpenAPI 2.0 file and can't speak MCP. Microsoft does not accept MCP-type connectors from independent publishers, so the connector in `power-platform-connector/` (repo root) calls `/api/v1/*` instead. Each GET maps to one MCP tool and runs the same query code (`worker/rest.ts`, tests in `test/rest.test.ts`). Read-only, no auth, no CORS, the same per-IP limits as the MCP (one shared budget, `worker/limits.ts`) and the same `MCP_PAUSED` switch. Pausing the MCP also pauses the API, which breaks the connector for its users while paused.
+
+1. One time: add `"/api/v1"` and `"/api/v1/*"` to `assets.run_worker_first` in `wrangler.jsonc` (as in `wrangler.example.jsonc`) and deploy. Without them the static site answers with 404.
+2. Check: `curl -s 'https://mcp.exhibitview.net/api/v1/deals?company=harvey.ai&limit=1'` returns JSON with `transactions`, and `curl -s https://mcp.exhibitview.net/api/v1/events/legalweek-new-york-2027` returns an `event` (or a JSON 404 if that id is gone).
+3. The connector's response schemas must keep matching the answers: `test/rest.test.ts` checks every deal and event against `power-platform-connector/ExhibitView Legaltech Intelligence/apiDefinition.swagger.json`. If a data update adds a field type the schema doesn't allow (a new null, for example), that test fails; fix the schema and send the connector update to Microsoft as a pull request.
+
 ## Optional OAuth sign-in
 
 Why: some directories (Perplexity's connector directory) only list servers that use per-user authorization or a tenant allowlist. `/mcp/oauth` serves the same seven read-only tools as `/public/mcp`, behind an OAuth 2.1 bearer token. The public endpoint does not change and needs no token. Code: `worker/oauth.ts`, on Cloudflare's `@cloudflare/workers-oauth-provider`. Tests: `test/oauth.test.ts`.
