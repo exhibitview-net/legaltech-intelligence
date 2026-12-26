@@ -34,7 +34,13 @@ export const ACCESS_TOKEN_TTL=3600; // 1 hour
 export const REFRESH_TOKEN_TTL=30*24*3600; // 30 days from sign-in, rotated on every use
 // Perplexity's documented connector callbacks, for reference when setting OAUTH_REDIRECT_ALLOWLIST.
 export const PERPLEXITY_CALLBACKS=['https://www.perplexity.ai/rest/connections/oauth_callback','https://enterprise.perplexity.ai/rest/connections/oauth_callback'];
+// Muse's callbacks, for the same purpose: DCR registrations use agent.meta.ai, its client metadata document
+// (https://muse.ai/oauth/client.json) names muse.ai, and the developer portal's sign-in test uses platform.muse.ai.
+export const MUSE_CALLBACKS=['https://agent.meta.ai/api/hatch/oauth/callback','https://muse.ai/api/hatch/oauth/callback','https://platform.muse.ai/oauth/credential-test/callback'];
 const PERPLEXITY_ORIGINS=['https://www.perplexity.ai','https://perplexity.ai','https://enterprise.perplexity.ai'];
+// Browser origins allowed on /mcp/oauth only, in case a client calls from its web app rather than its servers.
+const MUSE_ORIGINS=['https://muse.ai','https://agent.meta.ai','https://platform.muse.ai'];
+const OAUTH_CLIENT_ORIGINS=[...PERPLEXITY_ORIGINS,...MUSE_ORIGINS];
 const PRM='/.well-known/oauth-protected-resource';
 
 export const isOAuthPath=(path:string)=>path===OAUTH_MCP_PATH||path.startsWith('/oauth/')||path===PRM||path.startsWith(PRM+'/')||path==='/.well-known/oauth-authorization-server';
@@ -53,7 +59,7 @@ function provider(origin:string,serve:Serve){
   if(p)return p;
   p=new OAuthProvider<any>({
     apiRoute:origin+OAUTH_MCP_PATH,
-    apiHandler:{fetch:(request:Request,env:any)=>serve(request,env,PERPLEXITY_ORIGINS)},
+    apiHandler:{fetch:(request:Request,env:any)=>serve(request,env,OAUTH_CLIENT_ORIGINS)},
     defaultHandler:{fetch:(request:Request,env:any)=>authorize(request,env)} as any,
     authorizeEndpoint:AUTHORIZE_PATH,
     tokenEndpoint:TOKEN_PATH,

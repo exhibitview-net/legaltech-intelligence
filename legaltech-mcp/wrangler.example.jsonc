@@ -9,7 +9,7 @@
     "directory": "./worker/public",
     "binding": "ASSETS",
     "run_worker_first": ["/mcp", "/public/mcp", "/health", "/service", "/subscribe", "/.well-known/openai-apps-challenge",
-      "/mcp/oauth", "/oauth/*", "/.well-known/oauth-protected-resource", "/.well-known/oauth-protected-resource/*", "/.well-known/oauth-authorization-server",
+      "/.well-known/muse-challenge/*", "/mcp/oauth", "/oauth/*", "/.well-known/oauth-protected-resource", "/.well-known/oauth-protected-resource/*", "/.well-known/oauth-authorization-server",
       // Docs pages, so AI agents sending Accept: text/markdown get the markdown copy (worker/markdown.ts).
       "/", "/index.html", "/usage", "/usage.html", "/terms", "/terms.html"]
   },
