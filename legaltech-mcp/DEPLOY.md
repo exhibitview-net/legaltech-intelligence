@@ -8,6 +8,7 @@ The MCP and its connection page run as one Cloudflare Worker (free tier). This f
 
 - Page: https://mcp.exhibitview.net/
 - MCP endpoint: https://mcp.exhibitview.net/public/mcp (`/mcp` serves the same public read-only tools)
+- Optional OAuth endpoint (off until `OAUTH_KV` is bound): https://mcp.exhibitview.net/mcp/oauth, see "Optional OAuth sign-in" below
 - Health: `/health` (dataset and events versions), `/service` (coverage)
 
 ## Config
@@ -53,6 +54,34 @@ Why: OpenAI's plugin directory checks that the publisher controls the MCP host b
 1. Copy the token from the dashboard.
 2. `npx wrangler secret put OPENAI_APPS_CHALLENGE` and paste it. A secret takes effect without a code change, once this route is deployed.
 3. Check: `curl https://mcp.exhibitview.net/.well-known/openai-apps-challenge` prints only the token. Without the secret the path returns 404.
+
+## Optional OAuth sign-in
+
+Why: some directories (Perplexity's connector directory) only list servers that use per-user authorization or a tenant allowlist. `/mcp/oauth` serves the same seven read-only tools as `/public/mcp`, behind an OAuth 2.1 bearer token. The public endpoint does not change and needs no token. Code: `worker/oauth.ts`, on Cloudflare's `@cloudflare/workers-oauth-provider`. Tests: `test/oauth.test.ts`.
+
+How it works:
+
+- Discovery: `/.well-known/oauth-protected-resource/mcp/oauth` (RFC 9728, also served at `/.well-known/oauth-protected-resource`) and `/.well-known/oauth-authorization-server` (RFC 8414).
+- Clients register themselves at `/oauth/register` (RFC 7591, public clients, no secret), send the user to `/oauth/authorize` with PKCE (S256 only) and swap the code at `/oauth/token`. The same `/oauth/token` URL handles refresh and RFC 7009 revocation, as the metadata says.
+- The consent page is one click: "ExhibitView Legaltech Intelligence wants to connect. Free and read-only, no account needed." No email, password or personal data. Each approval is an anonymous grant with a random id; KV stores only hashed tokens, the grant and the client registration.
+- One scope, `read`. Access tokens last 1 hour; refresh tokens rotate on use and the grant ends 30 days after sign-in, then the user clicks Connect again.
+- A missing, wrong, expired or revoked token gets `401` with `WWW-Authenticate: Bearer ... resource_metadata="https://mcp.exhibitview.net/.well-known/oauth-protected-resource/mcp/oauth", scope="read"`.
+- The pause switch, rate limits and request size limit apply to `/mcp/oauth` exactly as to `/public/mcp`.
+
+Turning it on (one time):
+
+1. `npx wrangler kv namespace create OAUTH_KV` and copy the id it prints.
+2. In `wrangler.jsonc`, copy from `wrangler.example.jsonc`: the `OAUTH_KV` entry in `kv_namespaces` (with the new id), the `OAUTH_LIMITER` rate limit, and the OAuth paths in `assets.run_worker_first` (`/mcp/oauth`, `/oauth/*`, `/.well-known/oauth-protected-resource`, `/.well-known/oauth-protected-resource/*`, `/.well-known/oauth-authorization-server`).
+3. `npm test`, then deploy as usual: `SITE_URL=https://mcp.exhibitview.net npm run deploy:cf`.
+4. Check: `curl https://mcp.exhibitview.net/.well-known/oauth-authorization-server` returns JSON, `curl -i -X POST https://mcp.exhibitview.net/mcp/oauth` returns 401 with the header above, and `npm run check:live -- --skip-links` still passes against `/public/mcp`.
+
+No secrets are needed: the library generates and stores its own keys in KV.
+
+Turning it off: remove the `OAUTH_KV` binding and deploy. The OAuth paths then return 404 and nothing else changes. Existing tokens stop working.
+
+Redirect URIs: every client registers its own and each authorization must match one exactly (https, or http on localhost). Perplexity's callback is `https://www.perplexity.ai/rest/connections/oauth_callback` (`https://enterprise.perplexity.ai/rest/connections/oauth_callback` for Enterprise). To allow only known clients (the tenant allowlist option), set a comma-separated list in `vars` as `OAUTH_REDIRECT_ALLOWLIST`, for example `"https://www.perplexity.ai/rest/connections/oauth_callback,https://enterprise.perplexity.ai/rest/connections/oauth_callback"`. A trailing `*` matches a prefix. Unset, any client with a valid redirect URI may register, which is what the MCP spec expects. Add more callbacks to that list when another directory asks.
+
+KV cost: the free tier allows 1,000 KV writes a day (deletes and lists have their own 1,000). One sign-in uses about six writes and each token refresh about two. Clients refresh only when the hourly token has expired and the user asks something, so a person using it through a working day costs up to about 20 writes. That fits a few dozen daily users. If usage grows, raise `ACCESS_TOKEN_TTL` in `worker/oauth.ts` (fewer refreshes) before thinking about a paid plan. The daily write limit is shared by every Worker on the account, so if it is hit the sign-up form stops saving too; the public endpoint uses no KV and keeps working.
 
 ## Analytics
 

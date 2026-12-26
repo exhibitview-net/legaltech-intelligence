@@ -75,6 +75,17 @@ Use https://mcp.exhibitview.net/public/mcp with no authentication. All seven res
 
 Public access passed all 28 local tests and 22 hosted checks. Codex CLI made nine real anonymous calls across six tools; Claude Code completed a two-tool anonymous smoke test. Other app-level connections and the 30-case suite remain separate. See docs/public-onboarding-release.json for exact scope and limit caveats. The serverless handler permits CORS only for configured origins. Edge fixed-window rate limiting is 120 requests/minute/IP on the public/function paths, backed by per-instance application limits, a 64 KiB request cap and existing hosting quotas. Do not describe the application map as a global limiter or the service as unlimited.
 
+## Optional OAuth sign-in
+
+Why: some AI directories (Perplexity's connector directory) only list servers that use per-user authorization. `/mcp/oauth` serves the same seven read-only tools behind an OAuth 2.1 bearer token, while `/public/mcp` stays open with no token.
+
+- Discovery: `/.well-known/oauth-protected-resource/mcp/oauth` and `/.well-known/oauth-authorization-server`, as the MCP authorization spec (2025-06-18) describes.
+- Dynamic client registration at `/oauth/register`, authorization code with PKCE (S256 only) at `/oauth/authorize`, tokens, refresh and revocation at `/oauth/token`. One scope, `read`.
+- The consent page is one click. No account, email, password or personal data. Each approval is an anonymous grant; only hashed tokens are stored.
+- Access tokens last 1 hour, refresh tokens rotate and the grant ends 30 days after sign-in.
+
+It is off until a KV namespace is bound as `OAUTH_KV`. Setup, redirect allowlist and limits: `DEPLOY.md`, "Optional OAuth sign-in". Code: `worker/oauth.ts`, tests: `test/oauth.test.ts`.
+
 ## Shared pilot
 
 Verified ExhibitView-owned endpoint: https://mcp.exhibitview.net/mcp
@@ -132,7 +143,7 @@ The Dockerfile supplies a second hosting option for a regular Node service. Cont
 - This collection is not an exhaustive global census.
 - Source verification is inherited from the monthly reports; exact first days and some investor lists remain qualified.
 - Categories are inferred from product descriptions and need editorial review before category-specific publishing.
-- The first pilot uses access tokens; OAuth and billing are not implemented.
+- The first pilot used access tokens. An optional OAuth sign-in now exists at `/mcp/oauth` (see above); billing is not implemented.
 - MCP was tested with the official SDK client over memory, stdio, and HTTP. On October 25, 2026 a real Codex CLI run also exercised all six tools across seven successful calls. Other assistant applications must be tested separately.
 
 ## Upcoming conferences and events
